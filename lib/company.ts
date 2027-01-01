@@ -10,7 +10,7 @@ export const stickerSite = "https://go.uhoh.app";
 export const email = "hello@uhoh.app";
 
 // Where anyone can read the code. Whoever runs a changed version has to lead to their own: the license says so.
-export const source = "https://github.com/romlin/uhoh";
+export const source = "https://github.com/uhohab/uhoh";
 
 // The company behind the brand. The year is when the site was made: leave it.
 export const company = "Grundbulten 164970 AB";
