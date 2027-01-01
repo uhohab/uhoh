@@ -1,0 +1,38 @@
+# Checks the code each time it is pushed to main, and in each pull request. It publishes nothing, and has no keys:
+# whoever gets into GitHub must not be able to change the site.
+name: Test
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      # The long numbers are exact versions, so nobody can swap them for something else.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: package.json
+          package-manager-cache: false
+      - run: npm install --global npm@12.2.3
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      # The browsers that go with our version of Playwright.
+      - run: npx playwright install --with-deps --only-shell chromium webkit firefox
+      # Builds the site too.
+      - run: npm run test:browser
+      # What happened in a test that failed. Open its trace.zip with npx playwright show-trace. All of it is made up.
+      - if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: test-results
+          path: test-results/
+          if-no-files-found: ignore
+          retention-days: 7

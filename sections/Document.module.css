@@ -1,0 +1,25 @@
+/* One narrow column, for reading. */
+.text {
+  --page: 40rem;
+
+  display: grid;
+  gap: 2rem;
+  overflow-wrap: anywhere;
+  padding-block: calc(var(--space) / 2) var(--space);
+}
+
+/* The words in italics get a line of their own. */
+.text h1 em {
+  display: block;
+}
+
+.text section {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.text h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+}

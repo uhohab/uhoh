@@ -1,0 +1,75 @@
+/* Every button looks like this, wherever it is. Its height decides how round the corners are. */
+.button {
+  --fill: var(--ink);
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--control);
+  padding: 0 1.25rem;
+  border: 2px solid var(--fill);
+  border-radius: calc(var(--control) / 3);
+  background: var(--fill);
+  color: var(--white);
+  font: 600 1rem/1.1 var(--font-display);
+  text-align: center;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s,
+    color 0.2s,
+    opacity 0.2s;
+}
+
+.button[data-variant="line"] {
+  background: transparent;
+  color: var(--ink);
+}
+
+.button[data-variant="accent"] {
+  --fill: var(--accent);
+
+  color: var(--ink);
+}
+
+.button:disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .button:not([data-variant]):hover {
+    --fill: var(--ink-hover);
+  }
+
+  .button[data-variant="line"]:hover {
+    background: var(--ink);
+    color: var(--white);
+  }
+
+  .button[data-variant="accent"]:hover {
+    --fill: var(--accent-hover);
+  }
+}
+
+/* As tall as the logo. On phones its text shrinks too, so the whole header fits on one row. */
+.button[data-size="small"] {
+  --control: var(--header-item);
+}
+
+@media (width <= 30rem) {
+  .button {
+    padding-inline: 1rem;
+  }
+
+  .button[data-size="small"] {
+    padding-inline: 0.5rem;
+    font-size: clamp(0.8125rem, 4vw, 0.875rem);
+  }
+}
+
+/* With an icon instead of text. Last, so it also counts for the small ones. */
+.button[data-square="true"] {
+  flex: none;
+  width: var(--control);
+  padding: 0;
+}

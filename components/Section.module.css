@@ -1,0 +1,14 @@
+.section {
+  padding-block: calc(var(--space) / 2);
+}
+
+/* There is no section after the last one to add the other half. */
+.section:last-child {
+  padding-bottom: var(--space);
+}
+
+.intro {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: clamp(2rem, 4vw, 3.25rem);
+}

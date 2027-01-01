@@ -1,0 +1,293 @@
+/* What the whole site shares: brand values, basic styles, and the few layouts that several sections use.
+   Everything else sits next to the part it styles, in a .module.css file with the same name.
+
+   The layout changes at these widths. CSS can't keep them in variables, so search for a number to change it.
+   Columns stack at 760px, and People goes from three to two at 1000px. Phone layouts adjust at 480px and 380px.
+   The manager switches to one pane at 62.5rem, navigation collapses at 56.25rem and buttons shrink at 30rem.
+   Some parts follow their own width instead: search for @container. */
+
+/* ---------- Brand ---------- */
+
+/* Black, white and yellow. The only other colors are green and red, for how bad it could get. Yellow is for what should
+   be seen first: the main buttons, one spot in each drawing, and a few large panels. That spot disappears on yellow, so
+   a drawing needs white, black or pale yellow behind it. */
+:root {
+  /* Colors. Ink, paper and yellow are in drawings/ and public/share.png too, and some in app/icon.svg and README.md. */
+  --ink-rgb: 22 20 26; /* #16141a in numbers, for see-through shadows */
+  --ink: rgb(var(--ink-rgb));
+  --ink-hover: #3d3844;
+  --paper: #faf9f4;
+  --white: #fff;
+  --muted: #55525a;
+  --line: #d3d0c9;
+  --accent: #ffda16;
+  --accent-hover: #f2c900;
+  --accent-soft: #fbf1c4;
+  --low: #6cc58a;
+  --medium: var(--accent);
+  --high: #f26b5b;
+
+  /* Shapes and movement */
+  --radius-panel: 24px;
+  --focus: 3px solid var(--ink);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Sizes */
+  --page: 78rem; /* width of the page, at most */
+
+  /* Page edges and large panels grow together. Cards and the spaces between them stop at 24px. */
+  --gutter: clamp(1rem, 5vw - 0.5rem, 3.75rem);
+  --inset: min(var(--gutter), 1.5rem);
+  --space: clamp(4.5rem, 8.5vw, 7.5rem); /* between two sections */
+  --card-width: 25rem; /* a single report or account form */
+  --control: 2.375rem; /* height of every button */
+  --header: 4.75rem;
+  --header-item: min(var(--control), 7.8vw); /* its logo, buttons and flags; smaller on phones */
+
+  color-scheme: light;
+}
+
+/* ---------- Basics ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--header);
+  text-size-adjust: 100%;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+button,
+input,
+select,
+textarea {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+svg {
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: 4px;
+}
+
+/* Links within text stay recognizable without hovering. */
+p a,
+label a {
+  text-decoration: underline;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Shared by all fields. Checkboxes have a look of their own: see Check.module.css. */
+:where(input:not([type="checkbox"]), select, textarea) {
+  width: 100%;
+  background: var(--white);
+  color: var(--ink);
+  font: 450 1rem/1.4 var(--font-body);
+}
+
+textarea {
+  resize: none;
+}
+
+::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 450 1.0625rem/1.5 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Firefox gets a font ready when the first word needs it, and moves the words once it is. The report shows later than the
+   page itself, so there these two letters see to it that the fonts are ready by then. Nobody sees or hears them. The
+   others don't need it, and on a slow connection they would give up on the fonts too early. */
+@supports (-moz-appearance: none) {
+  body::before,
+  body::after {
+    content: "a";
+    position: absolute;
+    top: 0; /* or the last one would add a line below the footer */
+    visibility: hidden;
+  }
+
+  body::before {
+    font-family: var(--font-display);
+  }
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+h1,
+h2 {
+  font-size: clamp(2.25rem, 4.4vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.02;
+}
+
+h3 {
+  font-size: clamp(1.5rem, 2vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+/* Accent words in headings and in the stamp, and the step numbers. */
+em {
+  font-family: var(--font-serif);
+  font-weight: 440;
+  letter-spacing: -0.045em;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+:focus-visible {
+  outline: var(--focus);
+  outline-offset: 3px;
+}
+
+/* Keep labels available to screen readers without reserving space. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* ---------- Shared layouts ---------- */
+
+/* The width of the page. */
+.wrap {
+  width: min(100% - 2 * var(--gutter), var(--page));
+  margin-inline: auto;
+}
+
+/* Centered buttons and the links below a form. */
+.actions,
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.link-row {
+  column-gap: 1.5rem;
+}
+
+/* The text under a big heading. */
+.lead {
+  max-width: 36rem;
+  color: var(--muted);
+  font-size: clamp(1.0625rem, 1.4vw, 1.25rem);
+}
+
+/* Buttons are lower than the 44 pixels (2.75rem) a finger needs. On touch screens this adds what is
+   missing as an invisible edge, but only a little sideways, so it never covers the button beside it. */
+.easy-tap {
+  position: relative;
+}
+
+@media (pointer: coarse) {
+  .easy-tap::after {
+    --missing: calc((100% - 2.75rem) / 2);
+
+    content: "";
+    position: absolute;
+    inset: min(0px, var(--missing)) clamp(-0.4rem, var(--missing), 0px);
+  }
+}
+
+/* Three equal columns; one column on small screens. Set --gap to change the distance between them. */
+.thirds {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap, clamp(1.5rem, 4vw, 3.5rem));
+}
+
+/* A heading with its content beside it; below it on small screens. */
+.title-beside {
+  display: grid;
+  grid-template-columns: var(--columns, minmax(0, 4fr) minmax(0, 6fr));
+  gap: 1.5rem clamp(1.5rem, 10vw - 3rem, 6rem);
+}
+
+@media (width <= 760px) {
+  .thirds,
+  .title-beside {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Both loading rings stop when the reader prefers reduced motion. */
+.spin {
+  animation: turn 1s linear infinite;
+}
+
+@keyframes turn {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+/* Those who can't see well may let the computer choose the colors, as in Windows' high contrast. That takes away
+   backgrounds and shadows, so a frame shows what is chosen. Most drawings and the progress in the widget keep their own
+   colors, with `forced-color-adjust`, or their dark lines would end up on black. */
+@media (forced-colors: active) {
+  :where([aria-pressed="true"], [aria-current="true"], [aria-current="page"]) {
+    outline: 3px solid Highlight;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

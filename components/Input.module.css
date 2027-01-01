@@ -1,0 +1,33 @@
+.input {
+  position: relative;
+  display: grid;
+  gap: 0.25rem;
+  width: 100%;
+  min-width: 0;
+}
+
+.input label {
+  font-weight: 650;
+}
+
+.input p {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+/* As high as the buttons. Below 16 pixels, iPhones zoom in on a field that is tapped. */
+.input :is(input, select, textarea) {
+  min-height: var(--control);
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--muted);
+  border-radius: 0.5rem;
+}
+
+.input textarea {
+  padding-block: 0.5rem;
+}
+
+.input :is(input, select, textarea):focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 0;
+}

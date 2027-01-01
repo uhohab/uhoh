@@ -1,0 +1,128 @@
+.head,
+.row {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 3fr) minmax(0, 2fr) 9.25rem 5.5rem;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  padding: 0.75rem var(--inset);
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+.head {
+  padding-block: 0.5rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+/* Everything stands by the first line of the problem, also when that takes many. */
+.row {
+  position: relative;
+  align-items: start;
+  overflow-wrap: anywhere;
+}
+
+.row:is(:focus-visible, [aria-current="true"], [aria-pressed="true"]) {
+  outline-offset: -3px;
+}
+
+.danger {
+  font-weight: 650;
+}
+
+.head > :last-child,
+.comments {
+  text-align: end;
+}
+
+.comments {
+  font-variant-numeric: tabular-nums;
+}
+
+.comments[data-none="true"] {
+  color: var(--muted);
+}
+
+/* The frame around the list is the last line. */
+li:last-child > .row {
+  border-bottom: 0;
+}
+
+@media (hover: hover) {
+  .row:hover {
+    background: var(--paper);
+  }
+}
+
+/* While someone chooses many: a box to tick in front of each. */
+.row[aria-pressed] {
+  padding-left: calc(var(--inset) + 2rem);
+}
+
+.row[aria-pressed]::before {
+  position: absolute;
+  top: calc(0.75rem + 0.75em); /* the middle of the first line */
+  left: var(--inset);
+  display: grid;
+  width: 1.25rem;
+  height: 1.25rem;
+  place-items: center;
+  border: 2px solid currentcolor;
+  border-radius: 4px;
+  content: "";
+  line-height: 1;
+  translate: 0 -50%;
+}
+
+.row[aria-pressed="true"] {
+  background: var(--paper);
+}
+
+.row[aria-pressed="true"]::before {
+  background: var(--ink);
+  color: var(--white);
+  content: "✓" / "";
+}
+
+/* Only where the report shows beside the list. */
+@media (width > 62.5rem) {
+  .row[aria-current="true"] {
+    background: var(--paper); /* no color, which would look like a risk */
+    box-shadow: inset 4px 0 var(--ink);
+  }
+}
+
+/* Two lines for each report: the problem, and the rest under it. */
+@container (width <= 46rem) {
+  .head {
+    display: none;
+  }
+
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+  }
+
+  .danger {
+    flex: 1 1 calc(100% - 7.5rem);
+  }
+
+  .place,
+  .row time,
+  .comments {
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+
+  .comments[data-none="true"] {
+    display: none;
+  }
+
+  /* Without a column heading, show what the number counts. */
+  .comments span {
+    position: static;
+    clip-path: none;
+  }
+}

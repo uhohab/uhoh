@@ -1,0 +1,23 @@
+.still {
+  width: min(100% - 2 * var(--gutter), var(--card-width));
+  margin: auto;
+  padding: var(--inset);
+  border: 0;
+  border-radius: var(--radius-panel);
+  background: var(--white);
+  color: var(--ink);
+}
+
+.still[open] {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+}
+
+.still::backdrop {
+  background: rgb(var(--ink-rgb) / 60%);
+}
+
+.still h2 {
+  font-size: 1.5rem;
+}

@@ -1,0 +1,31 @@
+.fixed h2 {
+  font-size: 1.875rem;
+}
+
+.fixed ul {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.fixed li {
+  display: flex;
+  gap: 0.5rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.fixed svg {
+  flex: none;
+  margin-top: 0.25rem;
+}
+
+.fixed time {
+  display: block;
+  color: var(--muted);
+  font-weight: 450;
+}
+
+.fixed .illegal {
+  color: var(--muted);
+  font-size: 0.875rem;
+}

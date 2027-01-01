@@ -1,0 +1,31 @@
+.panel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: max(1.5rem, var(--gutter));
+  padding: var(--gutter);
+  border-radius: var(--radius-panel);
+  background: var(--accent-soft);
+}
+
+.art {
+  min-height: clamp(17rem, 38vw, 31rem);
+  border-radius: 16px;
+  background: var(--white);
+}
+
+.text {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 1rem;
+}
+
+.text p {
+  max-width: 32rem;
+}
+
+@media (width <= 760px) {
+  .panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

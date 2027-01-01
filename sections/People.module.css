@@ -1,0 +1,66 @@
+.people {
+  --gap: var(--inset);
+}
+
+.about {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+}
+
+.card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  padding: 0.75rem;
+  border-radius: var(--radius-panel);
+  background: var(--white);
+}
+
+.photo {
+  position: relative;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  /* Follows the corners of the card around it. */
+  border-radius: calc(var(--radius-panel) - 0.75rem);
+}
+
+/* What is left over goes above the phone number, so that both are at the same height. */
+.text {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 0.5rem;
+  padding: 1.25rem 0.75rem 0.75rem;
+}
+
+.links {
+  display: grid;
+  justify-items: start;
+  gap: 0.5rem;
+}
+
+.role {
+  color: var(--muted);
+}
+
+/* Too narrow for three columns: the heading goes above the two cards. */
+@media (760px < width <= 1000px) {
+  .people {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about {
+    grid-column: 1 / -1;
+    margin-bottom: 1rem;
+  }
+}
+
+@media (width <= 760px) {
+  .about {
+    margin-bottom: 1rem;
+  }
+}

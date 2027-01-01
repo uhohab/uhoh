@@ -1,0 +1,11 @@
+/* Pushes whatever comes after it to the right. */
+.logo {
+  flex: none;
+  margin-right: auto;
+}
+
+/* As tall as the buttons and flags in the header. Where the logo should have another size, set --header-item there. */
+.logo svg {
+  width: auto;
+  height: var(--header-item);
+}

@@ -1,0 +1,40 @@
+/* White with a thick black edge. Everything follows --size, so it looks the same on the screen and on paper. The
+   free space around the QR code has to stay, or phones can't read it. */
+.sticker {
+  --header-item: 2.2em; /* the logo */
+
+  display: grid;
+  justify-self: center;
+  gap: 0.8em;
+  width: 21em;
+  padding: 1.8em;
+  border: 0.45em solid var(--ink);
+  border-radius: 1.4em;
+  background: var(--white);
+  color: var(--ink);
+  font-size: var(--size);
+  text-align: center;
+  print-color-adjust: exact; /* or browsers leave out the yellow */
+  forced-color-adjust: none; /* or with high contrast, the black squares would lie on black */
+}
+
+/* Small enough for one line in every language, also in the small preview on the screen. */
+.sticker .name {
+  margin-top: 0.3em;
+  font: 700 1.65em/1 var(--font-display);
+}
+
+.sticker p {
+  font-size: 1.3em;
+  line-height: 1.2;
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.6em;
+  font: 600 1em/1 var(--font-display);
+  text-align: end;
+  white-space: pre-line; /* in the demo there are two lines */
+}

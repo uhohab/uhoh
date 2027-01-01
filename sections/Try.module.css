@@ -1,0 +1,36 @@
+.stage {
+  /* Keep the card against the right padding as the panel widens. */
+  --columns: minmax(0, 1fr) min(60%, var(--card-width));
+
+  align-items: start;
+  padding: var(--gutter);
+  border-radius: var(--radius-panel);
+  background: var(--accent);
+}
+
+.about {
+  --muted: var(--ink);
+
+  display: grid;
+  gap: 1rem;
+}
+
+.about img {
+  width: clamp(6rem, 12vw, 9.5rem);
+  height: auto;
+  margin-bottom: 0.5rem;
+  transform: rotate(-4deg);
+}
+
+/* The words in italics get a line of their own. */
+.about em {
+  display: block;
+}
+
+@media (width <= 760px) {
+  /* Line up the introduction with the card below it. */
+  .about {
+    width: min(100%, var(--card-width));
+    justify-self: center;
+  }
+}

@@ -1,0 +1,79 @@
+/* The list, and the report beside it. */
+.main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 28rem;
+  align-items: start;
+  gap: var(--inset);
+}
+
+/* Both the filters and report rows follow the list width, even beside an open report. */
+.list {
+  container-type: inline-size;
+  overflow: hidden;
+}
+
+/* Only an empty tab spans both columns. Filtering must not move the controls. */
+.list[data-empty="true"] {
+  grid-column: 1 / -1;
+}
+
+/* Stays in view while the list scrolls. */
+.detail {
+  position: sticky;
+  top: var(--inset);
+  max-height: calc(100svh - 2 * var(--inset));
+  overflow-y: auto;
+}
+
+.back {
+  display: none;
+}
+
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  padding: var(--inset) var(--inset) 0.5rem;
+}
+
+.empty {
+  padding: 2.5rem var(--inset);
+  color: var(--muted);
+  text-align: center;
+}
+
+.empty:empty {
+  padding: 0;
+}
+
+.end {
+  display: grid;
+  padding: 0.75rem var(--inset);
+  gap: 0.25rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+/* One at a time. */
+@media (width <= 62.5rem) {
+  .main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .detail {
+    position: static;
+    max-height: none;
+  }
+
+  .main[data-picked="true"] .list,
+  .main[data-picked="false"] .detail {
+    display: none;
+  }
+
+  .back {
+    display: block;
+    padding: var(--inset) var(--inset) 0;
+  }
+}

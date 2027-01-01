@@ -1,0 +1,90 @@
+.report,
+.card {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Sizes follow the widget (cqi) so it also fits in a narrow column. */
+.report {
+  container-type: inline-size;
+  width: min(100%, var(--card-width));
+  margin-inline: auto;
+}
+
+/* The same card holds updates and messages when a QR code is scanned. */
+.card {
+  padding: var(--inset);
+  border-radius: var(--radius-panel);
+  background: var(--white);
+}
+
+.report > .card {
+  gap: var(--inset);
+}
+
+/* As tall as the back button, which takes the place of the logo after the first screen. */
+.top {
+  --header-item: clamp(1.25rem, 8.5cqi, 1.75rem); /* the logo */
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: var(--control);
+}
+
+.views {
+  display: grid;
+}
+
+.views[data-resting="true"] {
+  pointer-events: none;
+}
+
+/* The bar doesn't show on the first screen, so that one begins where the bar is: its height, and the space below it. */
+.views > :first-child {
+  margin-top: calc(-0.75rem - var(--inset));
+}
+
+.version {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+/* On its way, and how it went. */
+.outcome {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+/* An open ring that turns, and a closed one with a tick that takes its place. Both load with the page, so
+   the second is there in time. */
+.stamp {
+  display: grid;
+}
+
+.stamp img {
+  grid-area: 1 / 1;
+  width: 6rem;
+  height: 6rem;
+}
+
+.stamp[data-done="true"] img:first-child,
+.stamp[data-done="false"] img:last-child {
+  visibility: hidden;
+}
+
+.stamp[data-done="true"] img:last-child {
+  animation: rest 0.6s var(--ease);
+}
+
+@keyframes rest {
+  from {
+    opacity: 0;
+    transform: rotate(-0.25turn) scale(0.85);
+  }
+}

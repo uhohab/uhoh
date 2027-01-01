@@ -1,0 +1,11 @@
+.banner {
+  --muted: var(--ink); /* gray is hard to read on yellow */
+
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+  padding: clamp(3rem, 8vw, 6.5rem) var(--gutter);
+  border-radius: var(--radius-panel);
+  background: var(--accent);
+  text-align: center;
+}

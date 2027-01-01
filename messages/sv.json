@@ -1,0 +1,940 @@
+{
+  "Header": {
+    "skip": "Hoppa till innehållet",
+    "nav": "Huvudmeny",
+    "menu": "Meny"
+  },
+  "Nav": {
+    "steps": "Så funkar det",
+    "safe": "Anonymitet",
+    "questions": "Frågor",
+    "login": "Logga in"
+  },
+  "Footer": {
+    "nav": "Sidfot",
+    "privacy": "Integritet",
+    "terms": "Villkor",
+    "gdpr": "GDPR-avtal",
+    "accessibility": "Tillgänglighet",
+    "source": "Källkod"
+  },
+  "Hero": {
+    "text": "Önskar du att du fick veta mer? Folk hos er vet redan vad som borde fixas. Men alla vågar inte säga till, och ibland fastnar det på vägen. Med Uhoh kan det nå dig, innan det lilla blir stort.",
+    "try": "Testa själv",
+    "stamp": "Öppen <em>källkod</em>"
+  },
+  "Badges": {
+    "worker": "Rapportera utan inloggning",
+    "lock": "Alltid krypterat",
+    "box": "Rapporterna lagras i EU",
+    "shield": "Byggt för GDPR"
+  },
+  "Why": {
+    "uhoh": {
+      "title": "Uhoh <em>eller åh nej?</em>",
+      "text": "Lampan i korridoren blinkar, så någon skruvar ur den. Nu blinkar den inte längre. Nu är det mörkt. Säg uhoh innan någon säger åh nej."
+    },
+    "heard": {
+      "title": "Hör det <em>du också.</em>",
+      "text": "”Allt är bra”, säger alla på kafferasten. Tills du har gått. Med Uhoh kan du få höra resten, men inte vem som sa det."
+    }
+  },
+  "Fits": {
+    "title": "Vad Uhoh är. <em>Och inte är.</em>",
+    "text": "Uhoh är för det lilla som många märker men få säger något om. Det brukar gå bra, men en dag kan det gå illa. Inget har hänt än, och det är inte akut.",
+    "yes": {
+      "title": "Säg det i Uhoh",
+      "shortcut": "Genvägen som alla har börjat ta",
+      "routine": "Rutinen som ingen hinner följa",
+      "tape": "Tejpen som bara skulle vara tillfällig",
+      "fault": "Felet som alla har vant sig vid"
+    },
+    "no": {
+      "title": "Säg det inte i Uhoh",
+      "emergency": "<b>En nödsituation?</b> Ring 112.",
+      "serious": "<b>Någon kan skadas allvarligt?</b> Säg till en ansvarig direkt.",
+      "happened": "<b>Något har redan hänt?</b> Rapportera det i ert eget system.",
+      "wrong": "<b>Allvarliga missförhållanden?</b> Använd en visselblåsarkanal."
+    }
+  },
+  "Try": {
+    "title": "Testa att rapportera. <em>Utan inloggning.</em>",
+    "text": "För alla företag och föreningar. Sätt upp en QR-\u2060kod, så kan folk säga till om det lilla som annars aldrig blir sagt.",
+    "why": "<b>Varför Uhoh?</b> Enligt forskningen är rädsla ett av de vanligaste skälen till att folk inte säger till om problem. Man vill inte vara besvärlig eller bli ovän med någon. Därför frågar Uhoh aldrig efter namn."
+  },
+  "Steps": {
+    "title": "En dekal. <em>Tre steg.</em>",
+    "text": "Från något litet som någon har märkt till något som är fixat.",
+    "put": {
+      "title": "Sätt upp den",
+      "text": "Skriv ut er dekal och sätt upp den på flera ställen, gärna där folk kan skanna i fred. Det är samma dekal överallt."
+    },
+    "scan": {
+      "title": "Skanna den",
+      "text": "Den som märker något litet som kan gå illa en dag skannar QR-\u2060koden och svarar på fyra frågor."
+    },
+    "fix": {
+      "title": "Åtgärda det",
+      "text": "Rapporten kommer till er nästa morgon, eller direkt om den inte kan vänta. När problemet är löst kan ni berätta det för alla som skannar QR-\u2060koden."
+    }
+  },
+  "Facts": {
+    "eyebrow": "Lätt att börja",
+    "title": "Inget att installera. <em>Inget att lära sig.</em>",
+    "text": "Folk använder mobilen de redan har. QR-\u2060koden öppnar en sida, och det är allt.",
+    "codes": "QR-\u2060kod för hela stället",
+    "questions": "frågor att svara på",
+    "names": "appar, konton eller namn"
+  },
+  "Cards": {
+    "title": "Vad händer sen?",
+    "text": "En rapport hjälper bara om någon gör något åt den.",
+    "list": {
+      "title": "Ni får en lista",
+      "text": "Alla rapporter på ett ställe, de viktigaste först. Kommentera, åtgärda och bocka av."
+    },
+    "answer": {
+      "title": "De får ett svar",
+      "text": "Ni skriver en rad om vad som är åtgärdat. Alla som skannar QR-\u2060koden kan läsa den."
+    },
+    "everyone": {
+      "title": "Alla kan vara med",
+      "text": "Anställda, medlemmar och besökare. Sidan öppnas på svenska eller engelska, efter mobilens språk."
+    }
+  },
+  "Safe": {
+    "title": "Tryggt att säga till.",
+    "text": "Du förblir anonym med din egen mobil, utan wifi eller VPN, om rapporten får vänta till nästa morgon och du inte avslöjar dig i texten.",
+    "name": "Inget namn, inget konto och inga foton",
+    "day": "Dagen står med, men inte klockslaget",
+    "key": "Krypteras i mobilen och öppnas bara av era ansvariga",
+    "stolen": "Vi har byggt Uhoh som om databasen redan vore i fel händer: rapporterna går inte att läsa utan nyckeln, och den har bara era ansvariga (HPKE med AES-256)",
+    "open": "Håller vi vad vi lovar? Låt en AI kontrollera <source>vår öppna källkod</source>",
+    "more": "Det här sparar vi"
+  },
+  "People": {
+    "title": "Vilka står <em>bakom Uhoh?</em>",
+    "text": "Du rapporterar utan namn. Men här är våra.",
+    "linkedIn": {
+      "text": "LinkedIn",
+      "label": "LinkedIn: {name}"
+    },
+    "vanja": {
+      "role": "VD och medgrundare",
+      "text": "Vanja har en doktors\u00adexamen i juridik från Lateran\u00aduniversitetet i Rom, med en avhandling om EU-rätt och inter\u00adnationella avtal, och en master\u00adexamen i filosofi från Zagrebs universitet. Tidigare har Vanja analyserat lagar och skrivit ändrings\u00adförslag i Europa\u00adparlamentet, och sedan arbetat som lektor och projekt\u00adledare i Uppsala."
+    },
+    "henric": {
+      "role": "Teknikchef och medgrundare",
+      "text": "Henric är interaktions\u00addesigner, system\u00adutvecklare och företagare samt har läst entreprenör\u00adskap och social\u00adantropologi vid Lunds universitet. Tidigare har Henric lett utvecklare hos Saab i försvars\u00adindustrin och varit teknikchef, först för Samsari inom intern\u00adkommunikation och sedan för Egmont Publishing inom medie\u00adbranschen."
+    },
+    "photo": "Porträtt av {name}"
+  },
+  "Write": {
+    "button": "Skriv till {name}",
+    "text": "Vi svarar med mejl. Vill du rapportera ett problem? Skanna din organisations dekal i stället. <privacy>Det här sparar vi</privacy>",
+    "email": "Din mejladress",
+    "message": "Meddelande",
+    "send": "Skicka",
+    "failed": "Inte skickat. Försök igen senare, eller mejla {email}.",
+    "close": "Stäng",
+    "sent": {
+      "title": "Skickat.",
+      "text": "Tack! Vi svarar till {email}."
+    }
+  },
+  "Questions": {
+    "title": "Frågor",
+    "system": {
+      "question": "Behöver vi Uhoh om vi redan har ett system för olyckor?",
+      "answer": "Ja, för det som aldrig hamnar där. Olyckor och tillbud rapporterar ni i ert eget system, precis som förut. Uhoh ersätter det inte. Uhoh är för det lilla som annars bara sägs till en kollega, som genvägen som alla har börjat ta eller rutinen som ingen hinner följa."
+    },
+    "urgent": {
+      "question": "Vad gör vi om det är akut?",
+      "answer": "Säg till någon direkt, och ring 112 i en nödsituation. Uhoh är inte till för det. Den som svarar att någon kan skadas allvarligt, eller att något redan har hänt, kan inte skicka rapporten utan får veta vart man vänder sig i stället. Något litet som inte kan vänta går att skicka direkt. Då får ni ett mejl, men det kan dröja innan någon läser det."
+    },
+    "whistle": {
+      "question": "Är det här för visselblåsning?",
+      "answer": "Nej, det är för det lilla i vardagen, som tejpen som bara skulle vara tillfällig. Allvarliga missförhållanden hör hemma i en visselblåsarkanal."
+    },
+    "who": {
+      "question": "Kan någon ta reda på vem som rapporterade?",
+      "answer": "Nej, inte om man använder sin egen mobil utan wifi eller VPN och låter rapporten vänta till nästa morgon. I rapporten finns inget namn, bara vilken dag den skrevs, och mobilens ip-adress når aldrig oss. Den som skickar direkt är lättare att gissa, för då ser ni när rapporten kom. Tänk också på vad du skriver och hur: om ingen annan kan ha märkt det, om ni bara är några få eller om ingen annan skriver som du, kan någon gissa. Dekalen ska vara samma för alla. Får du en egen länk kan chefen se att det var du."
+    },
+    "read": {
+      "question": "Kan ni läsa våra rapporter?",
+      "answer": "Nej. De låses i mobilen, och bara era ansvariga har nyckeln: tolv ord på ett papper. Var rädda om det. Utan det kan ingen öppna rapporterna, inte ens vi."
+    },
+    "nonsense": {
+      "question": "Vad gör vi om någon skickar trams?",
+      "answer": "Då raderar ni det. Är det mycket kan ni välja flera och radera dem på en gång. Varje rapport som en ansvarig raderar räknas, och alla som skannar QR-\u2060koden ser antalet."
+    },
+    "cost": {
+      "question": "Vad kostar det?",
+      "answer": "Ingenting. Om det ändras frågar vi er först."
+    },
+    "start": {
+      "question": "Vad behöver vi för att komma igång?",
+      "answer": "En mejladress och en skrivare. När ni har registrerat er skriver ni ut dekalen och er nyckel, de tolv orden som öppnar rapporterna."
+    }
+  },
+  "Contact": {
+    "title": "Få veta det <em>ingen säger.</em>",
+    "text": "Någon hos er har säkert märkt något som du borde känna till. Sätt upp en QR-\u2060kod i dag, så kan du få veta det redan i morgon."
+  },
+  "Privacy": {
+    "title": "Vad vi sparar. <em>Och vad vi inte sparar.</em>",
+    "report": {
+      "title": "Om du rapporterar",
+      "text": "Vi sparar din rapport, och den låses redan i din mobil. Bara de ansvariga i organisationen kan öppna den. Om organisationen är en myndighet, en skola eller en förskola, styrs av en kommun eller region, eller följer offentlighetsprincipen av något annat skäl, kan andra ha rätt att få läsa det du skrev. I rapporten står dagen, men inte klockslaget, och vem du är bara om du själv har skrivit det.",
+      "way": "På vägen till oss går den genom bunny.net. De ser mobilens ip-adress, vilken organisation rapporten är till, vilken dag det är och om den kan vänta. Men de kan inte läsa vad du har skrivit, och de för ingen logg. De tar bort adressen innan rapporten når oss. De skickar med land, region, språk och några tekniska uppgifter om mobilen, men det är inget som någon sparar. Därför visar inget av det som sparas vem som skickade den, inte ens för oss.",
+      "copies": "Kopiorna av databasen kan visa när en rapport kom in, tills de är borta efter en månad. Det kan de ansvariga inte se om du väljer att de får den nästa morgon, tillsammans med alla andra från samma dag. Väljer du att den ska fram direkt ser de när den kom, och det står kvar i mejlet till dem. Då kan de kanske gissa vem du är.",
+      "seen": "Om du kom hit på jobbets wifi eller VPN, eller på en mobil eller dator som jobbet äger eller styr, kan någon ha sett att du var här. På en sådan mobil eller dator kan de också se vad du skriver. Stäng då sidan, vänta några dagar och rapportera med din egen mobil, utan wifi och VPN. Om du öppnade en länk i ett mejl, i en chatt eller på intranätet kan det också synas. Och webbläsaren i din mobil kommer ihåg att du har varit här. Ta bort sidan ur historiken om någon annan kan se den.",
+      "words": "Tänk också på vad du skriver och hur: om ingen annan kan ha märkt det, om ni bara är några få eller om ingen annan skriver som du, kan någon gissa. Dekalen ska vara samma för alla. Får du en egen länk kan chefen se att det var du."
+    },
+    "manager": {
+      "title": "Om du är ansvarig",
+      "text": "Vi sparar din mejladress och ditt språk, låsta. Vi använder dem för att se att adressen är din, med en kod, och för att berätta när något har rapporterats, när du får en ny inloggningsnyckel, och när de ansvariga, er nyckel eller avtalet ändras. De andra ansvariga kan se din adress, och dina inbjudningar tills någon har använt dem, i högst en vecka. Adressen står också i mejlen som de får när du kommer in, kommer tillbaka med en inbjudan eller tas bort, när någon använder din inbjudan, och när du tar bort någon eller gör en ny nyckel. Du loggar in med en inloggningsnyckel. Det som din mobil eller dator vet om ditt ansikte eller ditt finger lämnar den aldrig. För varje inloggningsnyckel sparar vi ett slumpat ID, den halva som bara kan kontrollera den, och när den skapades och senast användes. En kaka håller dig inloggad, i högst ett dygn eller tills ingen har använt sidan på en timme. Din webbläsare har kvar nyckeln tills du loggar ut, men låst, så att bara din inloggning öppnar den. En annan kaka knyter koden och inloggningsnyckeln till din webbläsare medan du loggar in, i tio minuter. Vi sparar när du loggade in och när du senast gjorde något, till natten efter att inloggningen har tagit slut. I vår logg står ett slumpat ID för dig och när du till exempel loggar in, tar bort någon, godkänner avtalet eller ändrar eller raderar en rapport, men inte vilken, i ungefär en vecka. Ingen lag kräver att du lämnar din adress, men utan den går det inte att bli ansvarig. När du loggar in, registrerar dig eller använder en inbjudan räknas försöken från din ip-adress, i en minut."
+    },
+    "customer": {
+      "title": "Om du är kontaktperson",
+      "text": "När en organisation registrerar sig frågar vi vad den heter, vilken adress den har, vem som är kontaktperson, med vilken befattning, och vilken mejladress vi når den på. Det behövs för avtalet som GDPR kräver, och för att vi ska kunna nå organisationen om något läcker. Utan svaren går det inte att registrera sig. De låses redan i webbläsaren, med en nyckel som vi bara har på papper. Våra servrar kan inte öppna dem. Men adressen som ni registrerar er med är också er adress som ansvarig, och den kan de läsa."
+    },
+    "visit": {
+      "title": "Om du bara tittar runt",
+      "text": "Inga kakor och ingen reklam. Vi sparar bara Cloudflares logg över besök, i en månad. Cloudflare sparar också egen statistik, för att stoppa attacker. Det du skriver när du testar stannar i din egen webbläsare."
+    },
+    "helpers": {
+      "title": "Vilka som hjälper oss",
+      "text": "bunny.net, ett företag i Slovenien, står mellan oss och mobilerna som skannar en dekal. De ser mobilens ip-adress, men för ingen logg över den, och använder bara sina servrar i EU. Cloudflare driver våra servrar och har databasen i EU. Om du besöker själva webbplatsen ser de din ip-adress, precis som värden för alla webbplatser gör, och har den kvar i en månad i en logg över alla besök, med klockslaget, sidan och webbläsaren. De skickar också våra mejl, och har en logg i en månad över vem som fick dem, när och med vilket ämne. Det du mejlar till oss går genom Cloudflare till våra egna mejlkonton, och finns då också hos dem som driver dem. Det du skriver i formuläret på startsidan går också dit genom Cloudflare, och försöken från din ip-adress räknas i en minut. Cloudflare loggar avsändaren och ämnet. De kan också hantera vissa uppgifter utanför EU, enligt EU:s regler för det. De följer Data Privacy Framework, som EU har godkänt för USA, och annars EU:s standardavtalsklausuler. Det står i <transfers>deras avtal</transfers>. Mer om båda företagen står i <gdpr>GDPR-avtalet</gdpr>."
+    },
+    "time": {
+      "title": "Hur länge",
+      "text": "En öppen rapport finns kvar tills en ansvarig raderar den. En åtgärdad raderas ett år efter den senaste ändringen. En ansvarigs adress raderas när en annan ansvarig tar bort den, eller inom två dagar om du aldrig blir klar med att registrera dig. Om en organisation lämnar oss raderas allt den har direkt, även det den har angett om sig själv och kontaktpersonen. Vi behåller det slumpade ID:t till första städningen efter 30 dagar så att organisationen inte kommer tillbaka om vi återställer en säkerhetskopia. Kopiorna av databasen och Cloudflares loggar över besök och mejl är borta efter en månad. Om våra mejl inte kommer fram till en adress, eller om någon där markerar dem som skräppost, slutar Cloudflare skicka dit. De kan då ha kvar adressen tills vi tar bort den. Det du skickar till oss har vi kvar så länge det behövs för att hjälpa dig."
+    },
+    "rights": {
+      "title": "Dina rättigheter",
+      "text": "Du kan fråga vad vi har sparat om dig, och få det rättat eller raderat. Du kan också be oss att bara spara det, och inte använda det. Dina rapporter kan vi inte hitta, för vi vet inte vilka som är dina. Om du tycker att vi gör fel kan du klaga hos Integritetsskyddsmyndigheten, IMY."
+    },
+    "object": {
+      "title": "Du kan säga nej",
+      "text": "Du kan när som helst invända mot det vi gör med dina uppgifter för att vi har ett berättigat intresse av det. Skriv till <write>{email}</write> och berätta varför. Då slutar vi, om vi inte har mycket starka skäl att fortsätta."
+    },
+    "us": {
+      "title": "Vem som ansvarar",
+      "organization": "Organisationen du rapporterar till bestämmer över sina rapporter, och över vilka som är ansvariga. Vi sköter det åt den.",
+      "we": "Vi ansvarar själva för att inloggningen är säker, för uppgifterna om kontaktpersonen, för det vi skriver till ansvariga om avtalet, för det du skickar till oss och för loggen över besök, där vi kan se attacker och vad som går sönder. Vi sparar bara det som behövs för det. GDPR kallar det berättigat intresse.",
+      "contact": "Vi är {us}. Skriv till <write>{email}</write>."
+    }
+  },
+  "Terms": {
+    "title": "Villkor <em>mellan oss.</em>",
+    "intro": "Det här är avtalet mellan er organisation och {company}. Det gäller från den dag någon hos er godkänner det. Den här versionen är från den {version, date, long}. Har ni godkänt en äldre version gäller den tills någon av er godkänner den här.",
+    "who": {
+      "title": "Vilka avtalet gäller",
+      "parties": "Uhoh är gjort för företag, föreningar och andra organisationer i Sverige, inte för privatpersoner. ”Ni” är organisationen och ”vi” är {company}. Finns ni i ett annat land i EU eller EES gäller samma villkor.",
+      "authority": "Den som godkänner villkoren intygar sin rätt att göra det för organisationen.",
+      "steps": "Ni registrerar er i tre steg: ni godkänner villkoren, skriver in koden som vi mejlar och skapar en inloggningsnyckel. Fram till det sista steget kan ni rätta det ni har skrivit, eller avbryta. Efter det gäller avtalet. Vi sparar vilken version ni har godkänt och vilken dag, och dagen står under Inställningar.",
+      "name": "Ni anger vad organisationen heter, vilken adress den har, och vem som är kontaktperson, med vilken befattning. Se till att det stämmer, och att kontaktpersonen vet om det och har läst <privacy>vad vi sparar</privacy>. Om något ändras skriver ni in det under Inställningar.",
+      "gdpr": "<gdpr>GDPR-avtalet</gdpr> är en del av det här avtalet. Säger de olika saker är det GDPR-avtalet som gäller."
+    },
+    "what": {
+      "title": "Vad Uhoh är och inte är",
+      "reports": "Folk skannar er dekal och rapporterar ett problem, utan att säga vilka de är. De som ni har utsett till ansvariga läser rapporten och ser till att problemet blir löst. Den som rapporterar väljer när ni får rapporten. Nästa morgon är säkrast, eftersom klockslaget kan avslöja vem som skickade den. Kan det inte vänta kommer den direkt.",
+      "judge": "Vi läser inte rapporterna, och har ingen nyckel som öppnar dem. Det är alltid ni som bedömer dem och gör något åt dem.",
+      "law": "Uhoh är för det lilla som går bra i dag men kan gå illa en dag, och som annars inte blir sagt. Olyckor och tillbud rapporterar ni i ert eget system, som vanligt. Uhoh ersätter inte det, och inte ert eget arbete med säkerhet. Allt som lagen kräver av er gäller som vanligt, till exempel att undersöka risker och att anmäla allvarliga olyckor och tillbud till Arbetsmiljöverket. Det gäller också det ni får veta genom Uhoh. Se till att folk alltid kan säga till på något annat sätt också.",
+      "not": "Uhoh är inte till för nödlägen: då säger man till någon direkt, och ringer 112. Den som svarar att någon kan skadas allvarligt eller dö, eller att det redan har hänt något, kan inte skicka rapporten, utan får veta vart man vänder sig i stället. Men vi läser inte rapporterna, så något allvarligt kan komma fram ändå. När en rapport inte kan vänta mejlar vi era ansvariga på en gång, men vi kan inte lova att mejlet kommer fram eller att någon läser det i tid. Är det många samma dag kan mejlet dröja till nästa morgon, men rapporterna syns direkt. Uhoh är inte heller en visselblåsarkanal."
+    },
+    "price": {
+      "title": "Vad det kostar",
+      "text": "Ingenting. Om vi någon gång vill ta betalt frågar vi er först. Utan ett ja från er blir ni aldrig skyldiga oss något."
+    },
+    "blame": {
+      "title": "Inget namn, ingen skuld",
+      "text": "Ingen hos er får försöka ta reda på vem som har skickat en rapport. Ingen får straffas eller behandlas sämre för att ha rapporterat, eller för att någon tror det.",
+      "police": "Är själva rapporten ett brott, till exempel ett hot, så anmäl den till polisen. Då är det deras sak att utreda vem det var."
+    },
+    "you": {
+      "title": "Vad ni ansvarar för",
+      "key": "<b>Nyckeln.</b> De tolv orden är det enda som öppnar rapporterna. Vi har ingen kopia, och kan inte hjälpa er om ni tappar bort dem.",
+      "managers": "<b>De ansvariga.</b> Ni bestämmer vilka de är, och tar bort dem som slutar. Vi skriver till deras mejladresser om avtalet, så minst en av dem måste fungera.",
+      "people": "<b>Alla andra.</b> Berätta för dem som kan rapportera vad Uhoh är till för och vad det inte är till för, hur ni använder det, vilka som läser rapporterna, och vem de ska säga till direkt när något är akut eller allvarligt. Enligt GDPR är det också ni som berättar vad som händer med uppgifterna. Vad vi gör med dem står på sidan om <privacy>vad vi sparar</privacy>.",
+      "words": "<b>Det ni skriver.</b> Inget olagligt, och inga namn i det som alla kan läsa.",
+      "public": "<b>Myndigheter och skolor.</b> Om ni är en myndighet, styrs av en kommun eller region, driver en skola eller förskola, också en fristående, eller följer offentlighetsprincipen av något annat skäl, kan rapporterna vara allmänna handlingar. Då ansvarar ni för att lämna ut dem när någon har rätt till det, och för att de får raderas. Åtgärdade rapporter raderas automatiskt efter ett år, och allt raderas direkt när ni lämnar Uhoh. Behöver ni ha dem längre, spara dem i en fil först.",
+      "use": "<b>Hur ni använder Uhoh.</b> Inte för att skada någon, inte för att störa tjänsten och inte för att komma åt det som är andras."
+    },
+    "we": {
+      "title": "Vad ni kan vänta er av oss",
+      "best": "Vi gör vårt bästa för att Uhoh ska fungera och vara säkert. Men det är gratis, och ni får det som det är. Vi kan inte lova att det alltid är igång, att det är felfritt eller att varje rapport kommer fram.",
+      "better": "Vi får ändra Uhoh och göra det bättre. Tar vi bort något viktigt säger vi till minst 30 dagar före."
+    },
+    "data": {
+      "title": "Era uppgifter",
+      "yours": "Rapporterna och allt annat som ni lägger in är ert. Vi använder det bara för att sköta tjänsten åt er. Tjänsten, namnet och bilderna är våra. Dem får ni använda så länge avtalet gäller, och ni får skriva ut hur många dekaler ni vill. Källkoden är öppen och har en egen licens: GNU AGPL, version 3.",
+      "file": "Ni kan när som helst spara alla rapporter i en fil, under Inställningar. De som väntar till nästa morgon kommer med då. Där finns allt som går att ta med: problemen, platserna, vad som kan hända, dagarna, vad som är åtgärdat och alla kommentarer, även de offentliga. Filen är i formatet CSV (UTF-8), med en rad för varje rapport, namnen på kolumnerna överst och semikolon mellan dem, eller komma om sidan är på engelska. Dagar skrivs som 2027-01-31. Excel och de flesta andra system kan läsa filen. De ansvarigas mejladresser står i inställningarna.",
+      "move": "Ni kan när som helst byta till en annan tjänst, eller ta hand om uppgifterna själva. Det finns ingen uppsägningstid och ingen avgift, och ni har den tid ni behöver, alltid minst 30 dagar. Uhoh fungerar som vanligt, och uppgifterna är lika skyddade, ända tills ni trycker på Radera allt. Vi hjälper till om det behövs, och säger till om något kan störa bytet.",
+      "where": "Databasen finns i EU. Cloudflare, som driver våra servrar, är ett amerikanskt företag, så både EU:s och USA:s lagar gäller för dem. Om en myndighet utanför EU vill ha ut era uppgifter lämnar vi bara ut dem om EU:s regler tillåter det, och vi säger till er först om vi får. Rapporterna är låsta, och varken vi eller Cloudflare har nyckeln."
+    },
+    "illegal": {
+      "title": "Om du ser något olagligt",
+      "tell": "Skriv till <write>{email}</write>, på svenska eller engelska. Berätta vad det står, varför det är olagligt och vilket ID det gäller, för vi kan inte läsa det själva. Skriv gärna vad du heter, och att det stämmer så vitt du vet. En människa läser det du skickar. Du får veta att det har kommit fram, och sedan vad vi bestämmer och varför.",
+      "authorities": "Myndigheter når oss på samma adress, på svenska eller engelska.",
+      "close": "Vi kan ta bort det, och stänga av den som bryter mot avtalet. Då talar vi om varför."
+    },
+    "wrong": {
+      "title": "Om vi gör fel",
+      "cap": "Vi ersätter er direkta skada, men sammanlagt högst ett prisbasbelopp per år. Vi ersätter inte indirekt skada, som utebliven vinst, förlorad tid eller förlorade uppgifter.",
+      "force": "Vi ansvarar inte för det som vi inte råder över och inte rimligen kunde ha räknat med, som krig, strejk eller avbrott på internet.",
+      "limits": "Gränserna gäller inte om vi har gjort fel med flit eller varit grovt vårdslösa. De rör inte heller det som GDPR ger enskilda personer rätt till, eller något annat som lagen inte låter oss avtala bort. Den som får en sanktionsavgift enligt GDPR betalar den själv."
+    },
+    "changes": {
+      "title": "Om avtalet ändras",
+      "mail": "Vill vi ändra villkoren eller GDPR-avtalet mejlar vi alla era ansvariga och berättar vad som är nytt. Ändringen gäller för er först när någon av er har godkänt den i Uhoh. Tills dess gäller det ni har godkänt tidigare.",
+      "no": "Vill ni inte godkänna den behöver ni inte göra något. Kan vi inte fortsätta på de gamla villkoren får vi avsluta avtalet, på det sätt som står i nästa del.",
+      "owner": "Om ett annat företag tar över Uhoh får avtalet följa med, på samma villkor. Det säger vi till om minst 30 dagar före."
+    },
+    "end": {
+      "title": "När avtalet tar slut",
+      "you": "Ni kan lämna Uhoh när ni vill. Tryck på Radera allt, under Inställningar. Då tar avtalet slut, och allt ni har raderas direkt. Vi försöker mejla alla era ansvariga för att bekräfta det, och kopiorna är borta inom en månad.",
+      "we": "Vi kan avsluta avtalet genom att mejla era ansvariga tre månader före. Sedan har ni minst 30 dagar på er att spara era rapporter, innan vi raderar allt.",
+      "breach": "Om ni bryter mot avtalet säger vi till, och ni får 30 dagar på er att rätta till det. Är det allvarligt, eller kräver lagen det, får vi stänga av era dekaler direkt. Då talar vi om varför, och ni har minst 30 dagar på er att spara era rapporter, innan vi raderar allt."
+    },
+    "law": {
+      "title": "Lag och språk",
+      "court": "Svensk lag gäller. Blir vi oense försöker vi först lösa det tillsammans. Går inte det avgörs det i svensk domstol.",
+      "language": "Avtalet finns på svenska och engelska. Säger de olika saker är det svenskan som gäller."
+    },
+    "us": {
+      "title": "Vilka vi är",
+      "text": "{us}. Skriv till oss på <write>{email}</write>, på svenska eller engelska. Där kan ni också få äldre versioner av avtalet."
+    }
+  },
+  "Gdpr": {
+    "title": "GDPR-avtal <em>mellan oss.</em>",
+    "intro": "Det här är personuppgiftsbiträdesavtalet mellan er organisation och {company}. Ni bestämmer över uppgifterna, och vi tar hand om dem åt er. Det gäller från den dag någon hos er godkänner det. Den här versionen är från den {version, date, long}. Har ni godkänt en äldre version gäller den tills någon av er godkänner den här.",
+    "clauses": {
+      "title": "EU:s egna klausuler",
+      "text": "Avtalet består av EU:s standardavtalsklausuler för personuppgiftsbiträden, <clauses>genomförandebeslut (EU) 2021/915</clauses>, ord för ord utom en punkt, och av bilagorna här nedanför. Klausulerna går före våra <terms>villkor</terms>.",
+      "choices": "Där EU låter oss välja gäller det här. I klausulerna 1, 8 och 9 är det alternativ 1, alltså GDPR. Klausul 5, om att fler kan ansluta sig, är inte med. I klausul 7.7 är det alternativ 2, och tiden är 30 dagar.",
+      "except": "Punkten som inte är med är 7.7 e. Enligt den ska ni själva kunna säga upp våra avtal med underleverantörerna om vi går i konkurs eller inte längre finns. Det går inte alla med på. Era rapporter är ändå låsta med er egen nyckel, och ni kan radera allt själva så länge Uhoh är igång."
+    },
+    "parties": {
+      "title": "Bilaga I: Parterna",
+      "controller": "<b>Personuppgiftsansvarig.</b> Er organisation, med det namn, den adress, den kontaktperson, den befattning och den mejladress som ni har angett. Hos oss har ni det ID som står på dekalen och i inställningarna.",
+      "processor": "<b>Personuppgiftsbiträde.</b> {us}. Kontaktperson: {contact}, <write>{email}</write>.",
+      "signed": "<b>Underskrift.</b> Båda är bundna från den dag någon hos er godkänner avtalet. Dagen står i inställningarna."
+    },
+    "processing": {
+      "title": "Bilaga II: Uppgifterna",
+      "people": "<b>Vilka de handlar om.</b> De som rapporterar, de som nämns i en rapport eller en kommentar, och era ansvariga.",
+      "data": "<b>Vilka de är.</b> Rapporterna: problemet, platsen, vad som kan hända och dagen. Det som era ansvariga skriver. Deras mejladresser och språk. Vem som har rapporterat sparar vi aldrig. Vad som händer med ip-adresser står i bilaga III.",
+      "sensitive": "<b>Känsliga uppgifter.</b> Sådana frågar vi inte efter. Om någon ändå skriver till exempel hur en kollega mår är det låst som allt annat, och bara era ansvariga kan läsa det.",
+      "nature": "<b>Vad vi gör.</b> Vi tar emot uppgifterna, sparar dem, lämnar dem till era ansvariga, mejlar när det finns något nytt, och raderar.",
+      "purpose": "<b>Varför.</b> För att ni ska få veta vad som borde fixas, och kunna åtgärda det.",
+      "time": "<b>Hur länge.</b> Så länge avtalet gäller. En öppen rapport finns kvar tills ni raderar den, och en åtgärdad raderas ett år efter den senaste ändringen. När ni lämnar Uhoh raderas allt direkt, och kopiorna är borta inom en månad."
+    },
+    "safety": {
+      "title": "Bilaga III: Säkerheten",
+      "locked": "<b>Låst redan i mobilen.</b> Varje rapport låses innan den skickas, med standarden HPKE (RFC 9180) och AES-256. Bara er egen nyckel öppnar den, och den har vi inte. Dagen, och om rapporten kan vänta, skickas också olåst, så att servern vet när ni ska få den. Era kommentarer låses på samma sätt.",
+      "database": "<b>Inget att läsa i databasen.</b> Där finns bara slumpade ID:n, hashvärden, låst text, siffror, den halva av era nycklar som bara kan låsa och den halva av inloggningsnycklarna som bara kan kontrollera en inloggning. Servern har ingen nyckel till den låsta text som kommer in, och varje rapports ID skapas i mobilen. Servern kan därför bara kontrollera formen på dem, och på nycklarna. Den som har er dekal, eller är inloggad som ansvarig hos er, kan med flit skriva något annat i samma form. Era ansvarigas adresser är låsta med en nyckel som inte ligger i databasen. Det ni har angett om organisationen och kontaktpersonen är låst med en nyckel som vi bara har på papper.",
+      "traces": "<b>Spår av den som rapporterar.</b> I rapporten står dagen, men inte klockslaget eller vem det var. På vägen till oss går den genom bunny.net, som ser mobilens ip-adress, vilken organisation rapporten är till, vilken dag det är och om den kan vänta. Men de kan inte läsa resten, och de för ingen logg. De tar bort adressen innan rapporten når oss. De skickar med land, region, språk och några tekniska uppgifter om mobilen, men det är inget som någon sparar. Därför visar inget av det som sparas vem som skickade den, inte ens för oss. Kopiorna av databasen kan visa när en rapport kom in, i högst 30 dagar. Det kan era ansvariga inte se om de får den nästa morgon, tillsammans med alla andra från samma dag. Den som rapporterar kan välja att den ska fram direkt. Då får era ansvariga ett mejl, och det visar när den kom, även i Cloudflares logg över våra mejl. Men ert eget wifi och VPN, och mobilerna och datorerna som ni äger eller styr, kan visa vem som har öppnat sidan. Därför ber sidan dem som har något känsligt att använda sin egen mobil, utan wifi och VPN, och att vänta några dagar om de kom dit på annat sätt. Dekalen säger inget om det.",
+      "log": "<b>Loggen över besök.</b> Cloudflare har en över alla besök på webbplatsen de senaste 31 dagarna, som vi själva ansvarar för. Där står ip-adressen, klockslaget, sidan, webbläsaren och vilken sorts mobil eller dator det var, även för era ansvariga. Om en rapport står bara att den kom genom bunny.net, inte vilken det var, till vem eller från vilken mobil. I vår egen logg finns inga ip-adresser.",
+      "login": "<b>Inloggningen.</b> Med en inloggningsnyckel i den ansvarigas egen mobil eller dator, som frågar efter ansiktet, fingret eller pinkoden. Det räcker inte att komma åt mejlen: den som är ny, eller har tappat bort sin inloggningsnyckel, behöver en inbjudan från en av era ansvariga, eller från oss om ingen av dem kan. Man loggas ut efter ett dygn, eller när ingen har använt sidan på en timme. Tills ni har gjort er första nyckel gäller bara dygnet.",
+      "access": "<b>Vi som driver Uhoh.</b> Alla hos oss som kan ändra tjänsten loggar in i två steg, och har tystnadsplikt.",
+      "traffic": "<b>På vägen.</b> Allt skickas krypterat, och sidorna kör bara vår egen kod.",
+      "backup": "<b>Om något går sönder.</b> Vi kan återställa databasen till vilken minut som helst de senaste 30 dagarna.",
+      "tests": "<b>Tester.</b> Före varje ny version kör vi tester som försöker ta sig in, och letar efter kända säkerhetshål i det vi bygger på.",
+      "cleaning": "<b>Städning.</b> Varje natt raderas det som har blivit för gammalt.",
+      "rights": "<b>Om någon frågar efter sina uppgifter.</b> Era ansvariga kan själva söka, spara och radera allt i Uhoh. Frågar någon oss säger vi till er.",
+      "impact": "<b>Om ni behöver bedöma riskerna.</b> Måste ni göra en konsekvensbedömning, eller fråga IMY till råds, beskriver vi hur Uhoh fungerar och skyddar uppgifterna, och svarar på era frågor.",
+      "leak": "<b>Om något läcker.</b> Vi mejlar era ansvariga så fort vi kan. Vi berättar vad som har hänt, vilka slags uppgifter och ungefär hur många personer det rör, vad det kan leda till och vad vi gör åt det. Det vi inte vet då berättar vi så snart vi vet. Frågor svarar vi på via <write>{email}</write>.",
+      "helpers": "<b>Våra underleverantörer.</b> Ni behöver bara vända er till oss. Cloudflare ska hjälpa oss om någon frågar efter uppgifter som de har. De och bunny.net ska säga till oss om något läcker hos dem.",
+      "better": "<b>Om vi ändrar skyddet.</b> Vi får göra det bättre när som helst, men aldrig sämre utan att ni har godkänt det."
+    },
+    "helpers": {
+      "title": "Bilaga IV: Underleverantörer",
+      "bunny": "<b>BunnyWay d.o.o.</b> Dunajska cesta 165, 1000 Ljubljana, Slovenien, support@bunny.net. Driver bunny.net, som skickar vidare det som mobiler som skannar er dekal ber om och skickar, inom EU och utan deras ip-adresser. Kan inte läsa en rapport, och för ingen logg. <bunny>Deras egna underleverantörer</bunny>.",
+      "cloudflare": "<b>Cloudflare, Inc.</b> 101 Townsend Street, San Francisco, CA 94107, USA, dpo@cloudflare.com. Driver våra servrar och har databasen i EU, så länge avtalet gäller. Har kvar varje besök i en logg i 31 dagar, med ip-adressen. För mobiler som skannar er dekal är det bunny.nets. Skickar våra mejl till era ansvariga, och har kvar en logg över dem lika länge. Får låta program gå igenom mejlen för att stoppa bedrägerier och skräppost. Kan ha kvar adresser som mejlen inte kommer fram till, eller där någon har markerat dem som skräppost, tills vi tar bort dem. I mejlen står aldrig vad någon har rapporterat. <cloudflare>Deras egna underleverantörer</cloudflare>.",
+      "abroad": "Cloudflare kan också hantera vissa uppgifter utanför EU. Det godkänner ni, så länge EU:s regler för det följs.",
+      "new": "Vill vi anlita någon annan mejlar vi era ansvariga minst 30 dagar före. Vi väljer bara företag som skyddar uppgifterna lika bra som vi har lovat er. Skriver ni till oss inom den tiden och säger nej får de inte hantera era uppgifter. Hittar vi ingen annan lösning kan vi behöva avsluta avtalet, på det sätt som står i <terms>villkoren</terms>."
+    },
+    "practice": {
+      "title": "Så går det till",
+      "orders": "<b>Era instruktioner.</b> De är det här avtalet, villkoren och det som era ansvariga gör i Uhoh. Vill ni något mer, skriv till oss.",
+      "audit": "<b>Om ni vill granska oss.</b> Skriv till <write>{email}</write>, så får ni det ni behöver. Var och en står för sina egna kostnader."
+    }
+  },
+  "Accessibility": {
+    "title": "Tillgänglighet. <em>Alla ska kunna rapportera.</em>",
+    "intro": "Uhoh ska fungera för alla. Också för den som ser dåligt, inte kan använda en mus eller har svårt att läsa.",
+    "rules": {
+      "title": "Vad vi följer",
+      "text": "Vi följer reglerna i WCAG 2.2, på nivå A och AA. Det är dem som EU:s krav på tillgänglighet bygger på. Det gäller allt på uhoh.app: sidorna, rapporten och det som de ansvariga använder. Vi känner inte till något som bryter mot dem.",
+      "time": "Koden i mejlet när du registrerar dig gäller bara i tio minuter, för säkerhetens skull. Hinner du inte kan du få en ny."
+    },
+    "how": {
+      "title": "Hur vi vet det",
+      "text": "Den {checked, date, long} prövade vi reglerna en i taget. Vi gick själva igenom varje sida och varje steg, på en smal skärm och med större avstånd i texten, med ett program som letar efter fel. Vi provade också att använda sidorna med bara tangentbordet. Programmet letar igen varje gång vi ändrar något."
+    },
+    "unknown": {
+      "title": "Vad vi inte vet",
+      "others": "Ingen utomstående har granskat Uhoh än, och ingen som använder en skärmläsare varje dag har testat det åt oss. Därför kan det finnas fel som vi har missat.",
+      "key": "De ansvariga behöver tolv ord från ett papper första gången de öppnar rapporterna på en ny mobil eller dator, och igen när de har loggat ut. Är orden svåra att läsa eller skriva kan någon annan ansvarig hjälpa till. De går också att klistra in."
+    },
+    "help": {
+      "title": "Om något inte fungerar",
+      "text": "Skriv till <write>{email}</write> och berätta vad du försökte göra. En människa svarar, och vi rättar det så fort vi kan.",
+      "report": "Kan du inte rapportera ett problem i Uhoh, säg det direkt till någon på plats. Vänta inte på oss."
+    }
+  },
+  "Document": {
+    "number": "organisationsnummer {number}",
+    "seat": "säte i {seat}",
+    "vat": "momsregistreringsnummer {vat}"
+  },
+  "NotFound": {
+    "title": "Sidan finns inte.",
+    "home": "Till startsidan"
+  },
+  "Crash": {
+    "title": "Något gick fel.",
+    "text": "Försök igen. Om du ville rapportera något och det fortfarande inte går, säg till en ansvarig direkt.",
+    "button": "Försök igen"
+  },
+  "Report": {
+    "name": "Rapportera problem",
+    "urgent": "<b>Akut fara för liv, egendom eller miljö?</b> Ring 112, varna andra och säg till en ansvarig direkt.",
+    "privacy": "Det här sparar vi",
+    "accessibility": "Tillgänglighet",
+    "back": "Tillbaka",
+    "progress": "Så långt har du kommit",
+    "organization": "Till",
+    "date": "Datum",
+    "before": {
+      "title": "Innan du börjar",
+      "text": {
+        "sensitive": "<b>Ska det vara hemligt att det är du som rapporterar?</b> Skanna QR-\u2060dekalen med egen mobil utan wifi och VPN, annars kan du spåras. För sent? Ingen panik, stäng sidan och vänta några dagar.",
+        "traces": "Med organisationens wifi, mobil, dator eller länk kan de se att du öppnat sidan. Skriv inget som bara du kan veta."
+      },
+      "still": "Stoppa bilden som rör sig",
+      "read": "Jag har läst och förstått informationen",
+      "button": "Nästa"
+    },
+    "danger": {
+      "label": "Problem",
+      "title": "Vad har du märkt?",
+      "ask": "Något litet som kan gå illa en dag",
+      "example": "Alla tar genvägen genom förrådet",
+      "rule": "Inga namn.",
+      "button": "Nästa"
+    },
+    "place": {
+      "label": "Plats",
+      "title": "Var gäller det?",
+      "ask": "Med några få ord",
+      "example": "Förrådet",
+      "button": "Nästa"
+    },
+    "risk": {
+      "label": "Kan hända",
+      "title": "Vad kan hända?"
+    },
+    "stop": {
+      "title": "Det här är inget för Uhoh.",
+      "emergency": "Är det akut? Ring 112.",
+      "text": "Din rapport är inte skickad. Säg till chefen, styrelsen eller någon annan ansvarig direkt.",
+      "tip": "Vågar du inte säga till? Be någon du litar på att göra det. Om det gäller jobbet kan du också <tip>tipsa Arbetsmiljöverket</tip>."
+    },
+    "when": {
+      "label": "När",
+      "title": "Kan det vänta till i morgon?",
+      "now": {
+        "label": "Nej, skicka direkt",
+        "text": "De ansvariga får ett mejl på en gång. De ser när rapporten kom och kan kanske gissa vem du är, särskilt om din mobil är eller nyss var på jobbets wifi.",
+        "short": "Direkt"
+      },
+      "morning": {
+        "label": "Ja, till nästa morgon",
+        "text": "Säkrast för dig. De ansvariga ser vilken dag det var, men inte klockslaget.",
+        "short": "Nästa morgon"
+      }
+    },
+    "check": {
+      "title": "Det här är hela rapporten.",
+      "name": "Namn",
+      "none": "Inget",
+      "button": "Skicka"
+    },
+    "failed": {
+      "unsure": {
+        "title": "Vi vet inte om rapporten kom fram.",
+        "text": "Försök igen här om en stund, eller när mobilen har bättre täckning. Det blir bara en rapport, hur många gånger du än försöker. Kan det inte vänta, säg till någon direkt."
+      },
+      "refused": {
+        "title": "Inte skickat.",
+        "text": "Rapporten kom inte fram. Försök igen om en stund, eller säg till en ansvarig direkt."
+      },
+      "storage": {
+        "title": "Inte skickat.",
+        "text": "Webbläsaren kunde inte spara rapporten. Kontrollera lagringen, eller tryck på Återställ på sidan för ansvariga."
+      },
+      "button": "Försök igen"
+    },
+    "sending": {
+      "title": "Skickar…"
+    },
+    "sent": {
+      "title": "Skickat.",
+      "now": "De ansvariga får den direkt, utan ditt namn. Men det kan dröja innan någon läser den. Blir det värre, säg till någon direkt.",
+      "morning": "De ansvariga kan inte se vem du är. De får rapporten nästa morgon. Kan det inte vänta, säg till någon direkt.",
+      "button": "Rapportera en till"
+    },
+    "fixed": {
+      "title": "Åtgärdat.",
+      "text": "För att någon sa till.",
+      "deleted": "Raderade rapporter: {count}",
+      "illegal": "Ser du något olagligt här? <tell>Säg till oss</tell>"
+    },
+    "broken": {
+      "title": "QR-\u2060koden fungerar inte.",
+      "text": "Inget har skickats. Säg till en ansvarig direkt."
+    },
+    "late": {
+      "title": "Sidan laddar långsamt.",
+      "text": "Ladda om sidan när mobilen har bättre täckning. Går det fortfarande inte, säg till en ansvarig direkt."
+    },
+    "demo": {
+      "hint": "Bara en demo. Inget skickas på riktigt. <manager>Se vad den ansvariga får</manager>"
+    }
+  },
+  "Risk": {
+    "high": "Allvarligt",
+    "medium": "Lite illa",
+    "low": "Irriterande",
+    "unknown": "Okänt",
+    "answers": {
+      "low": "Ingen gör sig illa",
+      "medium": "Någon gör sig lite illa",
+      "high": "Någon skadas svårt eller dör",
+      "happened": "En olycka har hänt, eller nästan"
+    },
+    "examples": {
+      "low": "Något kan gå sönder eller ta tid.",
+      "medium": "Skrapsår, blåmärke eller stukad fot.",
+      "high": "Bruten arm, fall från stege eller elstöt.",
+      "happened": "Någon skadades, eller kunde ha skadats."
+    }
+  },
+  "Manager": {
+    "name": "Rapporter",
+    "back": "Alla rapporter",
+    "cancel": "Avbryt",
+    "notSaved": "Inte sparat. Försök igen.",
+    "copied": "Kopierat.",
+    "notCopied": "Markera länken och kopiera den själv.",
+    "conflict": "Någon har ändrat rapporten. Läs den senaste versionen innan du försöker igen.",
+    "tabs": {
+      "open": "Öppna",
+      "fixed": "Åtgärdade"
+    },
+    "status": {
+      "open": "Öppen",
+      "fixed": "Åtgärdad"
+    },
+    "filters": {
+      "search": "Sök",
+      "risk": "Kan hända",
+      "allRisks": "Alla nivåer",
+      "place": "Plats",
+      "allPlaces": "Alla platser"
+    },
+    "sort": {
+      "label": "Sortera efter",
+      "risk": "Viktigast",
+      "newest": "Nyast",
+      "oldest": "Äldst"
+    },
+    "below": {
+      "open": "Nya rapporter syns nästa morgon, eftersom klockslaget kan avslöja vem som skickade dem. De som inte kan vänta kommer direkt, och då får ni ett mejl. Försök inte räkna ut vem det var.",
+      "fixed": "Åtgärdade rapporter raderas ett år efter den senaste ändringen. Spara dem i en fil under Inställningar om ni behöver ha dem längre."
+    },
+    "empty": {
+      "open": "Inga öppna rapporter.",
+      "fixed": "Inga åtgärdade rapporter.",
+      "filtered": "Inga rapporter matchar."
+    },
+    "columns": {
+      "risk": "Kan hända",
+      "danger": "Problem",
+      "place": "Plats",
+      "date": "Rapporterad",
+      "comments": "Kommentarer"
+    },
+    "count": "{count} <word>{count, plural, one {kommentar} other {kommentarer}}</word>",
+    "details": {
+      "place": "Plats",
+      "risk": "Kan hända",
+      "date": "Rapporterad",
+      "status": "Status"
+    },
+    "fix": {
+      "button": "Markera som åtgärdad",
+      "done": "Markerad som åtgärdad."
+    },
+    "reopen": {
+      "button": "Öppna igen",
+      "done": "Öppnad igen."
+    },
+    "remove": {
+      "button": "Radera",
+      "ask": "Radera rapporten?",
+      "text": "Kommentarerna försvinner också, även den offentliga. Det går inte att ångra, och raderingen räknas. Är ni en myndighet eller en skola, se först till att ni får radera den.",
+      "confirm": "Radera rapporten",
+      "done": "Raderad."
+    },
+    "choose": {
+      "start": "Välj flera",
+      "count": "{count, plural, one {# vald.} other {# valda.}}",
+      "hidden": "{count, plural, one {# av dem syns inte just nu.} other {# av dem syns inte just nu.}}",
+      "all": "Välj alla som visas",
+      "button": "Radera valda",
+      "ask": "Radera {count, plural, one {# rapport} other {# rapporter}}?",
+      "text": "Kommentarerna försvinner också, även de offentliga. Det går inte att ångra, och raderingarna räknas. Är ni en myndighet eller en skola, se först till att ni får radera dem.",
+      "confirm": "Radera {count, plural, one {# rapport} other {# rapporter}}",
+      "done": "{count, plural, one {# rapport raderad.} other {# rapporter raderade.}}",
+      "failed": "Några är kvar. Någon kan ha ändrat dem, så läs dem innan du försöker igen."
+    },
+    "note": {
+      "title": "Offentlig kommentar",
+      "help": "Alla som skannar QR-\u2060koden kan läsa den här. Inga namn.",
+      "example": "Sladden i köket ligger inte i vägen längre",
+      "none": "Saknas. Ingen har fått veta att det är åtgärdat.",
+      "add": "Lägg till",
+      "addLabel": "Lägg till en offentlig kommentar",
+      "edit": "Ändra",
+      "editLabel": "Ändra den offentliga kommentaren",
+      "save": "Spara"
+    },
+    "comments": {
+      "title": "Kommentarer",
+      "help": "Bara ansvariga kan läsa de här.",
+      "label": "Ny kommentar",
+      "example": "Sladdskydd kommer på fredag",
+      "button": "Kommentera"
+    },
+    "unreadable": {
+      "danger": "Rapporten går inte att öppna",
+      "status": "Okänd",
+      "details": "Vissa uppgifter går inte att öppna. För att skydda det som finns sparat går rapporten inte att ändra.",
+      "place": "Okänd"
+    },
+    "demo": {
+      "hint": "Demo. Det du gör här stannar i din egen webbläsare, och rapporterna syns direkt.",
+      "restart": "Återställ",
+      "storage": "Det går inte att läsa det som är sparat. Kontrollera webbläsarens lagring, eller tryck på Återställ."
+    }
+  },
+  "SignUp": {
+    "title": "Börja gratis",
+    "text": "Inget lösenord, inget betalkort, inget krångel. Gjort för organisationer i Sverige.",
+    "label": "Mejladress",
+    "locked": "Enligt EU:s dataskyddslag, <law>GDPR</law>, måste vi veta vilka ni är och hur vi når er. Det ni skriver här nedanför krypteras innan det skickas, och bara vi har nyckeln. <privacy>Det här sparar vi</privacy>",
+    "name": "Organisationens namn",
+    "address": "Postadress",
+    "addressHelp": "Gata, postnummer och ort.",
+    "person": "Kontaktperson",
+    "position": "Kontaktpersonens befattning",
+    "accept": "Jag godkänner <terms>villkoren</terms> och <gdpr>GDPR-avtalet</gdpr>, och får göra det för min organisation.",
+    "button": "Skicka kod",
+    "failed": "Inte skickat. Försök igen senare."
+  },
+  "NewTerms": {
+    "title": "Ett nytt avtal att godkänna",
+    "news": "Vi har skrivit om avtalet så att det är lättare att läsa. Nytt är att ändringar bara gäller om ni godkänner dem. En punkt i EU:s klausuler är inte med längre: 7.7 e, om våra underleverantörer. Cloudflare skickar nu våra mejl.",
+    "until": "Det gamla avtalet gäller tills någon av er har godkänt det nya. Uhoh fungerar som vanligt under tiden.",
+    "button": "Godkänn",
+    "failed": "Det gick inte. Ladda om sidan och försök igen.",
+    "done": "Tack! Det nya avtalet gäller från och med nu."
+  },
+  "Fields": {
+    "empty": "Skriv något här.",
+    "email": "Skriv en hel mejladress, som namn@exempel.se.",
+    "code": "Koden har åtta siffror."
+  },
+  "Account": {
+    "loading": "Laddar…",
+    "demo": "Prova utan att logga in",
+    "settings": "Inställningar",
+    "logOut": "Logga ut",
+    "offline": {
+      "title": "Servern svarar inte.",
+      "storage": "Webbläsaren kunde inte läsa nyckeln. Kontrollera lagringen och försök igen.",
+      "logoutFailed": "Utloggningen blev inte klar. Kontrollera anslutningen och webbläsarens lagring och försök igen.",
+      "locked": "Du loggas ut i en annan flik.",
+      "button": "Försök igen"
+    },
+    "login": {
+      "title": "Logga in",
+      "text": "Med din inloggningsnyckel, på den här enheten eller i din mobil. Det finns inget lösenord.",
+      "button": "Logga in",
+      "failed": "Det gick inte. Försök igen. Har du tappat bort din inloggningsnyckel kan en annan ansvarig bjuda in dig igen. Finns det ingen annan, skriv till {email}. Blev du aldrig klar med registreringen? Börja om."
+    },
+    "again": {
+      "title": "Logga in igen",
+      "text": "Det var ett tag sedan du loggade in, och det här kräver en ny inloggning. Inget har ändrats än, så gör om det efteråt.",
+      "button": "Logga in",
+      "failed": "Det gick inte. Försök igen."
+    },
+    "known": {
+      "title": "Du kan redan logga in",
+      "text": "Adressen tillhör en ansvarig, så använd din inloggningsnyckel. En adress kan bara finnas i en organisation.",
+      "button": "Logga in",
+      "failed": "Det gick inte. Försök igen. Har du tappat bort din inloggningsnyckel kan en annan ansvarig bjuda in dig igen. Finns det ingen annan, skriv till {email}."
+    },
+    "invited": {
+      "title": "Du är inbjuden",
+      "text": "Bli ansvarig, eller kom in igen med en ny inloggningsnyckel. Först mejlar vi en kod, för att se att adressen är din.",
+      "label": "Mejladress",
+      "button": "Skicka kod",
+      "known": "Jag har en inloggningsnyckel",
+      "failed": "Inte skickat. Vänta en minut och försök igen. En inbjudan fungerar en gång, i en vecka, så du kan behöva en ny.",
+      "saved": "<privacy>Det här sparar vi om dig</privacy>"
+    },
+    "code": {
+      "title": "Kolla din mejl",
+      "text": "Om adressen stämmer är en kod på väg.",
+      "label": "Kod",
+      "button": "Fortsätt",
+      "back": "Skicka en ny kod",
+      "failed": "Det gick inte. Kolla koden, eller skicka en ny."
+    },
+    "passkey": {
+      "title": "Skapa en inloggningsnyckel",
+      "text": "Du loggar in med den i stället för ett lösenord. Den finns i din mobil eller dator, som frågar efter ditt ansikte, ditt finger eller din pinkod. Där kan den heta passkey eller bara nyckel.",
+      "replaces": "Kunde du logga in här förut slutar dina gamla inloggningsnycklar att fungera.",
+      "button": "Skapa inloggningsnyckel",
+      "back": "Börja om",
+      "failed": "Det gick inte. Försök igen, eller använd mobilen om datorn inte kan skapa en. Du kan också börja om i en annan webbläsare."
+    },
+    "key": {
+      "title": "Skriv in er nyckel",
+      "text": "De tolv engelska orden på pappret som skrevs ut för er organisation. Du behöver dem en gång på varje enhet, och igen när du har loggat ut.",
+      "label": "Nyckel",
+      "button": "Öppna",
+      "failed": "Nyckeln fungerar inte. Har någon annan gjort en ny? Be om de nya orden."
+    },
+    "newKey": {
+      "title": "Er nyckel",
+      "text": "De här tolv engelska orden öppnar era rapporter. Vi har ingen kopia. Om ni tappar bort dem kan ingen öppna rapporterna igen, inte ens vi.",
+      "help": "Varje ansvarig behöver dem en gång på varje enhet, och igen efter att ha loggat ut. Safari kan glömma dem efter en vecka utan besök.",
+      "print": "Skriv ut",
+      "button": "Fortsätt"
+    },
+    "paper": {
+      "title": "Kontrollera pappret",
+      "text": "Efter det här visas orden aldrig igen. Skriv ett av dem från pappret. Då vet vi att det är rätt papper.",
+      "label": "Ord nummer {number}",
+      "button": "Fortsätt",
+      "back": "Visa orden igen",
+      "failed": "Det är inte ord nummer {number}. Visa orden igen och jämför med pappret. Skiljer de sig åt, skriv ut på nytt och släng det gamla.",
+      "notSaved": "Vi vet inte om nyckeln sparades. Försök igen, och släng inget papper."
+    },
+    "still": {
+      "title": "Är du kvar?",
+      "text": "Ingen har gjort något här på en stund, så du loggas ut inom två minuter. Det du har skrivit men inte sparat försvinner då.",
+      "button": "Ja, fortsätt"
+    }
+  },
+  "Settings": {
+    "title": "Inställningar",
+    "sticker": {
+      "title": "Dekal",
+      "text": "Sätt upp samma dekal på flera ställen, gärna där folk kan skanna i fred. Alla som skannar den kan rapportera. Berätta vad den är till för: det lilla som kan gå illa en dag, inte olyckor eller sådant som är akut. Be dem använda sin egen mobil, utan wifi eller VPN.",
+      "print": "Skriv ut dekalen",
+      "code": "QR-kod"
+    },
+    "managers": {
+      "title": "Ansvariga",
+      "text": "Alla kan läsa rapporterna och ändra de här inställningarna.",
+      "you": "Du",
+      "remove": "Ta bort",
+      "removeWho": "Ta bort {email}",
+      "ask": "Ta bort {email}?",
+      "warning": "Då går det inte att logga in längre, och öppna inbjudningar slutar fungera. Ni får alla ett mejl om det. Gör en ny nyckel också, om personen kan ha kvar den gamla.",
+      "failed": "Det gick inte. Försök igen."
+    },
+    "invite": {
+      "button": "Bjud in en ansvarig",
+      "label": "Skicka den här länken",
+      "help": "Den fungerar en gång, i en vecka. Den utskrivna nyckeln behövs också. Alla ansvariga får ett mejl när inbjudan används. Den som har tappat bort sin inloggningsnyckel kommer in igen på samma sätt. Ring först, så att du är säker på vem det är.",
+      "copy": "Kopiera länken",
+      "full": "Det finns inte plats för fler ansvariga och öppna inbjudningar. Ta bort en inbjudan som ingen ska använda, eller skriv till {email} om ni behöver fler.",
+      "open": "Öppen inbjudan från {by}, skapad {made}",
+      "removeWhich": "Ta bort inbjudan som skapades {made}",
+      "ask": "Ta bort inbjudan som skapades {made}?",
+      "warning": "Länken slutar fungera. Den som skulle använda den behöver en ny."
+    },
+    "passkeys": {
+      "title": "Dina inloggningsnycklar",
+      "text": "Du loggar in med dem. Ha minst två, på olika enheter, så blir du inte utelåst om mobilen försvinner.",
+      "made": "Skapad {made}",
+      "this": "Används just nu",
+      "remove": "Ta bort",
+      "removeWhich": "Ta bort den som skapades {made}",
+      "ask": "Ta bort inloggningsnyckeln som skapades {made}?",
+      "warning": "Det går inte att logga in med den längre, och inloggningarna med den tar slut. Ta bort den på enheten också.",
+      "button": "Skapa en till",
+      "notMade": "Inte skapad. Försök igen, eller välj en annan enhet om den här redan har en.",
+      "full": "Det får plats {most}. Ta bort en för att skapa en ny.",
+      "failed": "Det gick inte. Försök igen."
+    },
+    "logins": {
+      "title": "Dina inloggningar",
+      "text": "Där du är inloggad just nu. En inloggning slutar gälla efter ett dygn, eller när ingen har använt den på en timme.",
+      "when": "Inloggad {began}, senast använd {used}",
+      "this": "Den här webbläsaren",
+      "button": "Logga ut överallt annars",
+      "failed": "Det gick inte. Försök igen."
+    },
+    "customer": {
+      "title": "Organisation",
+      "text": "Det ni har angett om organisationen och kontaktpersonen är låst, så det kan inte visas här. Skriv in allt på nytt om något har ändrats.",
+      "button": "Ändra",
+      "email": "Kontaktpersonens mejladress",
+      "save": "Spara",
+      "saved": "Sparat.",
+      "failed": "Inte sparat. Försök igen."
+    },
+    "key": {
+      "title": "Nyckel",
+      "text": "Gör en ny om någon annan kan ha sett den. De gamla dekalerna slutar fungera, så skriv ut nya också. Alla ansvariga får ett mejl om det.",
+      "button": "Gör en ny nyckel",
+      "current": {
+        "title": "Skriv in nyckeln ni har nu",
+        "text": "Då går det fortfarande att läsa rapporterna ni redan har.",
+        "label": "Nyckel",
+        "button": "Fortsätt",
+        "failed": "Nyckeln fungerar inte."
+      },
+      "lost": {
+        "button": "Tappat nyckeln?",
+        "title": "Börja om med en ny nyckel?",
+        "text": "Det går inte att ångra.",
+        "reports": "Rapporterna ni har går aldrig att läsa igen. Om någon av er fortfarande kan öppna dem, spara dem som en fil först.",
+        "stickers": "Alla dekaler måste bytas ut.",
+        "managers": "Alla ansvariga behöver de nya orden.",
+        "accept": "Ingen av oss har kvar den gamla nyckeln",
+        "confirm": "Gör en ny nyckel"
+      }
+    },
+    "file": {
+      "title": "Rapporterna som fil",
+      "text": "Alla rapporter med kommentarer, till exempel för Excel. De som väntar till nästa morgon är inte med än. Filen är inte låst, så förvara den säkert.",
+      "button": "Spara filen",
+      "failed": "Inte sparat. Försök igen."
+    },
+    "leave": {
+      "title": "Avtal",
+      "text": "Ni godkände <terms>villkoren</terms> och <gdpr>GDPR-avtalet</gdpr> den {date, date, long}. Ni kan lämna Uhoh när ni vill.",
+      "button": "Radera allt",
+      "ask": "Radera allt?",
+      "warning": "Alla rapporter och kommentarer försvinner, ingen av er kan logga in igen, och dekalerna slutar fungera. Det går inte att ångra. Spara rapporterna först, om ni vill ha kvar dem. Är ni en myndighet eller en skola kan ni vara skyldiga att göra det. Ta ner dekalerna och vänta till nästa morgon innan ni sparar, så att de sista rapporterna kommer med.",
+      "id": "Skriv {id} för att radera allt",
+      "confirm": "Radera allt",
+      "failed": "Det gick inte. Försök igen.",
+      "done": {
+        "title": "Allt är raderat.",
+        "text": "Vi försöker mejla alla ansvariga för att bekräfta det. Ta ner dekalerna, för de fungerar inte längre.",
+        "button": "Till startsidan"
+      }
+    }
+  },
+  "Examples": {
+    "cable": {
+      "danger": "Sladd över golvet vid den blå dörren",
+      "place": "Köket",
+      "comment": "Tejpade fast den så länge. Sladdskydd kommer på fredag."
+    },
+    "bucket": {
+      "danger": "Hinken under läckan har stått där sedan i våras",
+      "place": "Korridoren"
+    },
+    "shortcut": {
+      "danger": "Alla tar genvägen genom förrådet",
+      "place": "Förrådet"
+    },
+    "checklist": {
+      "danger": "Checklistan är så lång att ingen hinner följa den",
+      "place": "Receptionen"
+    },
+    "door": {
+      "danger": "Dörren slår igen i blåsten",
+      "place": "Dörr 3"
+    },
+    "handle": {
+      "danger": "Dörrhandtaget hålls ihop med tejp",
+      "place": "Mötesrummet",
+      "comment": "Ett nytt handtag är beställt",
+      "note": "Nytt dörrhandtag i mötesrummet"
+    },
+    "light": {
+      "danger": "Lampan blinkar hela tiden",
+      "place": "Korridoren",
+      "note": "Ny lampa i korridoren"
+    }
+  },
+  "Email": {
+    "code": {
+      "subject": "Din kod till Uhoh",
+      "text": "{code}\n\nDen fungerar en gång, i tio minuter. Ge den aldrig till någon som frågar efter den.\nOm du inte har bett om den kan du strunta i det här mejlet.\n"
+    },
+    "added": {
+      "subject": "Ny inloggningsnyckel i Uhoh",
+      "text": "Du har fått ännu en inloggningsnyckel i Uhoh.\n\nHar du skapat den själv behöver du inte göra något.\n\nAnnars kan någon annan logga in i ditt namn. Logga in på {address}, ta bort den under Inställningar och logga ut överallt annars. Skriv sedan till oss på {email}\n"
+    },
+    "replaced": {
+      "subject": "Din inloggningsnyckel i Uhoh är utbytt",
+      "text": "Någon har skapat en ny inloggningsnyckel åt dig, med en inbjudan och en kod som vi skickade hit. Dina gamla fungerar inte längre.\n\nVar det du, så behöver du inte göra något.\n\nAnnars har någon annan varit inne i din mejl och kan logga in i ditt namn. Ring en annan ansvarig, som kan ta bort dig direkt och bjuda in dig igen när mejlen är säker. Finns det ingen annan, skriv till oss från en annan adress: {email}\n"
+    },
+    "joined": {
+      "subject": "Ny ansvarig i Uhoh",
+      "text": "{by} har bjudit in {who}, som nu kan logga in i Uhoh.\n\nStämmer det behöver du inte göra något. Är du osäker, ring {by} och fråga.\n\nStämmer det inte, ta bort {who} direkt, under Inställningar. Om det inte var {by} som bjöd in kan någon annan logga in som {by}. Då måste en annan ansvarig ta bort den adressen också. Skriv sedan till oss på {email}\n"
+    },
+    "cameBack": {
+      "subject": "En ansvarig har en ny inloggningsnyckel i Uhoh",
+      "text": "{who} har en ny inloggningsnyckel i Uhoh, efter en inbjudan från {by}. De gamla fungerar inte längre.\n\nStämmer det behöver du inte göra något. Är du osäker, ring {who} och fråga.\n\nStämmer det inte har någon annan varit inne i den mejlen och kan logga in som {who}. Ta bort {who} direkt, under Inställningar, och bjud in igen när mejlen är säker. Om det inte var {by} som bjöd in kan någon annan logga in som {by}. Då måste en annan ansvarig ta bort den adressen också. Skriv sedan till oss på {email}\n"
+    },
+    "letIn": {
+      "subject": "Vi har släppt in en ansvarig i Uhoh",
+      "text": "{who} kan nu logga in i Uhoh som ansvarig. Det är vi som har bjudit in, eftersom vi har fått höra att ingen av er kan logga in längre.\n\nStämmer det behöver du inte göra något.\n\nStämmer det inte har någon lurat oss. Om du kan logga in, ta bort {who} direkt, under Inställningar. Skriv sedan till oss på {email}\n"
+    },
+    "removal": {
+      "subject": "En ansvarig är borttagen i Uhoh",
+      "text": "{by} har tagit bort {who}, som inte längre kan logga in i Uhoh.\n\nStämmer det behöver du inte göra något. Är du osäker, ring {by} och fråga.\n\nStämmer det inte kan någon annan logga in som {by}. Då måste en annan ansvarig ta bort den adressen direkt, under Inställningar. Skriv också till oss på {email}\n"
+    },
+    "newKey": {
+      "subject": "Ny nyckel i Uhoh",
+      "text": "{by} har gjort en ny nyckel. Den gamla och de gamla dekalerna fungerar inte längre.\n\nStämmer det, ha den nya nyckeln till hands nästa gång du läser rapporterna. Är du osäker, ring {by} och fråga.\n\nStämmer det inte kan någon annan logga in som {by}. Då måste en annan ansvarig ta bort den adressen direkt, under Inställningar. Ha kvar den gamla nyckeln, och skriv till oss innan ni gör en till: {email}\n"
+    },
+    "news": {
+      "subject": "Nya rapporter i Uhoh",
+      "text": "Någon har rapporterat ett problem.\n\nLogga in på {address} för att läsa.\n"
+    },
+    "urgent": {
+      "subject": "En rapport i Uhoh som inte kan vänta",
+      "text": "Någon har rapporterat ett problem som inte kan vänta till i morgon.\n\nLogga in på {address} för att läsa. Sortera efter Nyast för att hitta den.\n"
+    },
+    "notice": {
+      "subject": "Nytt avtal för Uhoh",
+      "text": "{news}\n\nLäs det nya avtalet på {terms}\n\nLogga sedan in på {address} och godkänn det, om du får göra det för din organisation. Det gamla avtalet gäller tills någon av er har gjort det. Uhoh fungerar som vanligt under tiden.\n"
+    },
+    "gone": {
+      "subject": "Allt är raderat i Uhoh",
+      "text": "Någon av er har tryckt på Radera allt. Era rapporter, era kommentarer och era mejladresser är raderade, och avtalet med oss är slut.\n\nDekalerna fungerar inte längre, så ta ner dem. Kopiorna av databasen är borta inom en månad.\n"
+    },
+    "message": {
+      "subject": "Meddelande till {name} från Uhoh",
+      "text": "{email} har skrivit till {name} på startsidan:\n\n{text}\n\nSvara på det här mejlet, så går svaret direkt dit.\n"
+    },
+    "from": "Uhoh drivs av {company}, organisationsnummer {number}, med säte i {seat}.\n"
+  }
+}

@@ -1,0 +1,36 @@
+/* Four in a row, close together, so they belong to the hero above. The next section adds the other half
+   of the space below. */
+.badges {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 12rem));
+  justify-content: center;
+  gap: 2rem 1.5rem;
+  padding-block: 1rem calc(var(--space) / 2);
+  font: 600 1.125rem/1.2 var(--font-display);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.badges li {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: 0.75rem;
+}
+
+/* At this size the crayon is as thick as in the hero. */
+.badges img {
+  width: 4.5rem;
+  height: auto;
+  background: var(--paper);
+  forced-color-adjust: none; /* see globals.css */
+}
+
+/* Two by two. */
+@media (width <= 760px) {
+  .badges {
+    grid-template-columns: repeat(2, minmax(0, 12rem));
+    column-gap: 1rem;
+    font-size: 1.0625rem;
+  }
+}

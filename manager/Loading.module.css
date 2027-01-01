@@ -1,0 +1,18 @@
+.loading {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+}
+
+/* The word is there, but only the ring shows. */
+.loading p {
+  width: 3rem;
+  height: 3rem;
+  overflow: hidden;
+  border: 4px solid var(--line);
+  border-top-color: var(--ink);
+  border-radius: 50%;
+  text-indent: 100%;
+  white-space: nowrap;
+  animation-duration: 0.8s;
+}

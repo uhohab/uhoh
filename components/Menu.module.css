@@ -1,0 +1,64 @@
+.toggle {
+  display: none;
+}
+
+.links {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.links :is(a, button) {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+/* The page that shows now. */
+.links [aria-current] {
+  background: var(--accent-soft);
+}
+
+@media (hover: hover) {
+  .links :is(a, button):hover {
+    background: var(--accent-soft);
+  }
+}
+
+/* The links move into a panel. It hangs from the header row, the nearest parent with a position. */
+@media (width <= 56.25rem) {
+  /* The menu button stands to the right of everything else in the header. */
+  .nav {
+    order: 1;
+  }
+
+  .toggle {
+    display: grid;
+  }
+
+  .links {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 0;
+    display: none;
+    width: min(100%, 20rem);
+    padding: 0.5rem;
+    border-radius: 20px;
+    background: var(--white);
+    box-shadow: 0 1.5rem 3rem rgb(var(--ink-rgb) / 20%);
+  }
+
+  .links[data-open="true"] {
+    display: grid;
+  }
+
+  .links :is(a, button) {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 1.125rem;
+    text-align: start;
+  }
+}

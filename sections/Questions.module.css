@@ -1,0 +1,45 @@
+.list details {
+  border-bottom: 1px solid var(--line);
+}
+
+.list details:first-child {
+  border-top: 1px solid var(--line);
+}
+
+.list summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: var(--inset);
+  font-size: 1.1875rem;
+  font-weight: 600;
+  line-height: 1.3;
+  list-style: none;
+  cursor: pointer;
+}
+
+/* Safari's own arrow. `list-style` above removes it in the other browsers. */
+.list summary::-webkit-details-marker {
+  display: none;
+}
+
+.list svg {
+  flex: none;
+}
+
+.list path {
+  transform-origin: center;
+  transition: transform 0.2s var(--ease);
+}
+
+/* The plus turns into a cross. */
+.list [open] path {
+  transform: rotate(45deg);
+}
+
+.list p {
+  max-width: 38rem;
+  padding-bottom: var(--inset);
+  color: var(--muted);
+}

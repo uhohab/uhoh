@@ -1,0 +1,18 @@
+/* Across the page, above what they came for. */
+.news {
+  background: var(--accent-soft);
+}
+
+.news > div {
+  padding-block: var(--inset);
+}
+
+.news h2 {
+  font-size: 1.125rem;
+  letter-spacing: 0;
+}
+
+.news p {
+  max-width: 45rem;
+  outline: 0; /* the focus only goes here to be read aloud */
+}

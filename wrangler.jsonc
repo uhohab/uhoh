@@ -1,0 +1,71 @@
+// The server and the site, for Cloudflare. They are one Worker: the site is plain files in out/. Requests to /api, and
+// to anything that isn't a file, go to server/index.ts.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "uhoh",
+  "main": "server/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "send_metrics": false,
+
+  // One address, and no others. Least of all that of the stickers, in lib/company.ts: phones would then come straight
+  // to Cloudflare, which logs their internet addresses.
+  "routes": [{ "pattern": "uhoh.app", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "out",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
+  },
+
+  // SECRETS has the names of the server's own secrets, the newest first. There is only one, except while it is being
+  // replaced: see server/relock.ts.
+  "vars": {
+    "SITE": "https://uhoh.app",
+    "SENDER": "noreply@uhoh.app",
+    "SECRETS": ["SECRET"],
+  },
+  // Without them, nothing can be published. INBOX_ is where the form on the start page sends messages to each of us.
+  "secrets": {
+    "required": ["INBOX_HENRIC", "INBOX_VANJA", "SECRET"],
+  },
+
+  // The emails go out through Cloudflare too. infra/email.tf lets them come from our domain.
+  "send_email": [{ "name": "EMAIL" }],
+
+  // infra/database.tf makes it, and gives the ID.
+  // Copies last 30 days, as the GDPR agreement says, only on the paid plan.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "uhoh",
+      "database_id": "4ebe56cf-7952-4444-88c8-ac625e70157d",
+      "preview_database_id": "local", // the one on your own computer, so that it stays the same whatever the ID above is
+      "migrations_dir": "server/migrations",
+    },
+  ],
+  "ratelimits": [
+    // All limits are approximate and separate for each Cloudflare location. Logins count for each internet address,
+    // which a whole office can share, or for the start of it with IPv6: see server/login.ts. Reports count for each
+    // organization, never for each phone. Everything else that a manager does counts for that manager: a list of 5,000
+    // reports takes 100 requests. docs/security.md has all limits.
+    { "name": "LOGIN_LIMIT", "namespace_id": "2001", "simple": { "limit": 30, "period": 60 } },
+    { "name": "REPORT_LIMIT", "namespace_id": "2002", "simple": { "limit": 60, "period": 60 } },
+    { "name": "MANAGER_LIMIT", "namespace_id": "2003", "simple": { "limit": 600, "period": 60 } },
+  ],
+  "triggers": { "crons": ["17 4 * * *"] }, // 5:17 in Sweden, 6:17 in the summer. After the day has begun: see lib/day.ts
+
+  // Only the lines that server/log.ts writes. The other kinds of log hold the internet address of everyone who visits
+  // the site. So does the one that Cloudflare keeps, which we can't turn off. The phones that report aren't in any of
+  // them, as they go through bunny.net: see docs/security.md.
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "invocation_logs": false },
+    "traces": { "enabled": false },
+    "issues": { "enabled": false },
+  },
+
+  // On your own computer. Not 127.0.0.1, as passkeys only work on a site with a name.
+  "dev": { "ip": "localhost", "port": 8787 },
+}

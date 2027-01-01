@@ -1,0 +1,54 @@
+.notice {
+  padding: 0.875rem 1rem;
+  border-radius: 1rem;
+  background: var(--accent-soft);
+  line-height: 1.4;
+}
+
+.notice ul {
+  display: grid;
+  gap: 0.375rem;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+/* The phone stands beside the words, also when they take many lines. */
+.urgent {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.urgent button {
+  flex: none;
+}
+
+.urgent img {
+  display: block;
+  width: 3rem;
+  height: auto;
+}
+
+.urgent button[aria-pressed="false"] img {
+  animation: ring 1.6s ease-in-out infinite;
+}
+
+/* It shakes, and is still for a while before the next time. */
+@keyframes ring {
+  6%,
+  18%,
+  30%,
+  42% {
+    transform: rotate(-9deg);
+  }
+
+  12%,
+  24%,
+  36% {
+    transform: rotate(9deg);
+  }
+
+  50% {
+    transform: none;
+  }
+}

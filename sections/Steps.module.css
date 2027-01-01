@@ -1,0 +1,33 @@
+/* A line above each step. */
+.steps li {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+  padding-top: var(--inset);
+  border-top: 1px solid var(--ink);
+}
+
+.steps em {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.steps p {
+  color: var(--muted);
+}
+
+/* The number moves to the left of its heading and text. */
+@media (width <= 760px) {
+  .steps {
+    --gap: 2rem;
+  }
+
+  .steps li {
+    grid-template-columns: 3.25rem minmax(0, 1fr);
+  }
+
+  .steps em {
+    grid-row: span 2;
+    font-size: 2.25rem;
+  }
+}

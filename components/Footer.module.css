@@ -1,0 +1,55 @@
+.footer {
+  --focus: 3px solid var(--white); /* the usual dark ring doesn't show on this background */
+
+  padding-block: var(--inset);
+  background: var(--ink);
+  color: var(--white);
+}
+
+.row,
+.row ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+}
+
+.row ul {
+  row-gap: 0;
+}
+
+.row li a {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-weight: 550;
+}
+
+.company {
+  width: 100%; /* a line of its own */
+  font-size: 0.9375rem;
+  opacity: 0.75;
+}
+
+.company span {
+  white-space: nowrap; /* never breaks at the hyphen */
+}
+
+@media (hover: hover) {
+  .row li a:hover {
+    text-decoration: underline;
+  }
+}
+
+@media (width <= 480px) {
+  .row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media print {
+  .footer {
+    display: none;
+  }
+}

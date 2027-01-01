@@ -1,0 +1,20 @@
+.slip {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: var(--accent-soft);
+}
+
+/* Stack the label and value when a second column would split short words. */
+@container (width >= 16rem) {
+  .slip div {
+    display: grid;
+    grid-template-columns: 5.75rem minmax(0, 1fr);
+  }
+}
+
+.slip dd {
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}

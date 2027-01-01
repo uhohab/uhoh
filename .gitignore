@@ -1,0 +1,50 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# What went wrong in npm run test:browser
+/test-results/
+
+# misc
+.DS_Store
+*.pem
+*.key
+
+# secrets
+.env*
+.dev.vars*
+
+# python
+__pycache__/
+.ruff_cache/
+
+# Local databases, backups and private exports
+.wrangler/
+*.sqlite*
+*.db
+*.sql
+!/server/migrations/*.sql
+customers*.json
+*.csv
+
+# Can hold codes, logins or the words of a key: saved logs, recordings from the browser and printed pages
+*.log
+*.har
+*.pdf
+
+# Only for us, if it ends up here
+/internal/
+/archive/
+
+# OpenTofu: what is built, with our own addresses in it, and the values that are only ours
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfplan

@@ -1,0 +1,18 @@
+# What Cloudflare sends along with every file of the site. The policy here is the same for all of them.
+# scripts/lock-pages.ts puts a stricter one in each page, which only lets the scripts in it run that it was built with.
+# Browsers follow both: change them together.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src-attr 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+  Cross-Origin-Opener-Policy: same-origin
+  Permissions-Policy: camera=(), geolocation=(), microphone=()
+  Referrer-Policy: no-referrer
+  Strict-Transport-Security: max-age=63072000; includeSubDomains
+  X-Content-Type-Options: nosniff
+
+# The ! takes away the one that Cloudflare sets, which doesn't say how the letters are written.
+/*.svg
+  ! Content-Type
+  Content-Type: image/svg+xml; charset=utf-8
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable

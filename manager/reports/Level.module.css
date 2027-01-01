@@ -1,0 +1,23 @@
+/* The word says it as well as the color, for those who can't tell them apart. */
+.level {
+  display: inline-block;
+  min-width: 6.5rem; /* all as wide, as they stand in a column */
+  padding: 0.15rem 0.5rem;
+  border-radius: 0.375rem;
+  background: var(--line); /* for a report that can't be opened */
+  font-size: 0.875rem;
+  font-weight: 650;
+  text-align: center;
+}
+
+.level[data-level="low"] {
+  background: var(--low);
+}
+
+.level[data-level="medium"] {
+  background: var(--medium);
+}
+
+.level[data-level="high"] {
+  background: var(--high);
+}

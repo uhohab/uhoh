@@ -1,0 +1,60 @@
+.open {
+  --control: 3.5rem;
+
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1.5rem;
+}
+
+/* The drawing is all there is to see of the button. */
+.open button {
+  border: 0;
+  border-radius: 50%;
+  background: none;
+}
+
+.open img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dialog {
+  width: min(100% - 2 * var(--gutter), 30rem);
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: var(--inset);
+  border: 0;
+  border-radius: var(--radius-panel);
+  background: var(--white);
+  color: var(--ink);
+  overflow-y: auto;
+}
+
+.dialog[open] {
+  display: grid;
+  gap: 1rem;
+}
+
+.dialog::backdrop {
+  background: rgb(var(--ink-rgb) / 60%);
+}
+
+.dialog h3 {
+  padding-right: 3rem; /* room for the button that closes it */
+}
+
+.dialog p {
+  overflow-wrap: anywhere;
+}
+
+.dialog p:empty {
+  display: none;
+}
+
+/* Last in the form, so that a field gets the focus first. */
+.close {
+  position: absolute;
+  top: var(--inset);
+  right: var(--inset);
+}

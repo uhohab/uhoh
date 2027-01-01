@@ -1,0 +1,21 @@
+.message h1 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+/* Not at once, as the widget is normally there by then. It isn't movement, so it also waits for those who want none. */
+.late {
+  animation: wait 6s !important;
+}
+
+@keyframes wait {
+  from,
+  to {
+    visibility: hidden;
+  }
+}
+
+.links {
+  font-size: 0.9375rem;
+}

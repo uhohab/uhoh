@@ -1,0 +1,14 @@
+.box {
+  position: relative;
+  forced-color-adjust: none; /* see globals.css */
+}
+
+/* Fills the box with some air around it, and always stands at the bottom. */
+.box img {
+  position: absolute;
+  inset: 9% 8% 7%;
+  width: 84%;
+  height: 84%;
+  object-fit: contain;
+  object-position: 50% 100%;
+}

@@ -1,0 +1,77 @@
+.skip {
+  position: fixed;
+  z-index: 30;
+  top: 0.75rem;
+  left: 0.75rem;
+  transform: translateY(-200%);
+}
+
+.skip:focus-within {
+  transform: none;
+}
+
+.header {
+  position: sticky;
+  z-index: 20;
+  top: 0;
+  background: var(--paper);
+}
+
+/* The open menu hangs from this row: see components/Menu.module.css. */
+.row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: var(--header);
+  border-bottom: 1px solid var(--line);
+}
+
+/* Always last, also when the menu button changes place on narrow screens. */
+.flags {
+  order: 2;
+  display: flex;
+  flex: none;
+  gap: 0.25rem;
+}
+
+/* Higher than the flag, so a finger hits it. The language that isn't in use is paler. */
+.flags a {
+  padding-block: 0.5rem;
+  opacity: 0.5;
+  transition: opacity 0.2s;
+}
+
+.flags a[aria-current="true"] {
+  opacity: 1;
+}
+
+.flags img {
+  display: block;
+  width: var(--header-item);
+  height: auto;
+}
+
+@media (hover: hover) {
+  .flags a:hover {
+    opacity: 1;
+  }
+}
+
+@media (width <= 30rem) {
+  .row {
+    gap: min(0.5rem, 2vw);
+  }
+
+  .flags {
+    gap: 0.125rem;
+  }
+}
+
+/* The pages with only text are the ones that people print. */
+@media print {
+  .skip,
+  .header {
+    display: none;
+  }
+}

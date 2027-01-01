@@ -1,0 +1,41 @@
+.field {
+  display: grid;
+  gap: 0.5rem;
+  font: 600 1.125rem/1.2 var(--font-display);
+}
+
+/* The frame around what someone writes. */
+.box {
+  display: grid;
+  gap: 0.5rem;
+  border: 2px solid var(--muted);
+  border-radius: 1rem;
+}
+
+.box:focus-within {
+  border-color: var(--ink);
+  outline: 2px solid var(--ink); /* so the frame gets thicker */
+}
+
+.box :is(input, textarea) {
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-radius: inherit;
+  font-size: 1.0625rem;
+  outline: 0; /* the frame shows where the focus is */
+}
+
+/* The space above the letters in a line makes up the rest, so the text is as far from the top as from the sides. */
+.box textarea {
+  padding-block: 0.75rem 0;
+}
+
+/* How many characters are left, in the corner. It has a row of its own, or it would cover some of the words when the
+   letters are large. */
+.left {
+  padding: 0 1rem 0.75rem;
+  color: var(--muted);
+  font: 450 0.9375rem/1 var(--font-body);
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}

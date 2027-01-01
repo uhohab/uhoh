@@ -1,0 +1,940 @@
+{
+  "Header": {
+    "skip": "Skip to content",
+    "nav": "Main",
+    "menu": "Menu"
+  },
+  "Nav": {
+    "steps": "How it works",
+    "safe": "Anonymity",
+    "questions": "Questions",
+    "login": "Log in"
+  },
+  "Footer": {
+    "nav": "Footer",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "gdpr": "GDPR agreement",
+    "accessibility": "Accessibility",
+    "source": "Source code"
+  },
+  "Hero": {
+    "text": "Wish you knew more? Your people already know what needs fixing. But not everyone dares to speak up, and sometimes it gets stuck on the way. With Uhoh it can reach you, before small things get big.",
+    "try": "Try a report",
+    "stamp": "Open <em>source</em>"
+  },
+  "Badges": {
+    "worker": "Report without login",
+    "lock": "Always encrypted",
+    "box": "Reports stored in the EU",
+    "shield": "Built for GDPR"
+  },
+  "Why": {
+    "uhoh": {
+      "title": "Uhoh <em>or oh no?</em>",
+      "text": "The light in the hallway flickers, so someone unscrews it. Now it doesn’t flicker. Now it’s dark. Say uhoh before someone says oh no."
+    },
+    "heard": {
+      "title": "Get in <em>the loop.</em>",
+      "text": "“All good,” everyone says at the coffee break. Until you walk away. With Uhoh you can hear the rest, but not who said it."
+    }
+  },
+  "Fits": {
+    "title": "What Uhoh is. <em>And isn’t.</em>",
+    "text": "Uhoh is for the small things that many notice but few mention. They usually go well, but one day they could go wrong. Nothing has happened yet, and it isn’t urgent.",
+    "yes": {
+      "title": "Say it in Uhoh",
+      "shortcut": "The shortcut everyone has started taking",
+      "routine": "The routine nobody has time to follow",
+      "tape": "The tape that was only meant to be temporary",
+      "fault": "The fault everyone has gotten used to"
+    },
+    "no": {
+      "title": "Don’t say it in Uhoh",
+      "emergency": "<b>An emergency?</b> Call 112.",
+      "serious": "<b>Someone could get badly hurt?</b> Tell a manager at once.",
+      "happened": "<b>Something has already happened?</b> Report it in your own system.",
+      "wrong": "<b>Serious wrongdoing?</b> Use a whistleblowing channel."
+    }
+  },
+  "Try": {
+    "title": "Try a report. <em>No login.</em>",
+    "text": "For any business or association. Put up one QR\u00a0code, and people can speak up about the small things that otherwise never get said.",
+    "why": "<b>Why Uhoh?</b> Research says fear is one of the most common reasons why people don’t speak up about problems. They don’t want to be difficult or fall out with someone. So Uhoh never asks for a name."
+  },
+  "Steps": {
+    "title": "One sticker. <em>Three steps.</em>",
+    "text": "From something small that someone has noticed to something that is fixed.",
+    "put": {
+      "title": "Put it up",
+      "text": "Print your sticker and put it up in several places, preferably where people can scan it in peace. It is the same one everywhere."
+    },
+    "scan": {
+      "title": "Scan it",
+      "text": "Whoever notices something small that could go wrong one day scans the QR\u00a0code and answers four questions."
+    },
+    "fix": {
+      "title": "Fix it",
+      "text": "The report comes to you the next morning, or at once if it can’t wait. When the problem is solved, you can tell everyone who scans the QR\u00a0code."
+    }
+  },
+  "Facts": {
+    "eyebrow": "Easy to start",
+    "title": "Nothing to install. <em>Nothing to learn.</em>",
+    "text": "People use the phone they already have. The QR\u00a0code opens a page, and that is all.",
+    "codes": "QR\u00a0code for the whole place",
+    "questions": "questions to answer",
+    "names": "apps, accounts or names"
+  },
+  "Cards": {
+    "title": "What happens next?",
+    "text": "A report only helps if someone acts on it.",
+    "list": {
+      "title": "You get a list",
+      "text": "Every report in one place, the most important first. Comment, fix and tick off."
+    },
+    "answer": {
+      "title": "They get an answer",
+      "text": "You write a line about what was fixed. Everyone who scans the QR\u00a0code can read it."
+    },
+    "everyone": {
+      "title": "Everyone can join in",
+      "text": "Staff, members and visitors. The page opens in Swedish or English, like their phone."
+    }
+  },
+  "Safe": {
+    "title": "Safe to speak up.",
+    "text": "You remain anonymous with your own phone, with wifi off and no VPN, if the report can wait until the next morning and you don’t give yourself away in what you write.",
+    "name": "No name, no account and no photos",
+    "day": "The report holds the day, but not the time",
+    "key": "Encrypted on the phone, and only your managers can open it",
+    "stolen": "We built Uhoh as if our database were already in the wrong hands: the reports can’t be read without the key, and only your managers have it (HPKE with AES-256)",
+    "open": "Do we keep our promises? Let an AI check <source>our open source code</source>",
+    "more": "What we save"
+  },
+  "People": {
+    "title": "Who is <em>behind Uhoh?</em>",
+    "text": "You report without a name. But here are ours.",
+    "linkedIn": {
+      "text": "LinkedIn",
+      "label": "LinkedIn: {name}"
+    },
+    "vanja": {
+      "role": "CEO and co-founder",
+      "text": "Vanja has a doctorate in law from the Lateran University in Rome, with a thesis on EU law and international agreements, and a master’s degree in philosophy from the University of Zagreb. Earlier, Vanja analyzed laws and drafted amendments at the European Parliament, and then worked as a senior lecturer and project manager in Uppsala."
+    },
+    "henric": {
+      "role": "CTO and co-founder",
+      "text": "Henric is an interaction designer, systems developer and business owner, and has studied entrepreneurship and social anthropology at Lund University. Earlier, Henric led developers at Saab in the defense industry and was CTO, first of Samsari in internal communication, and then of Egmont Publishing in the media industry."
+    },
+    "photo": "Portrait of {name}"
+  },
+  "Write": {
+    "button": "Write to {name}",
+    "text": "We answer by email. Do you want to report a problem? Scan your organization’s sticker instead. <privacy>What we save</privacy>",
+    "email": "Your email",
+    "message": "Message",
+    "send": "Send",
+    "failed": "Not sent. Try again later, or email {email}.",
+    "close": "Close",
+    "sent": {
+      "title": "Sent.",
+      "text": "Thank you! We will answer to {email}."
+    }
+  },
+  "Questions": {
+    "title": "Questions",
+    "system": {
+      "question": "Do we need Uhoh if we already have a system for accidents?",
+      "answer": "Yes, for what never ends up there. You report accidents and close calls in your own system, just as before. Uhoh doesn’t replace it. Uhoh is for the small things that people otherwise only tell a coworker, like the shortcut everyone has started taking or the routine nobody has time to follow."
+    },
+    "urgent": {
+      "question": "What if it is urgent?",
+      "answer": "Tell someone at once, and call 112 in an emergency. Uhoh isn’t for that. Whoever answers that someone could get badly hurt, or that something has already happened, can’t send the report, but is shown where to turn instead. Something small that can’t wait can be sent at once. Then you get an email, but it may take a while before anyone reads it."
+    },
+    "whistle": {
+      "question": "Is this for whistleblowing?",
+      "answer": "No, it is for small everyday things, like the tape that was only meant to be temporary. Serious wrongdoing needs a whistleblowing channel."
+    },
+    "who": {
+      "question": "Can anyone find out who reported?",
+      "answer": "No, not if people use their own phone with wifi off and no VPN, and let the report wait until the next morning. The report has no name in it, only which day it was written, and the phone’s internet address never reaches us. Whoever sends it at once is easier to guess, as you then see when the report came. Also think about what you write and how: if nobody else could have noticed it, if there are only a few of you or if nobody else writes like you, someone could guess. The sticker should be the same for everyone. If you get a link of your own, your manager can see that it was you."
+    },
+    "read": {
+      "question": "Can you read our reports?",
+      "answer": "No. They are locked on the phone, and only your managers have the key: twelve words on a piece of paper. Keep it safe. Without it nobody can open the reports, not even us."
+    },
+    "nonsense": {
+      "question": "What if someone sends nonsense?",
+      "answer": "Delete it. If there is a lot, you can choose several and delete them at once. Each report that a manager deletes is counted, and everyone who scans the QR\u00a0code sees the count."
+    },
+    "cost": {
+      "question": "What does it cost?",
+      "answer": "Nothing. If that changes, we ask you first."
+    },
+    "start": {
+      "question": "What do we need to get started?",
+      "answer": "An email address and a printer. Once you have signed up, you print the sticker and your key, the twelve words that open the reports."
+    }
+  },
+  "Contact": {
+    "title": "Hear what <em>nobody says.</em>",
+    "text": "Someone has probably noticed something you should know about. Put up a QR\u00a0code today, and you could know by tomorrow."
+  },
+  "Privacy": {
+    "title": "What we save. <em>And what we don’t.</em>",
+    "report": {
+      "title": "If you report",
+      "text": "We save your report, and it is locked on your phone first. Only the managers of the organization can open it. If the organization is a public authority, a school or a preschool, is controlled by a municipality or region, or follows the principle of public access for another reason, others may have the right to read what you wrote. The report holds the day, but not the time, and who you are only if you wrote that yourself.",
+      "way": "On the way to us it goes through bunny.net. They see your phone’s internet address, which organization the report is for, which day it is and whether it can wait. But they can’t read what you wrote, and they keep no log. They take away the address before the report reaches us. They do pass on the country, the region, the language and some technical details about the phone, but nobody saves those. So nothing that is saved shows who sent it, not even to us.",
+      "copies": "The copies of the database can show when a report came in, until they are gone after a month. The managers can’t see that if you choose that they get it the next morning, together with all others from the same day. If you choose to send it at once, they see when it came, and the email to them still shows it later. Then they may be able to guess who you are.",
+      "seen": "If you came here on wifi or a VPN from work, or on a phone or computer that your work owns or manages, someone may have seen that you were here. On such a phone or computer, they may also see what you write. Then close the page, wait a few days and report on your own phone, without wifi and VPN. If you opened a link in an email, in a chat or on the intranet, that may show too. And the browser on your phone remembers that you have been here. Remove the page from its history if someone else may see it.",
+      "words": "Also think about what you write and how: if nobody else could have noticed it, if there are only a few of you or if nobody else writes like you, someone may guess. The sticker should be the same for everyone. If you get a link of your own, your manager can see that it was you."
+    },
+    "manager": {
+      "title": "If you are a manager",
+      "text": "We save your email address and your language, locked. We use them to check that the address is yours, with a code, and to tell you when something has been reported, when you get a new passkey, and when the managers, the key or the agreement changes. The other managers can see your address, and the invites you have made until someone uses them, for a week at most. Your address is also in the emails they get when you join, come back with an invite or are removed, when someone uses your invite, and when you remove someone or make a new key. You log in with a passkey. What your phone or computer knows about your face or your finger never leaves it. We save a random ID for each passkey, the half of its key that can only check it, and when it was made and last used. A cookie keeps you logged in, for 24 hours at most or until nobody has used the page for an hour. Your browser keeps the key until you log out, but locked, so that only your login opens it. Another cookie ties the code and the passkey to your browser while you get in, for ten minutes. We save when you logged in and when you last did something, until the night after the login has ended. Our log holds a random ID for you and when you, for example, log in, remove someone, accept the agreement or change or delete a report, but not which one, for about a week. No law says that you have to give us your address, but you can’t become a manager without it. When you log in, sign up or use an invite, we count the attempts from your internet address, for a minute."
+    },
+    "customer": {
+      "title": "If you are a contact person",
+      "text": "When an organization signs up, we ask what it is called, its address, who the contact person is, with which position, and which email address reaches it. We need that for the agreement that GDPR requires, and to reach the organization if something leaks. Without it, nobody can sign up. It is locked in the browser already, with a key that we only have on paper. Our servers can’t open it. But the address you sign up with is also your address as a manager, and that one they can read."
+    },
+    "visit": {
+      "title": "If you just look around",
+      "text": "No cookies and no ads. We only keep Cloudflare’s log of visits, for a month. Cloudflare also keeps statistics of its own, to stop attacks. What you write in the demo stays in your own browser."
+    },
+    "helpers": {
+      "title": "Who helps us",
+      "text": "bunny.net, a company in Slovenia, stands between us and the phones that scan a sticker. They see the phone’s internet address, but keep no log of it, and only use their servers in the EU. Cloudflare runs our servers and keeps the database in the EU. If you visit the site itself, they see your internet address, as the host of every website does, and keep it for a month in a log of all visits, with the time, the page and the browser. They also send our emails, and keep a log for a month of who got them, when and with what subject. What you email us goes through Cloudflare to our own mailboxes, so those who host them have it too. What you write in the form on the start page goes there through Cloudflare too, and the tries from your internet address are counted for a minute. Cloudflare logs the sender and the subject. They may also handle some data outside the EU, under the EU’s rules for that. They follow the Data Privacy Framework, which the EU has approved for the US, and otherwise the EU’s standard contractual clauses. That is in <transfers>their agreement</transfers>. There is more about both companies in the <gdpr>GDPR agreement</gdpr>."
+    },
+    "time": {
+      "title": "How long",
+      "text": "An open report stays until a manager deletes it. A fixed one is deleted a year after the last change. A manager’s address is deleted when another manager removes it, or within two days if you never finish signing up. If an organization leaves us, everything it has is deleted at once, what it has said about itself and the contact person too. We keep its random ID until the first cleanup after 30 days so that restoring a backup won’t bring it back. The copies of the database and Cloudflare’s logs of visits and emails are gone after a month. If our emails don’t get through to an address, or someone there marks them as spam, Cloudflare stops sending to it. They may then keep the address until we remove it. What you send us we keep for as long as it takes to help you."
+    },
+    "rights": {
+      "title": "Your rights",
+      "text": "You can ask what we have saved about you, and have it corrected or deleted. You can also ask us to only store it, and not use it. We can’t find your reports, as we don’t know which ones are yours. If you think we do something wrong, you can complain to the Swedish Authority for Privacy Protection, IMY."
+    },
+    "object": {
+      "title": "You can say no",
+      "text": "You can object at any time to what we do with your data because we have a legitimate interest in it. Write to <write>{email}</write> and say why. Then we stop, unless we have very strong reasons to go on."
+    },
+    "us": {
+      "title": "Who is responsible",
+      "organization": "The organization you report to decides what happens to its reports, and who its managers are. We take care of that for it.",
+      "we": "We are responsible ourselves for keeping the login safe, for the details of the contact person, for what we write to managers about the agreement, for what you send us and for the log of visits, where we can see attacks and what breaks. We only save what that takes. GDPR calls it a legitimate interest.",
+      "contact": "We are {us}. Write to <write>{email}</write>."
+    }
+  },
+  "Terms": {
+    "title": "Terms <em>between us.</em>",
+    "intro": "This is the agreement between your organization and {company}. It applies from the day someone accepts it for you. This version is from {version, date, long}. If you have accepted an older one, that one applies until one of you accepts this.",
+    "who": {
+      "title": "Who it is between",
+      "parties": "Uhoh is made for businesses, associations and other organizations in Sweden, not for private individuals. “You” is the organization, and “we” is {company}. If you are in another country in the EU or the EEA, the same terms apply.",
+      "authority": "Whoever accepts the terms confirms their right to do so for the organization.",
+      "steps": "You sign up in three steps: accept the terms, type the code that we email, and make a passkey. Until the last one you can correct what you have written, or stop. After that, the agreement applies. We save which version you accepted and on which day, and the day is under Settings.",
+      "name": "You say what the organization is called, its address, and who the contact person is, with which position. Make sure that it is right, and that the contact person knows and has read <privacy>what we save</privacy>. If anything changes, update it under Settings.",
+      "gdpr": "The <gdpr>GDPR agreement</gdpr> is part of this one. If they say different things, the GDPR agreement is the one that counts."
+    },
+    "what": {
+      "title": "What Uhoh is, and what it isn’t",
+      "reports": "People scan your sticker and report a problem, without saying who they are. Those you have made managers read the report and see to it that the problem gets solved. Whoever reports chooses when you get the report. The next morning is safest, as the time could give away who sent it. If the problem can’t wait, it comes at once.",
+      "judge": "We don’t read the reports, and have no key that opens them. It is always you who judge them and do something about them.",
+      "law": "Uhoh is for the small things that go well today but could go wrong one day, and that otherwise go unsaid. You report accidents and close calls in your own system, as usual. Uhoh doesn’t replace that, or your own work with safety. Everything the law asks of you applies as usual, such as looking into risks, and reporting serious accidents and close calls to the Swedish Work Environment Authority. That also goes for what you learn through Uhoh. Make sure that people can always tell someone in another way too.",
+      "not": "Uhoh isn’t for emergencies: then you tell someone at once, and call 112. Whoever answers that someone could get badly hurt or die, or that something has already happened, can’t send the report, and is told where to turn instead. But we don’t read the reports, so something serious can still get through. When a report can’t wait we email your managers right away, but we can’t promise that the email arrives or that anyone reads it in time. If there are many in one day, the email may wait until the next morning, but the reports show at once. Uhoh isn’t a whistleblowing channel either."
+    },
+    "price": {
+      "title": "What it costs",
+      "text": "Nothing. If we ever want to charge for it, we ask you first. Without a yes from you, you never owe us anything."
+    },
+    "blame": {
+      "title": "No name, no blame",
+      "text": "Nobody in your organization may try to find out who sent a report. Nobody may be punished or treated worse for having reported, or because someone thinks they did.",
+      "police": "If the report itself is a crime, such as a threat, report it to the police. Then it is for them to find out who it was."
+    },
+    "you": {
+      "title": "What you are responsible for",
+      "key": "<b>The key.</b> The twelve words are the only thing that opens the reports. We have no copy, and can’t help you if you lose them.",
+      "managers": "<b>The managers.</b> You decide who they are, and remove those who leave. We write to their email addresses about the agreement, so at least one of them has to work.",
+      "people": "<b>Everyone else.</b> Tell those who can report what Uhoh is for and what it isn’t for, how you use it, who reads the reports, and whom to tell at once when something is urgent or serious. Under GDPR, it is also you who tell them what happens to the data. What we do with it is on the page about <privacy>what we save</privacy>.",
+      "words": "<b>What you write.</b> Nothing illegal, and no names in what everyone can read.",
+      "public": "<b>Public authorities and schools.</b> If you are a public authority, are controlled by a municipality or region, run a school or preschool, also an independent one, or follow the principle of public access for another reason, the reports may be public records. Then you are responsible for handing them out when someone has the right to them, and for seeing to it that they may be deleted. Fixed reports are deleted automatically after a year, and everything is deleted at once when you leave Uhoh. If you need them for longer, save them in a file first.",
+      "use": "<b>How you use Uhoh.</b> Not to harm anyone, not to disturb the service and not to get at what belongs to others."
+    },
+    "we": {
+      "title": "What you can expect from us",
+      "best": "We do our best to keep Uhoh working and safe. But it is free, and you get it as it is. We can’t promise that it is always up, that it has no faults or that every report arrives.",
+      "better": "We may change Uhoh and make it better. If we take away something important, we tell you at least 30 days before."
+    },
+    "data": {
+      "title": "Your data",
+      "yours": "The reports, and everything else that you put in, are yours. We only use them to run the service for you. The service, the name and the pictures are ours. You may use them for as long as the agreement applies, and print as many stickers as you like. The source code is open, under a license of its own: GNU AGPL, version 3.",
+      "file": "You can save all reports in a file at any time, under Settings. Those that wait until the next morning are in it then. It holds everything that can be taken along: the problems, the places, what could happen, the days, what has been fixed, all comments and the public notes. The file is in the format CSV (UTF-8), with one row for each report, the names of the columns at the top and commas between them, or semicolons if the page is in Swedish. Days are written like 2027-01-31. Excel and most other systems can read the file. The managers’ email addresses are in the settings.",
+      "move": "You can move to another service at any time, or take care of the data yourselves. There is no notice period and no fee, and you have the time you need, always at least 30 days. Uhoh works as usual, and the data is just as protected, until you press Delete everything. We help if you need it, and tell you if anything could get in the way.",
+      "where": "The database is in the EU. Cloudflare, which runs our servers, is an American company, so the laws of both the EU and the US apply to them. If an authority outside the EU wants your data, we only hand it over if the EU’s rules allow it, and we tell you first if we may. The reports are locked, and neither we nor Cloudflare has the key."
+    },
+    "illegal": {
+      "title": "If you see something illegal",
+      "tell": "Write to <write>{email}</write>, in Swedish or English. Tell us what it says, why it is illegal and which ID it belongs to, as we can’t read it ourselves. Please add your name, and that it is true as far as you know. A person reads what you send. We tell you that it has arrived, and then what we decide and why.",
+      "authorities": "Authorities reach us at the same address, in Swedish or English.",
+      "close": "We can remove it, and shut out whoever breaks the agreement. Then we say why."
+    },
+    "wrong": {
+      "title": "If we do something wrong",
+      "cap": "We pay for your direct losses, but at most one Swedish price base amount a year in total. We don’t pay for indirect losses, such as lost profit, lost time or lost data.",
+      "force": "We aren’t responsible for what we can’t control and couldn’t reasonably have expected, such as war, strikes or an internet outage.",
+      "limits": "These limits don’t apply if we did wrong on purpose or were grossly negligent. Nor do they touch what GDPR gives each person a right to, or anything else that the law doesn’t let us limit. Whoever gets a fine under GDPR pays it themselves."
+    },
+    "changes": {
+      "title": "If the agreement changes",
+      "mail": "If we want to change the terms or the GDPR agreement, we email all your managers and say what is new. The change doesn’t apply to you until one of you has accepted it in Uhoh. Until then, what you accepted before applies.",
+      "no": "If you don’t want to accept it, you don’t have to do anything. If we can’t go on under the old terms, we may end the agreement, in the way that the next part says.",
+      "owner": "If another company takes over Uhoh, the agreement may go with it, on the same terms. We tell you about that at least 30 days before."
+    },
+    "end": {
+      "title": "When the agreement ends",
+      "you": "You can leave Uhoh whenever you like. Press Delete everything, under Settings. Then the agreement ends, and all that you have is deleted at once. We try to email all your managers to confirm it, and the copies are gone within a month.",
+      "we": "We can end the agreement by emailing your managers three months before. After that you have at least 30 days to save your reports, before we delete everything.",
+      "breach": "If you break the agreement, we tell you, and you have 30 days to put it right. If it is serious, or if the law demands it, we may turn off your stickers at once. Then we say why, and you have at least 30 days to save your reports, before we delete everything."
+    },
+    "law": {
+      "title": "Law and language",
+      "court": "Swedish law applies. If we disagree, we first try to solve it together. If that doesn’t work, a Swedish court decides.",
+      "language": "The agreement is in Swedish and English. If they say different things, the Swedish one counts."
+    },
+    "us": {
+      "title": "Who we are",
+      "text": "{us}. Write to us at <write>{email}</write>, in Swedish or English. You can also get older versions of the agreement there."
+    }
+  },
+  "Gdpr": {
+    "title": "GDPR agreement <em>between us.</em>",
+    "intro": "This is the data processing agreement between your organization and {company}. You decide what happens to the data, and we take care of it for you. It applies from the day someone accepts it for you. This version is from {version, date, long}. If you have accepted an older one, that one applies until one of you accepts this.",
+    "clauses": {
+      "title": "The EU’s own clauses",
+      "text": "The agreement is the EU’s standard contractual clauses between controllers and processors, <clauses>Implementing Decision (EU) 2021/915</clauses>, word for word except for one point, together with the annexes below. The clauses take precedence over our <terms>terms</terms>.",
+      "choices": "Where the EU lets us choose, this applies. In clauses 1, 8 and 9 it is option 1, which is GDPR. Clause 5, about others who may join, is left out. In clause 7.7 it is option 2, and the time is 30 days.",
+      "except": "The point that is left out is 7.7 (e). It says that you should be able to end our agreements with our sub-processors yourselves, if we go bankrupt or no longer exist. Not all of them agree to that. Your reports are still locked with your own key, and you can delete everything yourselves for as long as Uhoh is running."
+    },
+    "parties": {
+      "title": "Annex I: The parties",
+      "controller": "<b>Controller.</b> Your organization, with the name, the address, the contact person, the position and the email address that you have given. With us you have the ID that is on the sticker and in the settings.",
+      "processor": "<b>Processor.</b> {us}. Contact person: {contact}, <write>{email}</write>.",
+      "signed": "<b>Signature.</b> Both are bound from the day someone accepts the agreement for you. The day is in the settings."
+    },
+    "processing": {
+      "title": "Annex II: The data",
+      "people": "<b>Who it is about.</b> Those who report, those who are mentioned in a report or a comment, and your managers.",
+      "data": "<b>What it is.</b> The reports: the problem, the place, what could happen and the day. What your managers write. Their email addresses and languages. We never save who reported. What happens to internet addresses is in annex III.",
+      "sensitive": "<b>Sensitive data.</b> We don’t ask for any. If someone still writes, say, how a colleague is feeling, it is locked like everything else, and only your managers can read it.",
+      "nature": "<b>What we do.</b> We receive the data, store it, hand it to your managers, email them when there is something new, and delete it.",
+      "purpose": "<b>Why.</b> So that you find out what needs fixing, and can do something about it.",
+      "time": "<b>How long.</b> For as long as the agreement applies. An open report stays until you delete it, and a fixed one is deleted a year after the last change. When you leave Uhoh, everything is deleted at once, and the copies are gone within a month."
+    },
+    "safety": {
+      "title": "Annex III: How we protect it",
+      "locked": "<b>Locked on the phone.</b> Each report is locked before it is sent, with the standard HPKE (RFC 9180) and AES-256. Only your own key opens it, and we don’t have that one. The day, and whether the report can wait, are also sent unlocked, so that the server knows when to give it to you. Your comments are locked the same way.",
+      "database": "<b>Nothing to read in the database.</b> It only holds random IDs, hashes, locked text, numbers, the half of your keys that can only lock and the half of the passkeys that can only check a login. The server has no key to the locked text that comes in, and the phone makes each report’s ID. So the server can only check the form of these, and of the keys. Whoever has your sticker, or is logged in as one of your managers, can write something else in the same form on purpose. Your managers’ addresses are locked with a key that isn’t in the database. What you have said about the organization and the contact person is locked with a key that we only have on paper.",
+      "traces": "<b>Traces of whoever reports.</b> The report holds the day, but not the time or who it was. On the way to us it goes through bunny.net, which sees the phone’s internet address, which organization the report is for, which day it is and whether it can wait. But it can’t read the rest, and keeps no log. It takes away the address before the report reaches us. It does pass on the country, the region, the language and some technical details about the phone, but nobody saves those. So nothing that is saved shows who sent it, not even to us. The copies of the database can show when a report came in, for 30 days at most. Your managers can’t see that if they get it the next morning, together with all others from the same day. Whoever reports can choose to send it at once. Then your managers get an email, which shows when it came, also in Cloudflare’s log of our emails. But your own wifi and VPN, and the phones and computers that you own or manage, can show who has opened the page. That is why the page asks those with something sensitive to use their own phone, without wifi or VPN, and to wait a few days if they came there any other way. The sticker doesn’t mention it.",
+      "log": "<b>The log of visits.</b> Cloudflare has one of all visits to the site during the last 31 days, which we are responsible for ourselves. It shows the internet address, the time, the page, the browser and the kind of phone or computer, also for your managers. For a report it only shows that one came through bunny.net, not which one, to whom or from which phone. Our own log has no internet addresses.",
+      "login": "<b>The login.</b> With a passkey on the manager’s own phone or computer, which asks for their face, finger or PIN. A mailbox isn’t enough: whoever is new, or has lost their passkey, needs an invite from one of your managers, or from us if none of them can. You are logged out after 24 hours, or when nobody has used the page for an hour. Until you have made your first key, only the 24 hours count.",
+      "access": "<b>We who run Uhoh.</b> Everyone here who can change the service uses two-step login, and is bound to secrecy.",
+      "traffic": "<b>On the way.</b> Everything is sent encrypted, and the pages only run our own code.",
+      "backup": "<b>If something breaks.</b> We can set the database back to any minute of the last 30 days.",
+      "tests": "<b>Tests.</b> Before each new version we run tests that try to get in, and look for known security holes in what we build on.",
+      "cleaning": "<b>Cleaning.</b> Every night, what has become too old is deleted.",
+      "rights": "<b>If someone asks for their data.</b> Your managers can search, save and delete everything in Uhoh themselves. If someone asks us, we tell you.",
+      "impact": "<b>If you need to judge the risks.</b> If you have to make a data protection impact assessment, or ask the authority for advice, we describe how Uhoh works and protects the data, and answer your questions.",
+      "leak": "<b>If something leaks.</b> We email your managers as soon as we can. We say what has happened, what kind of data and roughly how many people it is about, what it may lead to and what we are doing about it. What we don’t know then, we tell you as soon as we do. We answer questions at <write>{email}</write>.",
+      "helpers": "<b>Our sub-processors.</b> You only have to turn to us. Cloudflare has to help us if someone asks for data that they have. They and bunny.net have to tell us if something leaks on their side.",
+      "better": "<b>If we change the protection.</b> We may make it better at any time, but never worse unless you have accepted it."
+    },
+    "helpers": {
+      "title": "Annex IV: Sub-processors",
+      "bunny": "<b>BunnyWay d.o.o.</b> Dunajska cesta 165, 1000 Ljubljana, Slovenia, support@bunny.net. Runs bunny.net, which passes on what phones that scan your sticker ask for and send, within the EU and without their internet addresses. Can’t read a report, and keeps no log. <bunny>Their own sub-processors</bunny>.",
+      "cloudflare": "<b>Cloudflare, Inc.</b> 101 Townsend Street, San Francisco, CA 94107, USA, dpo@cloudflare.com. Runs our servers and keeps the database in the EU, for as long as the agreement applies. Keeps a log of every visit for 31 days, with the internet address. For phones that scan your sticker, that is bunny.net’s. Sends our emails to your managers, and keeps a log of them for as long. May let programs go through the emails to stop fraud and spam. May keep addresses that the emails don’t get through to, or where someone has marked them as spam, until we remove them. The emails never say what anyone has reported. <cloudflare>Their own sub-processors</cloudflare>.",
+      "abroad": "Cloudflare may also handle some data outside the EU. You agree to that, as long as the EU’s rules for it are followed.",
+      "new": "If we want to use someone else, we email your managers at least 30 days before. We only choose companies that protect the data as well as we have promised you. If you write to us within that time and say no, they may not handle your data. If we can’t find another way, we may have to end the agreement, in the way that the <terms>terms</terms> say."
+    },
+    "practice": {
+      "title": "How it works",
+      "orders": "<b>Your instructions.</b> They are this agreement, the terms and what your managers do in Uhoh. If you want something more, write to us.",
+      "audit": "<b>If you want to inspect us.</b> Write to <write>{email}</write>, and you get what you need. Each of us pays our own costs."
+    }
+  },
+  "Accessibility": {
+    "title": "Accessibility. <em>Everyone should be able to report.</em>",
+    "intro": "Uhoh should work for everyone. Also for those who don’t see well, can’t use a mouse or find it hard to read.",
+    "rules": {
+      "title": "What we follow",
+      "text": "We follow the rules of WCAG 2.2, at levels A and AA. They are what the EU’s demands on accessibility build on. That goes for everything at uhoh.app: the pages, the report and what the managers use. We don’t know of anything that breaks them.",
+      "time": "The code in the email when you sign up only works for ten minutes, to keep it safe. If you need more time, you can get a new one."
+    },
+    "how": {
+      "title": "How we know",
+      "text": "On {checked, date, long} we tried the rules one by one. We went through every page and every step ourselves, on a narrow screen and with more space in the text, with a program that looks for faults. We also tried to use the pages with only the keyboard. The program looks again each time we change something."
+    },
+    "unknown": {
+      "title": "What we don’t know",
+      "others": "Nobody from outside has reviewed Uhoh yet, and nobody who uses a screen reader every day has tested it for us. So there may be faults that we have missed.",
+      "key": "The managers need twelve words from a paper the first time they open the reports on a new phone or computer, and again after logging out. If the words are hard to read or type, another manager can help. You can also paste them."
+    },
+    "help": {
+      "title": "If something doesn’t work",
+      "text": "Write to <write>{email}</write> and say what you tried to do. A person answers, and we fix it as soon as we can.",
+      "report": "If you can’t report a problem in Uhoh, tell someone on site right away. Don’t wait for us."
+    }
+  },
+  "Document": {
+    "number": "company number {number}",
+    "seat": "registered in {seat}",
+    "vat": "VAT number {vat}"
+  },
+  "NotFound": {
+    "title": "This page doesn’t exist.",
+    "home": "Go to the start page"
+  },
+  "Crash": {
+    "title": "Something went wrong.",
+    "text": "Try again. If you wanted to report something and it still doesn’t work, tell a manager in person.",
+    "button": "Try again"
+  },
+  "Report": {
+    "name": "Report a problem",
+    "urgent": "<b>Immediate danger to life, property or the environment?</b> Call 112, warn others and tell someone in charge now.",
+    "privacy": "What we save",
+    "accessibility": "Accessibility",
+    "back": "Back",
+    "progress": "Progress",
+    "organization": "To",
+    "date": "Date",
+    "before": {
+      "title": "Before you start",
+      "text": {
+        "sensitive": "<b>Want to keep it secret that you’re the one reporting?</b> Scan the QR\u00a0sticker with your own phone, without wifi or VPN, or you could be traced. Too late? Don’t panic, close the page and wait a few days.",
+        "traces": "With your organization’s wifi, phone, computer or link, they can see that you opened this page. Don’t write what only you could know."
+      },
+      "still": "Stop the moving picture",
+      "read": "I have read and understood the information",
+      "button": "Next"
+    },
+    "danger": {
+      "label": "Problem",
+      "title": "What have you noticed?",
+      "ask": "Something small that could go wrong one day",
+      "example": "Everyone takes the shortcut through the storage room",
+      "rule": "No names.",
+      "button": "Next"
+    },
+    "place": {
+      "label": "Place",
+      "title": "Where is this?",
+      "ask": "In a few words",
+      "example": "Storage room",
+      "button": "Next"
+    },
+    "risk": {
+      "label": "Could happen",
+      "title": "What could happen?"
+    },
+    "stop": {
+      "title": "This isn’t for Uhoh.",
+      "emergency": "Is it an emergency? Call 112.",
+      "text": "Your report was not sent. Tell your manager, the board or someone else in charge at once.",
+      "tip": "Afraid to tell them? Ask someone you trust to do it. If it is about work, you can also <tip>tip off the Swedish Work Environment Authority</tip>."
+    },
+    "when": {
+      "label": "When",
+      "title": "Can it wait until tomorrow?",
+      "now": {
+        "label": "No, send it now",
+        "text": "The managers get an email at once. They see when the report came and may be able to guess who you are, especially if your phone is on the wifi at work, or just was.",
+        "short": "At once"
+      },
+      "morning": {
+        "label": "Yes, until morning",
+        "text": "Safest for you. The managers see which day it was, but not the time.",
+        "short": "The next morning"
+      }
+    },
+    "check": {
+      "title": "This is the whole report.",
+      "name": "Name",
+      "none": "None",
+      "button": "Send"
+    },
+    "failed": {
+      "unsure": {
+        "title": "We don’t know if your report got there.",
+        "text": "Try again here in a while, or when your phone has better coverage. It will only be one report, however many times you try. If it can’t wait, tell someone now."
+      },
+      "refused": {
+        "title": "Not sent.",
+        "text": "Your report didn’t go through. Try again in a while, or tell someone in charge in person."
+      },
+      "storage": {
+        "title": "Not sent.",
+        "text": "This browser couldn’t save the report. Check its storage, or press Reset on the managers’ page."
+      },
+      "button": "Try again"
+    },
+    "sending": {
+      "title": "Sending…"
+    },
+    "sent": {
+      "title": "Sent.",
+      "now": "The managers get it at once, without your name. But it may take a while before anyone reads it. If it gets worse, tell someone at once.",
+      "morning": "The managers can’t see who you are. They get the report the next morning. If it can’t wait, tell someone now.",
+      "button": "Report another"
+    },
+    "fixed": {
+      "title": "Fixed.",
+      "text": "Because someone spoke up.",
+      "deleted": "Deleted reports: {count}",
+      "illegal": "See anything illegal here? <tell>Tell us</tell>"
+    },
+    "broken": {
+      "title": "This QR\u00a0code doesn’t work.",
+      "text": "Nothing was sent. Tell a manager in person."
+    },
+    "late": {
+      "title": "This page is slow to load.",
+      "text": "Reload it when your phone has better coverage. If it still doesn’t work, tell a manager in person."
+    },
+    "demo": {
+      "hint": "Only a demo. Nothing is really sent. <manager>See what the manager gets</manager>"
+    }
+  },
+  "Risk": {
+    "high": "Serious",
+    "medium": "A bit hurt",
+    "low": "Annoying",
+    "unknown": "Unknown",
+    "answers": {
+      "low": "Nobody gets hurt",
+      "medium": "Someone gets a bit hurt",
+      "high": "Someone gets badly hurt or dies",
+      "happened": "There was an accident, or almost"
+    },
+    "examples": {
+      "low": "Something could break or take time.",
+      "medium": "Scrape, bruise or sprained ankle.",
+      "high": "Broken arm, ladder fall or electric shock.",
+      "happened": "Someone got hurt, or could have."
+    }
+  },
+  "Manager": {
+    "name": "Reports",
+    "back": "All reports",
+    "cancel": "Cancel",
+    "notSaved": "Not saved. Try again.",
+    "copied": "Copied.",
+    "notCopied": "Select the link and copy it manually.",
+    "conflict": "Someone changed this report. Review the latest version before trying again.",
+    "tabs": {
+      "open": "Open",
+      "fixed": "Fixed"
+    },
+    "status": {
+      "open": "Open",
+      "fixed": "Fixed"
+    },
+    "filters": {
+      "search": "Search",
+      "risk": "Could happen",
+      "allRisks": "All levels",
+      "place": "Place",
+      "allPlaces": "All places"
+    },
+    "sort": {
+      "label": "Sort by",
+      "risk": "Priority",
+      "newest": "Newest",
+      "oldest": "Oldest"
+    },
+    "below": {
+      "open": "New reports show the next morning, as the time could give away who sent them. Those that can’t wait come at once, and then you get an email. Don’t try to work out who it was.",
+      "fixed": "Fixed reports are deleted a year after the last change. Save them in a file under Settings if you need them for longer."
+    },
+    "empty": {
+      "open": "No open reports.",
+      "fixed": "No fixed reports.",
+      "filtered": "No reports match."
+    },
+    "columns": {
+      "risk": "Could happen",
+      "danger": "Problem",
+      "place": "Place",
+      "date": "Reported",
+      "comments": "Comments"
+    },
+    "count": "{count} <word>{count, plural, one {comment} other {comments}}</word>",
+    "details": {
+      "place": "Place",
+      "risk": "Could happen",
+      "date": "Reported",
+      "status": "Status"
+    },
+    "fix": {
+      "button": "Mark as fixed",
+      "done": "Marked as fixed."
+    },
+    "reopen": {
+      "button": "Reopen",
+      "done": "Reopened."
+    },
+    "remove": {
+      "button": "Delete",
+      "ask": "Delete this report?",
+      "text": "Its comments and public note go too. This can’t be undone, and the deletion is counted. If you are a public authority or a school, make sure first that you may delete it.",
+      "confirm": "Delete report",
+      "done": "Deleted."
+    },
+    "choose": {
+      "start": "Choose several",
+      "count": "{count} chosen.",
+      "hidden": "{count, plural, one {# of them doesn’t show right now.} other {# of them don’t show right now.}}",
+      "all": "Choose all that show",
+      "button": "Delete chosen",
+      "ask": "Delete {count, plural, one {# report} other {# reports}}?",
+      "text": "Their comments and public notes go too. This can’t be undone, and each deletion is counted. If you are a public authority or a school, make sure first that you may delete them.",
+      "confirm": "Delete {count, plural, one {# report} other {# reports}}",
+      "done": "{count, plural, one {# report deleted.} other {# reports deleted.}}",
+      "failed": "Some are left. Someone may have changed them, so read them before you try again."
+    },
+    "note": {
+      "title": "Public note",
+      "help": "Everyone who scans the QR\u00a0code can read this. No names.",
+      "example": "The cable in the kitchen is out of the way",
+      "none": "None. Nobody has been told that this is fixed.",
+      "add": "Add",
+      "addLabel": "Add a public note",
+      "edit": "Edit",
+      "editLabel": "Edit the public note",
+      "save": "Save"
+    },
+    "comments": {
+      "title": "Comments",
+      "help": "Only managers can read these.",
+      "label": "New comment",
+      "example": "A cable cover comes on Friday",
+      "button": "Add comment"
+    },
+    "unreadable": {
+      "danger": "This report can’t be opened",
+      "status": "Unknown",
+      "details": "Some details can’t be opened. Editing is disabled to protect the saved information.",
+      "place": "Unknown"
+    },
+    "demo": {
+      "hint": "Demo. What you do here stays in your own browser, and reports show at once.",
+      "restart": "Reset",
+      "storage": "This browser can’t read what is saved. Check its storage, or press Reset."
+    }
+  },
+  "SignUp": {
+    "title": "Start for free",
+    "text": "No password, no credit card, no fuss. Made for organizations in Sweden.",
+    "label": "Email",
+    "locked": "Under the EU’s data protection law, <law>GDPR</law>, we have to know who you are and how to reach you. What you write below is encrypted before it is sent, and only we have the key. <privacy>What we save</privacy>",
+    "name": "Name of the organization",
+    "address": "Postal address",
+    "addressHelp": "Street, postal code and town.",
+    "person": "Contact person",
+    "position": "Contact person’s position",
+    "accept": "I accept the <terms>terms</terms> and the <gdpr>GDPR agreement</gdpr>, and may do so for my organization.",
+    "button": "Send code",
+    "failed": "Not sent. Try again later."
+  },
+  "NewTerms": {
+    "title": "A new agreement to accept",
+    "news": "We have rewritten the agreement to make it easier to read. What is new is that changes only apply if you accept them. One point of the EU’s clauses is no longer part of it: 7.7 (e), about our sub-processors. Cloudflare now sends our emails.",
+    "until": "The old agreement applies until one of you has accepted the new one. Uhoh works as usual in the meantime.",
+    "button": "Accept",
+    "failed": "That didn’t work. Reload the page and try again.",
+    "done": "Thank you! The new agreement applies from now on."
+  },
+  "Fields": {
+    "empty": "Write something here.",
+    "email": "Write a whole email address, such as name@example.com.",
+    "code": "The code has eight digits."
+  },
+  "Account": {
+    "loading": "Loading…",
+    "demo": "See the demo",
+    "settings": "Settings",
+    "logOut": "Log out",
+    "offline": {
+      "title": "No answer from the server.",
+      "storage": "This browser couldn’t read the key. Check site storage and try again.",
+      "logoutFailed": "Logout is incomplete. Check your connection and browser storage, then try again.",
+      "locked": "Another tab is logging out.",
+      "button": "Try again"
+    },
+    "login": {
+      "title": "Log in",
+      "text": "With your passkey, on this device or on your phone. There is no password.",
+      "button": "Log in",
+      "failed": "That didn’t work. Try again. If you have lost your passkey, ask another manager to invite you again. If there is nobody else, write to {email}. Never finished signing up? Start over."
+    },
+    "again": {
+      "title": "Log in again",
+      "text": "You logged in a while ago, and this takes a new login. Nothing has changed yet, so do it again afterwards.",
+      "button": "Log in",
+      "failed": "That didn’t work. Try again."
+    },
+    "known": {
+      "title": "You can log in already",
+      "text": "That address belongs to a manager, so use your passkey. An address can only be in one organization.",
+      "button": "Log in",
+      "failed": "That didn’t work. Try again. If you have lost your passkey, ask another manager to invite you again. If there is nobody else, write to {email}."
+    },
+    "invited": {
+      "title": "You are invited",
+      "text": "Become a manager, or get back in with a new passkey. First we email you a code, to see that the address is yours.",
+      "label": "Email",
+      "button": "Send code",
+      "known": "I have a passkey",
+      "failed": "Not sent. Wait a minute and try again. An invite works once, for a week, so you may need a new one.",
+      "saved": "<privacy>What we save about you</privacy>"
+    },
+    "code": {
+      "title": "Check your email",
+      "text": "If the address is right, a code is on its way.",
+      "label": "Code",
+      "button": "Continue",
+      "back": "Send a new code",
+      "failed": "That didn’t work. Check the code, or send a new one."
+    },
+    "passkey": {
+      "title": "Make a passkey",
+      "text": "You log in with it instead of a password. It is kept on your phone or computer, which asks for your face, your finger or your PIN.",
+      "replaces": "If you could log in here before, your old passkeys stop working.",
+      "button": "Make a passkey",
+      "back": "Start over",
+      "failed": "That didn’t work. Try again, or use your phone if this computer can’t make one. You can also start over in another browser."
+    },
+    "key": {
+      "title": "Enter your key",
+      "text": "The twelve words on the page that was printed for your organization. You need them once on each device, and again after logging out.",
+      "label": "Key",
+      "button": "Open",
+      "failed": "That key doesn’t work. Has someone else made a new one? Ask for the new words."
+    },
+    "newKey": {
+      "title": "Your key",
+      "text": "These twelve words open your reports. We don’t have a copy. If you lose them, nobody can open the reports again, not even us.",
+      "help": "Each manager needs them once on every device, and again after logging out. Safari may forget them after a week without a visit.",
+      "print": "Print",
+      "button": "Continue"
+    },
+    "paper": {
+      "title": "Check the paper",
+      "text": "After this, the words are never shown again. Type one of them from the paper. Then we know that it is the right one.",
+      "label": "Word number {number}",
+      "button": "Continue",
+      "back": "Show the words again",
+      "failed": "That isn’t word number {number}. Show the words again and compare them with the paper. If they differ, print them again and throw the old paper away.",
+      "notSaved": "We don’t know if the key was saved. Try again, and don’t throw any paper away."
+    },
+    "still": {
+      "title": "Are you still there?",
+      "text": "Nobody has done anything here for a while, so you will be logged out within two minutes. What you have written and not saved will be gone then.",
+      "button": "Yes, go on"
+    }
+  },
+  "Settings": {
+    "title": "Settings",
+    "sticker": {
+      "title": "Sticker",
+      "text": "Put up the same sticker in several places, preferably where people can scan it in peace. Everyone who scans it can report. Tell people what it is for: small things that could go wrong one day, not accidents or anything urgent. Ask them to use their own phone, with wifi off and no VPN.",
+      "print": "Print sticker",
+      "code": "QR code"
+    },
+    "managers": {
+      "title": "Managers",
+      "text": "All of them can read the reports and change these settings.",
+      "you": "You",
+      "remove": "Remove",
+      "removeWho": "Remove {email}",
+      "ask": "Remove {email}?",
+      "warning": "They can’t log in again, and open invites stop working. All of you get an email about it. If they may still have the key, make a new one too.",
+      "failed": "That didn’t work. Try again."
+    },
+    "invite": {
+      "button": "Invite a manager",
+      "label": "Send them this link",
+      "help": "It works once, for a week. They also need the printed key. All managers get an email when the invite is used. Someone who has lost their passkey gets back in the same way. Call them first, to be sure that it’s really them.",
+      "copy": "Copy link",
+      "full": "There is no room for more managers and open invites. Remove an invite that nobody will use, or write to {email} if you need more.",
+      "open": "Open invite from {by}, made {made}",
+      "removeWhich": "Remove the invite made {made}",
+      "ask": "Remove the invite made {made}?",
+      "warning": "The link stops working. Whoever was going to use it needs a new one."
+    },
+    "passkeys": {
+      "title": "Your passkeys",
+      "text": "What you log in with. Have at least two, on different devices, so that a lost phone doesn’t lock you out.",
+      "made": "Made {made}",
+      "this": "Used for this login",
+      "remove": "Remove",
+      "removeWhich": "Remove the one made {made}",
+      "ask": "Remove the passkey made {made}?",
+      "warning": "Nobody can log in with it any more, and the logins with it end. Remove it on the device too.",
+      "button": "Make another passkey",
+      "notMade": "Not made. Try again, or use another device if this one has a passkey already.",
+      "full": "There is room for {most}. Remove one to make a new one.",
+      "failed": "That didn’t work. Try again."
+    },
+    "logins": {
+      "title": "Your logins",
+      "text": "Where you are logged in right now. A login ends after 24 hours, or when nobody has used it for an hour.",
+      "when": "Logged in {began}, last used {used}",
+      "this": "This browser",
+      "button": "Log out everywhere else",
+      "failed": "That didn’t work. Try again."
+    },
+    "customer": {
+      "title": "Organization",
+      "text": "What you have said about the organization and the contact person is locked, so it can’t show here. Write all of it again if something has changed.",
+      "button": "Change",
+      "email": "Contact person’s email",
+      "save": "Save",
+      "saved": "Saved.",
+      "failed": "Not saved. Try again."
+    },
+    "key": {
+      "title": "Key",
+      "text": "Make a new one if somebody else may have seen it. The old stickers stop working, so print new ones too. All managers get an email about it.",
+      "button": "Make a new key",
+      "current": {
+        "title": "Enter the key you have now",
+        "text": "Then the reports you already have can still be read.",
+        "label": "Key",
+        "button": "Continue",
+        "failed": "That key doesn’t work."
+      },
+      "lost": {
+        "button": "Lost the key?",
+        "title": "Start over with a new key?",
+        "text": "This can’t be undone.",
+        "reports": "The reports you have can never be read again. If any of you can still open them, save them as a file first.",
+        "stickers": "All stickers have to be replaced.",
+        "managers": "Every manager needs the new words.",
+        "accept": "None of us has the old key",
+        "confirm": "Make a new key"
+      }
+    },
+    "file": {
+      "title": "The reports as a file",
+      "text": "All reports with comments, for Excel for example. Those that wait until the next morning aren’t in it yet. The file isn’t locked, so keep it safe.",
+      "button": "Save the file",
+      "failed": "Not saved. Try again."
+    },
+    "leave": {
+      "title": "Agreement",
+      "text": "You accepted the <terms>terms</terms> and the <gdpr>GDPR agreement</gdpr> on {date, date, long}. You can leave Uhoh whenever you like.",
+      "button": "Delete everything",
+      "ask": "Delete everything?",
+      "warning": "All reports and comments go, none of you can log in again, and the stickers stop working. This can’t be undone. Save the reports first, if you want to keep them. If you are a public authority or a school, you may have to. Take the stickers down and wait until the next morning before you save, so that the last reports are in the file.",
+      "id": "Type {id} to delete everything",
+      "confirm": "Delete everything",
+      "failed": "That didn’t work. Try again.",
+      "done": {
+        "title": "Everything is deleted.",
+        "text": "We’ll try to email all managers to confirm it. Take the stickers down, as they no longer work.",
+        "button": "Go to the start page"
+      }
+    }
+  },
+  "Examples": {
+    "cable": {
+      "danger": "Cable across the floor by the blue door",
+      "place": "Kitchen",
+      "comment": "Taped it down for now. A cable cover comes on Friday."
+    },
+    "bucket": {
+      "danger": "The bucket under the leak has been there since spring",
+      "place": "Hallway"
+    },
+    "shortcut": {
+      "danger": "Everyone takes the shortcut through the storage room",
+      "place": "Storage room"
+    },
+    "checklist": {
+      "danger": "The checklist is so long that nobody has time to follow it",
+      "place": "Front desk"
+    },
+    "door": {
+      "danger": "The door slams shut in the wind",
+      "place": "Door 3"
+    },
+    "handle": {
+      "danger": "The door handle is held together with tape",
+      "place": "Meeting room",
+      "comment": "A new handle is on its way",
+      "note": "New door handle in the meeting room"
+    },
+    "light": {
+      "danger": "The light flickers all the time",
+      "place": "Hallway",
+      "note": "New lamp in the hallway"
+    }
+  },
+  "Email": {
+    "code": {
+      "subject": "Your code for Uhoh",
+      "text": "{code}\n\nIt works once, for ten minutes. Never give it to anyone who asks for it.\nIf you didn’t ask for it, you can ignore this email.\n"
+    },
+    "added": {
+      "subject": "A new passkey in Uhoh",
+      "text": "You have one more passkey to log in to Uhoh with.\n\nIf you made it, there is nothing you need to do.\n\nIf you didn’t, someone else can get in as you. Log in at {address}, remove it under Settings and log out everywhere else. Then write to us at {email}\n"
+    },
+    "replaced": {
+      "subject": "Your passkey in Uhoh is replaced",
+      "text": "Someone made a new passkey for you, with an invite and a code that we sent here. Your old ones no longer work.\n\nIf it was you, there is nothing you need to do.\n\nIf it wasn’t, someone else has been in your mailbox and can get in as you. Call another manager, who can remove you right away and invite you again once the mailbox is safe. If there is nobody else, write to us from another address: {email}\n"
+    },
+    "joined": {
+      "subject": "A new manager in Uhoh",
+      "text": "{by} has invited {who}, who can now log in to Uhoh.\n\nIf that is right, there is nothing you need to do. If you aren’t sure, call {by} and ask.\n\nIf it is wrong, remove {who} right away, under Settings. If {by} didn’t make the invite, someone else can get in as {by}. Then another manager has to remove that address too. Write to us as well, at {email}\n"
+    },
+    "cameBack": {
+      "subject": "A manager has a new passkey in Uhoh",
+      "text": "{who} has a new passkey in Uhoh, after an invite from {by}. The old ones no longer work.\n\nIf that is right, there is nothing you need to do. If you aren’t sure, call {who} and ask.\n\nIf it is wrong, someone else has been in that mailbox and can get in as {who}. Remove {who} right away, under Settings, and invite them again once the mailbox is safe. If {by} didn’t make the invite, someone else can get in as {by}. Then another manager has to remove that address too. Write to us as well, at {email}\n"
+    },
+    "letIn": {
+      "subject": "We let a manager into Uhoh",
+      "text": "{who} can now log in to Uhoh as a manager. We made the invite, as we were told that none of you can log in any more.\n\nIf that is right, there is nothing you need to do.\n\nIf it is wrong, someone has fooled us. If you can log in, remove {who} right away, under Settings. Then write to us at {email}\n"
+    },
+    "removal": {
+      "subject": "A manager is removed in Uhoh",
+      "text": "{by} has removed {who}, who can no longer log in to Uhoh.\n\nIf that is right, there is nothing you need to do. If you aren’t sure, call {by} and ask.\n\nIf it is wrong, someone else can get in as {by}. Then another manager has to remove that address right away, under Settings. Write to us too, at {email}\n"
+    },
+    "newKey": {
+      "subject": "A new key in Uhoh",
+      "text": "{by} has made a new key. The old one and the old stickers no longer work.\n\nIf that is right, have the new key ready the next time you read the reports. If you aren’t sure, call {by} and ask.\n\nIf it is wrong, someone else can get in as {by}. Then another manager has to remove that address right away, under Settings. Keep the old key, and write to us before you make another one: {email}\n"
+    },
+    "news": {
+      "subject": "New reports in Uhoh",
+      "text": "Someone has reported a problem.\n\nTo read it, log in at {address}\n"
+    },
+    "urgent": {
+      "subject": "A report in Uhoh that can’t wait",
+      "text": "Someone has reported a problem that can’t wait until tomorrow.\n\nTo read it, log in at {address} and sort by Newest.\n"
+    },
+    "notice": {
+      "subject": "New agreement for Uhoh",
+      "text": "{news}\n\nRead the new agreement on {terms}\n\nThen log in at {address} and accept it, if you may do so for your organization. The old agreement applies until one of you has done that. Uhoh works as usual in the meantime.\n"
+    },
+    "gone": {
+      "subject": "Everything is deleted in Uhoh",
+      "text": "One of you pressed Delete everything. Your reports, your comments and your email addresses are deleted, and our agreement has ended.\n\nThe stickers no longer work, so take them down. The copies of the database are gone within a month.\n"
+    },
+    "message": {
+      "subject": "Message to {name} from Uhoh",
+      "text": "{email} has written to {name} on the start page:\n\n{text}\n\nReply to this email, and the answer goes straight to them.\n"
+    },
+    "from": "Uhoh is run by {company}, company number {number}, registered in {seat}.\n"
+  }
+}

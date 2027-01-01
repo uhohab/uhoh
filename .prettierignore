@@ -1,0 +1,2 @@
+# On top of everything in .gitignore, which Prettier skips by itself.
+package-lock.json

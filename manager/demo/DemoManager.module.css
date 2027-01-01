@@ -1,0 +1,25 @@
+/* Above the page, which is then the same as the real one. */
+.hint {
+  --page: 97.5rem; /* as wide as the page: see Page.module.css */
+
+  background: var(--accent-soft);
+  font-size: 1rem;
+}
+
+.hint > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding-block: 0.75rem;
+}
+
+.hint p {
+  margin-right: auto;
+}
+
+@media print {
+  .hint {
+    display: none;
+  }
+}

@@ -1,0 +1,41 @@
+.report,
+.missing,
+.crash {
+  display: grid;
+  place-content: center;
+  gap: var(--inset);
+  min-height: 100svh;
+  padding: var(--inset) var(--gutter);
+  background: var(--accent);
+}
+
+/* From the top, as what has been fixed comes later, below the card. In the middle, the card would move when it does. */
+.report {
+  grid-template-columns: minmax(0, var(--card-width));
+  align-content: start;
+}
+
+.missing,
+.crash {
+  justify-items: center;
+  text-align: center;
+}
+
+/* As wide as the drawing is to its height, so nothing moves when it arrives. */
+.art {
+  width: min(100%, 28rem);
+  aspect-ratio: 476 / 350;
+  background: var(--accent); /* the same as the page, which loses it in high contrast */
+}
+
+.crash p {
+  max-width: var(--card-width);
+  margin-top: 1rem;
+}
+
+.missing h1,
+.crash h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+}

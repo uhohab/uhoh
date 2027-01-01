@@ -1,0 +1,4 @@
+.organization {
+  font: 600 1rem/1.2 var(--font-display);
+  white-space: nowrap;
+}

@@ -1,0 +1,19 @@
+line-length = 110
+target-version = "py310"
+
+# Every rule is on, except the ones that don't fit these scripts.
+[lint]
+select = ["ALL"]
+ignore = [
+    "COM812", # clashes with ruff's own formatter
+    "CPY001", # the license is in LICENSE, for all files at once
+    "INP001", # these are scripts to run, not a package to import
+    "PLR0913", # points need many numbers as arguments
+    "PLR0917", # and in a fixed order
+    "PLR2004", # and drawings are made of bare numbers
+    "S311", # the randomness makes lines wobble; it protects nothing
+    "T201", # draw.py prints what it saved
+]
+
+[lint.pydocstyle]
+convention = "google"

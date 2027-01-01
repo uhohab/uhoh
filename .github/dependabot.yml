@@ -1,0 +1,38 @@
+# Dependabot looks for new versions every weekday and suggests them in one pull request for each group. Known security
+# holes come at once, if that is on in the settings. The others wait for a week, as in .npmrc: most bad ones are found by
+# then. Nothing is changed or published until one of us does it.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 7
+    groups:
+      npm:
+        patterns: ["*"]
+    ignore:
+      # The lint rules of Next.js don't work with TypeScript 7 yet: see docs/development.md.
+      - dependency-name: typescript
+        versions: [">=6.1"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
+
+  - package-ecosystem: opentofu
+    directory: /infra
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 7
+    groups:
+      infra:
+        patterns: ["*"]

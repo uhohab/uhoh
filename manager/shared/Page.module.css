@@ -1,0 +1,58 @@
+/* A tool for work: smaller than the site, and wider. */
+.page {
+  --header-item: min(1.75rem, 7.8vw);
+  --page: 97.5rem;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+  font-size: 1rem;
+}
+
+/* Pushes the footer to the bottom of the window. */
+.page > main {
+  flex: 1;
+  padding-block: var(--inset);
+}
+
+/* Keep these defaults easy to override, especially on the printed key. */
+:where(.panel, .sections > section) {
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--white);
+}
+
+.page h1,
+.page h2 {
+  font-weight: 700;
+  line-height: 1.2;
+  outline: 0; /* the focus only goes here to be read aloud */
+}
+
+.page h1 {
+  font-size: 1.5rem;
+  letter-spacing: -0.01em;
+}
+
+.page h3 {
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
+.top {
+  border-bottom: 1px solid var(--line);
+  background: var(--white);
+}
+
+/* The open menu hangs from this row, above everything else. */
+.row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: min(0.75rem, 3vw);
+  min-height: 3.25rem;
+  padding-block: 0.25rem;
+}

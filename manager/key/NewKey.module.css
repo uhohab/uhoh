@@ -1,0 +1,38 @@
+.unprinted {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+}
+
+/* In columns, numbered downwards, and large enough to read from paper. */
+.words {
+  columns: 7rem 2;
+  column-gap: 1rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--ink);
+  border-radius: 0.5rem;
+  font-weight: 650;
+  line-height: 1.7;
+  counter-reset: word;
+}
+
+.words li {
+  display: flex;
+  gap: 0.5rem;
+  counter-increment: word;
+}
+
+.words li::before {
+  content: counter(word);
+  min-width: 2ch;
+  color: var(--muted);
+  font-weight: 450;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+@media print {
+  .unprinted {
+    display: none;
+  }
+}

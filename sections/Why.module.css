@@ -1,0 +1,35 @@
+.list {
+  display: grid;
+  gap: var(--space); /* the same distance as between sections */
+}
+
+/* Keep the italic half of a heading on one line. */
+.list em {
+  display: inline-block;
+}
+
+/* A crayon line, exactly as wide as the heading. */
+.list h2 {
+  justify-self: start;
+}
+
+.list h2::after {
+  content: "";
+  display: block;
+  aspect-ratio: 485 / 30; /* the size of the drawings */
+  margin-top: 0.18em;
+  background: url("../public/line-1.svg") center / 100% 100% no-repeat;
+}
+
+/* Another one for the second heading, so they don't look copied. */
+.list > :nth-child(even) h2::after {
+  background-image: url("../public/line-2.svg");
+}
+
+.text {
+  font-size: clamp(1.375rem, 2.5vw, 2rem);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  text-wrap: pretty; /* no single short word on the last line */
+}
