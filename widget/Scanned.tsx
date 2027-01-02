@@ -18,9 +18,9 @@ import layout from "./Report.module.css";
 import styles from "./Scanned.module.css";
 import { latestNotes, loadOrganization, sendReport } from "./send";
 
-// What opens when someone scans the QR code: the widget, how many reports there are, and what has been fixed. Without one it's a demo, and so it is
-// with the sticker from the demo of the manager's page. But where the stickers lead, the end of the link has got lost.
-// With a demo there, someone could think that they have reported a real problem.
+// What opens when someone scans the QR code: the widget, how many reports there are, and what has been fixed. Without
+// one it's a demo, and so it is with the sticker from the demo of the manager's page. But where the stickers lead, the
+// end of the link has got lost. With a demo there, someone could think that they have reported a real problem.
 export default function Scanned() {
   const hash = useHash();
   if (hash === null) return <Late />; // the page is built before anyone has scanned anything

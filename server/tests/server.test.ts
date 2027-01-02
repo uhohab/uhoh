@@ -34,6 +34,7 @@ import {
   mailer,
   call,
   change,
+  countingDB,
   cookieFrom,
   emailsTo,
   env,
@@ -202,15 +203,7 @@ test("the managers' list takes no more to read however many reports wait", async
     organization,
     JSON.stringify(Array.from({ length: 1_000 }, () => randomUUID())),
   );
-  let read = 0;
-  const DB = {
-    prepare: (question: string) => env.DB.prepare(question),
-    batch: async (questions: D1PreparedStatement[]) => {
-      const answers = await env.DB.batch(questions);
-      for (const { meta } of answers) read += meta.rows_read;
-      return answers;
-    },
-  };
+  const { DB, read } = countingDB();
   const headers = { "Sec-Fetch-Site": "same-origin", Cookie: cookie };
   const MANAGER_LIMIT = { limit: async () => ({ success: true }) };
   const answer = await app.request(
@@ -220,7 +213,7 @@ test("the managers' list takes no more to read however many reports wait", async
   );
   assert.equal(answer.status, 200);
   assert.ok((await answer.json()).reports.every(({ sealed }: Saved) => sealed !== "x"));
-  assert.ok(read > 0 && read < 20, `${read} rows`);
+  assert.ok(read() > 0 && read() < 20, `${read()} rows`);
   await sql("DELETE FROM reports WHERE sealed = 'x'");
 });
 

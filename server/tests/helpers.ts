@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { randomInt, randomUUID } from "node:crypto";
 import { mkdirSync } from "node:fs";
 import { after, before } from "node:test";
-import type { Response } from "@cloudflare/workers-types";
+import type { D1PreparedStatement, Response } from "@cloudflare/workers-types";
 import { createTestHarness, type WorkerHandle } from "wrangler";
 import { termsDate } from "../../lib/company.ts";
 import { keysFromPhrase, newPhrase } from "../../lib/phrase.ts";
@@ -44,6 +44,20 @@ export const sql = async <Row = Record<string, unknown>>(question: string, ...va
       .bind(...values)
       .all<Row>()
   ).results;
+
+// The same database, which also counts how many rows the questions in a batch look at. `read` gives the number so far.
+export const countingDB = () => {
+  let rows = 0;
+  const DB = {
+    prepare: (question: string) => env.DB.prepare(question),
+    batch: async (questions: D1PreparedStatement[]) => {
+      const answers = await env.DB.batch(questions);
+      for (const { meta } of answers) rows += meta.rows_read;
+      return answers;
+    },
+  };
+  return { DB, read: () => rows };
+};
 
 // As a browser would send it. Every call seems to come from a new place, or the limits would stop the tests.
 type Request = {
