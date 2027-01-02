@@ -1,0 +1,17 @@
+.skip {
+  position: fixed;
+  z-index: 30;
+  top: 0.75rem;
+  left: 0.75rem;
+  transform: translateY(-200%);
+}
+
+.skip:focus-within {
+  transform: none;
+}
+
+@media print {
+  .skip {
+    display: none;
+  }
+}

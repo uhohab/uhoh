@@ -222,6 +222,14 @@ test("an organization signs up, gets a report and invites another manager", asyn
   await anna.reload();
   await expect(rows).toHaveCount(2);
   await expect(question).toBeHidden();
+
+  // The reports don't come. She has logged in all the same, so the page isn't the one for those who haven't.
+  await anna.route("**/api/manager/reports*", (route) => route.abort());
+  await anna.goto("/en/manager");
+  await expect(anna.getByRole("heading", { name: t("Account.offline.title") })).toBeVisible();
+  await expect(anna.getByRole("button", { name: t("Account.logOut") })).toBeVisible();
+  await expect(anna.getByRole("banner")).toHaveCount(0);
+  expect(await barriersOn(anna)).toEqual([]);
 });
 
 // Not everyone is quick, so nothing that takes a while may be lost: rule 2.2.1 of WCAG 2.2.

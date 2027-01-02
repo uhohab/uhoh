@@ -1,18 +1,22 @@
-/* A tool for work: smaller than the site, and wider. */
+/* At least as high as the window. It is around the card for whoever isn't in yet too: see Card.tsx. */
 .page {
-  --header-item: min(1.75rem, 7.8vw);
-  --page: 97.5rem;
-
   display: flex;
   flex-direction: column;
   min-height: 100svh;
-  font-size: 1rem;
 }
 
 /* Pushes the footer to the bottom of the window. */
 .page > main {
   flex: 1;
   padding-block: var(--inset);
+}
+
+/* A tool for work: smaller than the site, and wider. For that card it only goes inside the site's header and footer. */
+.tool {
+  --header-item: min(1.75rem, 7.8vw);
+  --page: 97.5rem;
+
+  font-size: 1rem;
 }
 
 /* Keep these defaults easy to override, especially on the printed key. */
@@ -22,19 +26,19 @@
   background: var(--white);
 }
 
-.page h1,
-.page h2 {
+.tool h1,
+.tool h2 {
   font-weight: 700;
   line-height: 1.2;
   outline: 0; /* the focus only goes here to be read aloud */
 }
 
-.page h1 {
+.tool h1 {
   font-size: 1.5rem;
   letter-spacing: -0.01em;
 }
 
-.page h3 {
+.tool h3 {
   font-size: 1rem;
   letter-spacing: 0;
 }

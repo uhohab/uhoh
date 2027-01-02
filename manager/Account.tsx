@@ -210,6 +210,7 @@ function SignedIn({ account, reload, renew, acceptTerms, logOut, leave }: Sessio
   );
 }
 
+// When something doesn't answer. `children` is the button to log out, for those who are in.
 type Props = {
   title?: "title" | "logoutFailed" | "locked" | "storage";
   onRetry: () => unknown;
@@ -219,7 +220,7 @@ function Offline({ title = "title", onRetry, children }: Props) {
   const t = useTranslations("Account.offline");
 
   return (
-    <Door path={PATH}>
+    <Door path={PATH} isIn={Boolean(children)}>
       <h1 ref={focusOnce} tabIndex={-1}>
         {t(title)}
       </h1>

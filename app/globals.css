@@ -185,6 +185,11 @@ p {
   outline-offset: 3px;
 }
 
+/* The focus only goes here to get past the header: see components/SkipLink.tsx. */
+main:focus-visible {
+  outline: 0;
+}
+
 /* Keep labels available to screen readers without reserving space. */
 .sr-only {
   position: absolute;

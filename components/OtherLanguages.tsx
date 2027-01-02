@@ -2,8 +2,8 @@ import { useLocale } from "next-intl";
 import { languages, names } from "@/lib/languages";
 import LanguageLink from "./LanguageLink";
 
-// The page in the other languages, as plain links. For the pages where people do something: the start page and those
-// with only text have flags.
+// The page in the other languages, as plain links. For the form on the sticker's page and the manager's own pages: the
+// others have flags in the header.
 export default function OtherLanguages({ path }: { path: string }) {
   const current = useLocale();
 

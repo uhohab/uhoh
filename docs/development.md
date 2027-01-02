@@ -7,7 +7,7 @@ How Uhoh is built, for those who change the code. How to start it is in the [REA
 - `messages/`: all text, in one file for each language. Its [README](../messages/README.md) says how to write, and what is behind each claim
 - `i18n/`: tells next-intl which language a page is in, and stops the build if a text is missing
 - `app/`: the pages. `[locale]/page.tsx` is the order of the sections on the start page, `[locale]/layout.tsx` the fonts and the text for search engines, `[locale]/error.tsx` what shows if a page breaks, and `globals.css` the colors, sizes and shared styles
-- `sections/`: the parts of the start page. `Document.tsx` is the page for the terms, the GDPR agreement, what we save and accessibility, and `Frame.tsx` puts the header and the footer around those and the start page
+- `sections/`: the parts of the start page. `Document.tsx` is the page for the terms, the GDPR agreement, what we save and accessibility, and `Frame.tsx` puts the header and the footer around those, the start page, and where people sign up and log in
 - `components/`: the smaller pieces that several parts share
 - `widget/` and `manager/`: the product, see below
 - `lib/`: code that several parts share, with nothing to show. The pages use all of it, and the server some. `seal.ts` is the lock, `phrase.ts` the twelve words, `sticker.ts` the link in the QR code and where it leads, `passkey.ts` what the browser does to make and use a passkey, `session.ts` how long a login lasts, `clock.ts` what time it is by the server's clock, `day.ts` which day a report gets, `fields.ts` what people may write in a field, and `company.ts` our addresses, who we are and which terms apply
@@ -69,7 +69,7 @@ The rest is in folders:
 - `key/`: `keys.ts` is the organization's key, on this device and on paper, and `useKeys.ts` is what the page does with it. `NewKey.tsx` shows the words of a new one, and asks for one of them from the paper. `ReplaceKey.tsx` is for when the old one is there, and `LostKey.tsx` for when it is gone, also for those who can't get in
 - `settings/`: `Settings.tsx` has the sticker to print, who the managers are and the open invites (`Managers.tsx`), what you log in with (`Passkeys.tsx`) and where (`Logins.tsx`), who the organization is (`Customer.tsx`), and making a new key. `SaveReports.tsx` puts all reports in a file, and `Leave.tsx` deletes everything. `server.ts` is what they ask our server
 - `demo/`: the same `<Inside />`, with a hint above it. `data.ts` is what it starts with, `useDemo.ts` saves the changes in the visitor's own browser, and `server.ts` answers instead of our server. So no emails go out, and it makes no real passkey. `npm test` says if the two could look different. To make a new key there with the old one, type the words in `data.ts`
-- `shared/`: what the others are built from, such as fields, buttons and cards. `Page.tsx` is what is around every page there: the bar at the top with the menu, and the same footer as on the site
+- `shared/`: what the others are built from, such as fields, buttons and cards. `Page.tsx` is what is around every page for those who are in: the bar at the top with the menu, and the same footer as on the site, with fewer links. Whoever isn't in yet gets the header and the footer of the site, from `sections/Frame.tsx`
 
 An email address can only belong to one organization.
 

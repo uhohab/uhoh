@@ -12,6 +12,7 @@ export default function ManagerLayout({ children }: LayoutProps<"/[locale]/manag
     <BrowserText
       parts={[
         "Header",
+        "Nav",
         "Footer",
         "Manager",
         "Account",

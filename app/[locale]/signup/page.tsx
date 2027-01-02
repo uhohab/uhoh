@@ -11,7 +11,7 @@ export async function generateMetadata() {
 // Where anyone starts for free.
 export default function SignUpPage() {
   return (
-    <BrowserText parts={["Footer", "SignUp", "Account", "Fields"]}>
+    <BrowserText parts={["Header", "Nav", "Footer", "SignUp", "Account", "Fields"]}>
       <SignUp />
     </BrowserText>
   );

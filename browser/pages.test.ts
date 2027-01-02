@@ -155,6 +155,42 @@ test("the licenses of what we build on come along", async () => {
   expect(names.filter((name) => !licenses.includes(name))).toEqual([]);
 });
 
+test("where people sign up and log in, the header and the footer are those of the start page", async ({
+  page,
+}) => {
+  const bars = async () => {
+    const found = [];
+    for (const role of ["banner", "contentinfo"] as const) {
+      const logo = page.getByRole(role).getByRole("link", { name: "Uhoh", exact: true });
+      await expect(logo).toBeVisible();
+      const { height } = (await logo.boundingBox())!;
+      found.push(await page.getByRole(role).innerText(), Math.round(height)); // Firefox is a hair off at times
+    }
+    return found;
+  };
+  await page.goto("/en");
+  const wanted = await bars();
+  for (const address of ["/en/signup", "/en/manager"]) {
+    await page.goto(address);
+    expect(await bars(), address).toEqual(wanted);
+    const terms = page.getByRole("contentinfo").getByRole("link", { name: t("Footer.terms") });
+    await expect(terms).toHaveAttribute("target", "_blank"); // what someone is writing there stays
+  }
+});
+
+test("whoever is invited keeps the invite when they skip the header", async ({ page }) => {
+  await page.goto("/en/manager#invite");
+  await expect(page.getByRole("heading", { name: t("Account.invited.title") })).toBeVisible();
+  const skip = page.getByRole("link", { name: t("Header.skip") });
+  await skip.focus();
+  await expect(skip).toBeInViewport({ ratio: 1 });
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("main")).toBeFocused();
+  await expect(page).toHaveURL(/#invite$/);
+  await page.keyboard.press("Tab");
+  await expect(page.getByRole("textbox", { name: t("Account.invited.label") })).toBeFocused();
+});
+
 test("the footers lead to the code", async ({ page }) => {
   const footer = page.getByRole("contentinfo");
   const link = footer.getByRole("link", { name: t("Footer.source"), exact: true });

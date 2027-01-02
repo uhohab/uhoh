@@ -8,7 +8,7 @@ import Organization from "@/components/Organization";
 import OtherLanguages from "@/components/OtherLanguages";
 import styles from "./Page.module.css";
 
-// What all of the manager's pages have in common: the footer, and for those who are in, a bar at the top with the ID of
+// What the manager's own pages have in common: the footer, and for those who are in, a bar at the top with the ID of
 // their `organization` and a `menu`, as list items. `home` is where the logo leads, if anywhere, and `notice` stands above
 // the rest.
 //
@@ -24,7 +24,7 @@ type Props = {
 };
 export default function Page({ organization, menu, home, path, notice, children }: Props) {
   return (
-    <div className={styles.page}>
+    <div className={`${styles.page} ${styles.tool}`}>
       {organization && <Top organization={organization} menu={menu} home={home} />}
       {notice}
       {children}
