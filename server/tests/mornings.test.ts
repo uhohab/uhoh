@@ -1,5 +1,6 @@
 // The managers see new reports the next morning, all together. Until then nothing may tell them that there is one. Only
 // those that can't wait show at once.
+import type { D1PreparedStatement } from "@cloudflare/workers-types";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 import { test } from "node:test";
@@ -8,6 +9,7 @@ import { today } from "../day.ts";
 import { lockContact } from "../contacts.ts";
 import type { Env } from "../env.ts";
 import app from "../index.ts";
+import { countReports } from "../nightly.ts";
 import { mostWaiting } from "../phone.ts";
 import { lock, lockContextOf, newToken } from "../secrets.ts";
 import {
@@ -16,6 +18,7 @@ import {
   call,
   change,
   emailsTo,
+  env,
   listOf,
   logged,
   mailer,
@@ -309,4 +312,46 @@ test("everyone who scans sees how many are open, fixed and deleted, but only fro
   assert.deepEqual(await counts(anna), { open: 2, fixed: 2, deleted: 1 });
   assert.deepEqual(await counts(bo), nothing);
   await sql("DELETE FROM reports");
+});
+
+// The database does one thing at a time, so everyone else waits meanwhile.
+test("twice as many organizations take about twice as much to count, and not four times", async () => {
+  const ids = Array.from({ length: 800 }, (_, i) => `MANY-${String(i).padStart(4, "0")}`);
+  const readFor = async (some: string[]) => {
+    await sql("DELETE FROM organizations WHERE id LIKE 'MANY-%'");
+    await sql(
+      "INSERT INTO organizations (id) SELECT value FROM json_each(?)",
+      JSON.stringify(some),
+    );
+    const reports = await Promise.all(
+      some.map(async (organization) => {
+        const id = randomUUID();
+        return [id, organization, await lock({ SECRET }, "2999-01-01", lockContextOf.expiry(id))];
+      }),
+    );
+    for (let from = 0; from < reports.length; from += 200)
+      await sql(
+        `INSERT INTO reports (id, organization, sealed, locked_expiry)
+         SELECT value ->> 0, value ->> 1, 'x', value ->> 2 FROM json_each(?)`,
+        JSON.stringify(reports.slice(from, from + 200)),
+      );
+    let read = 0;
+    const DB = {
+      prepare: (question: string) => env.DB.prepare(question),
+      batch: async (questions: D1PreparedStatement[]) => {
+        const answers = await env.DB.batch(questions);
+        for (const { meta } of answers) read += meta.rows_read;
+        return answers;
+      },
+    };
+    await countReports({ DB, SECRET } as unknown as Env, () => {}, "2026-12-28");
+    const counted = await sql(
+      "SELECT DISTINCT seen_open, seen_fixed FROM organizations WHERE id LIKE 'MANY-%'",
+    );
+    assert.deepEqual(counted, [{ seen_open: 0, seen_fixed: 1 }]);
+    return read;
+  };
+  const [few, many] = [await readFor(ids.slice(0, 400)), await readFor(ids)];
+  await sql("DELETE FROM organizations WHERE id LIKE 'MANY-%'");
+  assert.ok(few > 400 && many < few * 2.5, `${few} and ${many} rows`);
 });

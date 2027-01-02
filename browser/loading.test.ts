@@ -73,7 +73,17 @@ test("the report stays where it is when the server has answered", async ({ page 
   await page.goto(`/en/report#${sticker}`);
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await answer.resolve();
-  await expect(page.getByRole("heading", { name: t("Report.counts.title") })).toBeVisible();
+  const counts = page.locator("section", { hasText: t("Report.counts.title") });
+  for (const [kind, count, share] of [
+    ["open", 2, 2 / 3],
+    ["fixed", 1, 1 / 3],
+    ["deleted", 3, 1],
+  ] as const) {
+    const row = counts.locator("dl > div", { hasText: t(`Report.counts.${kind}`) });
+    await expect(row.locator("dt")).toHaveText(t(`Report.counts.${kind}`));
+    await expect(row.getByRole("definition")).toHaveText(`${count}`);
+    await expect(row.locator("[data-empty]")).toHaveCSS("--share", `${share}`);
+  }
   await expectStill(page);
 });
 

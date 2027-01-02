@@ -136,7 +136,7 @@ export async function removeExpired(
 // If it followed each day, it would show everyone at work that somebody had reported something the day before, and they
 // may have seen who scanned the sticker. Those that wait for the morning don't count. The fixed ones that are gone after
 // a year still do, or it would look as if less and less got fixed.
-async function countReports(env: Env, _: Problem, morning: string) {
+export async function countReports(env: Env, _: Problem, morning: string) {
   if (new Date(morning).getUTCDay() !== 1) return;
   const fixed: Record<string, number> = {};
   await eachPage(env, "locked_expiry", async (reports) => {
@@ -148,15 +148,23 @@ async function countReports(env: Env, _: Problem, morning: string) {
       if (day) fixed[organization] = (fixed[organization] ?? 0) + 1;
     }
   });
-  const isFixed = "coalesce((SELECT value FROM json_each(?1) WHERE key = organizations.id), 0)";
-  await sql(
-    env,
-    `UPDATE organizations SET seen_deleted = deleted, seen_fixed = gone + ${isFixed}, seen_open = max(0, (
-       SELECT count(*) FROM reports INDEXED BY shown_of
-       WHERE organization = organizations.id AND locked_day IS NULL
-     ) - ${isFixed})`,
-    JSON.stringify(fixed),
-  ).run();
+  // First as if none were fixed, and then those that have some. Looking in the list for each organization would take
+  // longer and longer the more there are, and the database does one thing at a time.
+  await env.DB.batch([
+    sql(
+      env,
+      `UPDATE organizations SET seen_deleted = deleted, seen_fixed = gone, seen_open = (
+         SELECT count(*) FROM reports INDEXED BY shown_of
+         WHERE organization = organizations.id AND locked_day IS NULL
+       )`,
+    ),
+    sql(
+      env,
+      `UPDATE organizations SET seen_fixed = seen_fixed + one.value, seen_open = max(0, seen_open - one.value)
+       FROM json_each(?) AS one WHERE organizations.id = one.key`,
+      JSON.stringify(fixed),
+    ),
+  ]);
 }
 
 // That there are new terms to accept, to the managers that we have marked. Those where someone has done it already are

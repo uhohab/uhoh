@@ -2,7 +2,6 @@ import { useLocale, useTranslations } from "next-intl";
 import { type ComponentProps, useEffect, useMemo, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import Button from "@/components/Button";
-import DeletedCount from "@/components/DeletedCount";
 import { ArrowLeft } from "@/components/Icons";
 import { moveTo, useSearch } from "@/lib/useSearch";
 import Page from "@/manager/shared/Page";
@@ -193,7 +192,7 @@ export default function Manager({
 
           <div className={styles.end}>
             <p>{t(`below.${tab}`)}</p>
-            <DeletedCount deleted={deleted} />
+            <p>{t("deleted", { count: deleted })}</p>
           </div>
         </div>
 

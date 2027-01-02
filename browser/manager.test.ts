@@ -44,7 +44,7 @@ test("a manager works with a report until it is deleted", async ({ page }) => {
   await press(report, "Manager.remove.confirm");
   await expect(main.getByRole("status")).toHaveText(t("Manager.remove.done"));
   await expect(row).toHaveCount(0);
-  await expect(main).toContainText(t("Report.fixed.deleted", { count: 1 }));
+  await expect(main).toContainText(t("Manager.deleted", { count: 1 }));
 });
 
 test("what a manager is writing stays, whatever happens to the list", async ({
@@ -104,7 +104,7 @@ test("a manager deletes many reports at once", async ({ page }) => {
   await expect(
     main.getByRole("listitem").filter({ hasText: t("Examples.cable.danger") }),
   ).toBeVisible();
-  await expect(main).toContainText(t("Report.fixed.deleted", { count: all - 1 }));
+  await expect(main).toContainText(t("Manager.deleted", { count: all - 1 }));
   await expect(main.getByRole("button", { name: t("Manager.choose.start") })).toBeHidden(); // only one is left
 });
 

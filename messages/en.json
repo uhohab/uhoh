@@ -498,7 +498,6 @@
     "fixed": {
       "title": "Fixed.",
       "text": "Because someone spoke up.",
-      "deleted": "Deleted reports: {count}",
       "illegal": "See anything illegal here? <tell>Tell us</tell>"
     },
     "broken": {
@@ -539,6 +538,7 @@
     "copied": "Copied.",
     "notCopied": "Select the link and copy it manually.",
     "conflict": "Someone changed this report. Review the latest version before trying again.",
+    "deleted": "Deleted reports: {count}",
     "tabs": {
       "open": "Open",
       "fixed": "Fixed"

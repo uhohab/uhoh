@@ -498,7 +498,6 @@
     "fixed": {
       "title": "Åtgärdat.",
       "text": "För att någon sa till.",
-      "deleted": "Raderade rapporter: {count}",
       "illegal": "Ser du något olagligt här? <tell>Säg till oss</tell>"
     },
     "broken": {
@@ -539,6 +538,7 @@
     "copied": "Kopierat.",
     "notCopied": "Markera länken och kopiera den själv.",
     "conflict": "Någon har ändrat rapporten. Läs den senaste versionen innan du försöker igen.",
+    "deleted": "Raderade rapporter: {count}",
     "tabs": {
       "open": "Öppna",
       "fixed": "Åtgärdade"

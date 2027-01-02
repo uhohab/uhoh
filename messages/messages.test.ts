@@ -10,7 +10,7 @@ import { fallback, languages } from "../lib/languages.ts";
 const read = async (language: string) =>
   JSON.parse(await readFile(new URL(`${language}.json`, import.meta.url), "utf8"));
 
-// The name of each text, with what the code puts into it: "Report.fixed.deleted {count". What comes after "one" and
+// The name of each text, with what the code puts into it: "Manager.deleted {count". What comes after "one" and
 // "other" is text.
 const INSERTED = /(?<!one |other )\{\w+|<\w+>/g;
 type Texts = { [name: string]: string | Texts };
