@@ -42,29 +42,33 @@
   height: auto;
 }
 
-/* Two drops, over the drawing and in its own measurements: a pixel in here is one of the drawing's. Each one grows under
-   the tap and falls into the bucket, and the other one is half a turn behind. Below the edge of the bucket they are
-   cut off. Where motion is off they stand still on their way down, and there is nothing to pause. */
+/* Two drops. Each one grows under the tap and falls into the bucket, and the other one is half a turn behind. Below the
+   edge of the bucket they are cut off. Where motion is off they stand still on their way down. They are pictures of their
+   own, not shapes in an SVG, as browsers move those with far less work. */
 .drops {
   position: absolute;
   inset: 0;
   clip-path: inset(0 0 21.3% 0);
-  fill: var(--ink);
   pointer-events: none;
 }
 
-.drops path {
-  translate: 0 19px;
-  transform-box: fill-box;
+/* The place and size are those in drawings/draw.py, as parts of the whole drawing. */
+.drops img {
+  position: absolute;
+  top: calc((201 - 22.3) / 350.4 * 100%);
+  left: calc((655 - 27.8) / 876.8 * 100%);
+  width: calc(18 / 876.8 * 100%);
+  translate: 0 70%;
   transform-origin: top;
   animation: drip 2.4s infinite;
 }
 
-.drops path + path {
-  translate: 0 55px;
+.drops img + img {
+  translate: 0 205%;
   animation-delay: -1.2s;
 }
 
+/* A drop falls 3.65 times its own height: then its tip is cut off too. */
 @keyframes drip {
   0% {
     translate: 0 0;
@@ -79,47 +83,25 @@
 
   75%,
   100% {
-    translate: 0 96px;
+    translate: 0 365%;
   }
 }
 
-/* On the ground to the right of the cooler: two lines, or a triangle while the drops are paused. */
+/* A click anywhere on the drawing stops the drops, and another one lets them fall again. Nothing shows it but the pointer,
+   and the line around it when a keyboard gets here. */
 .pause {
   position: absolute;
-  right: 0;
-  bottom: 6.5%;
-  display: grid;
-  place-items: center;
-  width: 1.75rem;
-  height: 1.75rem;
+  inset: 0;
+  width: 100%; /* or it keeps the size of a checkbox */
+  height: 100%;
   margin: 0;
-  border-radius: 50%;
-  color: var(--muted);
   appearance: none;
   cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.pause::before {
-  content: "";
-  width: 0.5rem;
-  height: 0.625rem;
-  border-inline: 2px solid;
-}
-
-.pause:checked::before {
-  border: 0;
-  background: currentcolor;
-  clip-path: polygon(0 0, 100% 50%, 0 100%);
-}
-
-.pause:checked + .drops path {
+.pause:checked + .drops img {
   animation-play-state: paused;
-}
-
-@media (hover: hover) {
-  .pause:hover {
-    color: var(--ink);
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

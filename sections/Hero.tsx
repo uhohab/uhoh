@@ -3,15 +3,13 @@ import Image from "next/image";
 import Button from "@/components/Button";
 import SignUpButton from "@/components/SignUpButton";
 import { slogan, source } from "@/lib/company";
-import dropFile from "@/public/drop.svg" with { type: "text" };
+import drop from "@/public/drop.svg";
 import drawing from "@/public/hero.svg";
-import stampFile from "@/public/stamp.svg" with { type: "text" };
+import stamp from "@/public/stamp.svg" with { type: "text" };
 import styles from "./Hero.module.css";
 
-// These two are part of the page. As a file of its own, the ring of the stamp would show up a moment after the words in
-// it, and the drops couldn't be stopped.
-const [, ring] = stampFile.match(/ d="([^"]+)"/)!;
-const [, box, drop] = dropFile.match(/ viewBox="([^"]+)".* d="([^"]+)"/)!;
+// The ring of the stamp is part of the page. A file of its own would show up a moment after the words in it.
+const [, ring] = stamp.match(/ d="([^"]+)"/)!;
 
 // The top of the page: the drawing, the headline, the claim, the main buttons, and a stamp that leads to the code.
 export default function Hero() {
@@ -30,10 +28,10 @@ export default function Hero() {
           autoComplete="off"
           aria-label={t("pause")}
         />
-        <svg className={styles.drops} viewBox={box} aria-hidden="true">
-          <path d={drop} />
-          <path d={drop} />
-        </svg>
+        <div className={styles.drops}>
+          <Image src={drop} alt="" loading="eager" />
+          <Image src={drop} alt="" loading="eager" />
+        </div>
       </div>
       <h1 lang="en">
         {start} <em>{end}</em>

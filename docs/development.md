@@ -14,7 +14,7 @@ How Uhoh is built, for those who change the code. How to start it is in the [REA
 - `server/`: the server, see below
 - `browser/`: tests that click through the pages, see [below](#tests-in-a-browser)
 - `public/`: the drawings, the flags, the lines under headings and the portraits. `share.png` shows when someone shares a link. `_headers` has the security headers of the site
-- `scripts/`: `lock-pages.ts` runs after each build, so pages only run our own code, and `add-licenses.ts` puts the licenses of what we build on in `/licenses.txt`. `check-company.ts` and `check-version.ts` run before publishing. `compare-site.ts` compares the live site with this code
+- `scripts/`: `lock-pages.ts` runs after each build, so pages only run our own code, and `add-licenses.ts` puts the licenses of what we build on in `/licenses.txt`. `check-company.ts` and `check-version.ts` run before publishing. `compare-site.ts` compares the live site with this code. `draw-share.ts` makes the picture for shared links
 - `wrangler.jsonc`: the settings of the server at Cloudflare
 - `infra/`: the domain, the email, the database and the alerts at Cloudflare, and bunny.net, see [Infrastructure as code](../README.md#infrastructure-as-code)
 - `drawings/`: the scripts that make the pictures, and the logo in the README. Its [README](../drawings/README.md) says how to redraw them
@@ -101,7 +101,7 @@ It receives locked reports, and gives them to the managers who can open them.
 
 `npm run test:browser` builds the site and clicks through it with [Playwright](https://playwright.dev), in the engines of Chrome, Safari and Firefox: on a computer, an Android phone and an iPhone. Get the browsers first, with `npx playwright install --with-deps --only-shell chromium webkit firefox`, and again when Playwright has a new version.
 
-- `pages.test.ts`: opens every page in each language, and checks that nothing is wider than the window
+- `pages.test.ts`: opens every page in each language, and checks that nothing is wider than the window, and that the picture for shared links has our latest drawings
 - `report.test.ts`: the widget, in the demo
 - `manager.test.ts`: the reports and the settings, in the manager's demo
 - `real.test.ts`: the real thing, with two managers and a phone: from signing up to a report the next morning, and invites

@@ -120,7 +120,9 @@ def hero(d: Drawing) -> None:
 
 def drop(d: Drawing) -> None:
     """A drop that hangs from the tap, public/drop.svg. The page puts it over the drawing and lets it fall."""
-    d.solid("664,203 670,215 664,222 658,215")
+    # From the tip, past a narrow waist, around the belly and back. A line leaves a notch where it starts, and
+    # at the tip that doesn't show.
+    d.solid([(664, 202), (666.4, 207), *arc(664, 218.5, 8.4, -30, 210, 6), (661.6, 207)])
 
 
 def stamp(d: Drawing) -> None:

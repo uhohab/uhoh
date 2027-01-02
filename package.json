@@ -1,6 +1,6 @@
 {
   "name": "uhoh",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "private": true,
   "license": "AGPL-3.0-only",
   "type": "module",
@@ -15,6 +15,7 @@
     "logout": "node server/scripts/logout.ts",
     "customers": "node server/scripts/customers.ts",
     "build": "next build && node scripts/lock-pages.ts && node scripts/add-licenses.ts",
+    "share": "node scripts/draw-share.ts",
     "compare": "npm run build && node scripts/compare-site.ts",
     "start": "npm run build && npm run server",
     "test": "node --test \"drawings/*.test.ts\" \"infra/*.test.ts\" \"lib/*.test.ts\" \"manager/**/*.test.ts\" \"messages/*.test.ts\" \"server/**/*.test.ts\" \"widget/*.test.ts\"",

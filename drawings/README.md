@@ -8,6 +8,12 @@ python3 drawings/draw.py
 
 This saves all of them in `public/`. Add names to redraw only some, such as `python3 drawings/draw.py talk sit`.
 
+The picture that shows when someone shares a link, `public/share.png`, is put together from the hero, the drop and the logo. Make it again when one of them has changed. This needs `npm install`, and the browser from [Tests in a browser](../docs/development.md#tests-in-a-browser):
+
+```bash
+npm run share
+```
+
 - `drawings/crayon.py`: the crayon line and the loose color patches
 - `drawings/parts.py`: shared pieces, such as heads, boots and the ground
 - `drawings/draw.py`: the list of pictures. Add a new one here, and to the part that shows it, such as `components/Art.tsx` or `sections/Badges.tsx`

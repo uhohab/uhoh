@@ -3,6 +3,7 @@ import { email, source } from "../lib/company.ts";
 import { languages } from "../lib/languages.ts";
 import { people } from "../lib/people.ts";
 import pkg from "../package.json" with { type: "json" };
+import { drawShare } from "../scripts/draw-share.ts";
 import { expect, test } from "./fixtures.ts";
 import { barriersOn, press, t, write } from "./helpers.ts";
 
@@ -70,28 +71,35 @@ test("the page for what doesn't exist has a drawing, and leads back", async ({ p
   await expect(page).toHaveURL(/\/sv$/);
 });
 
-test("the drops on the start page fall until someone pauses them", async ({ page }) => {
+test("the drops on the start page fall until someone clicks on the drawing", async ({ page }) => {
   await page.goto("/en");
-  const pause = page.getByRole("checkbox", { name: t("Hero.pause"), exact: true });
-  const places = () =>
-    page
-      .locator("#top svg:has(path + path) path")
-      .evaluateAll((all) => all.map((drop) => getComputedStyle(drop).translate).join());
-  const areMoving = async () => {
-    const before = await places();
-    await page.waitForTimeout(1300); // more than half a turn, so one of them has fallen
-    return before !== (await places());
-  };
+  const drawing = page.locator("#top > div:has(> img)");
+  const pause = drawing.getByRole("checkbox", { name: t("Hero.pause"), exact: true });
+  const drops = () =>
+    drawing
+      .locator("div img")
+      .evaluateAll((all) => all.flatMap((drop) => drop.getAnimations()).map((a) => a.playState));
 
-  expect(await areMoving()).toBe(true);
-  await pause.check();
-  expect(await areMoving()).toBe(false);
-  await pause.uncheck();
-  expect(await areMoving()).toBe(true);
+  await expect.poll(drops).toEqual(["running", "running"]);
+  await drawing.click();
+  await expect(pause).toBeChecked(); // so a screen reader says it too
+  await expect.poll(drops).toEqual(["paused", "paused"]);
+  await drawing.click();
+  await expect.poll(drops).toEqual(["running", "running"]);
 
   await page.emulateMedia({ reducedMotion: "reduce" });
-  expect(await areMoving()).toBe(false);
+  await expect.poll(drops).toEqual([]);
   await expect(pause).toBeHidden(); // there is nothing to pause
+});
+
+// If this fails, run `npm run share` and look at the new picture.
+test("the picture for shared links has our latest drawings", async ({
+  page,
+  browserName,
+  isMobile,
+}) => {
+  if (browserName !== "chromium" || isMobile) return; // it is drawn in Chrome's engine, on a computer
+  expect(await drawShare(page)).toMatchSnapshot("share.png", { maxDiffPixels: 20 });
 });
 
 test("the stamp beside the drawing leads to the code", async ({ page }) => {

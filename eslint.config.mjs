@@ -24,7 +24,7 @@ export default defineConfig([
         "error",
         {
           selector:
-            "ExpressionStatement > CallExpression:not([callee.name='test'], [callee.property.name=/^(toBe|toEqual|toBeGreaterThan|on|push)$/])",
+            "ExpressionStatement > CallExpression:not([callee.name='test'], [callee.property.name=/^(toBe|toEqual|toBeGreaterThan|toMatchSnapshot|on|push)$/])",
           message: "Put `await` before this.",
         },
       ],
