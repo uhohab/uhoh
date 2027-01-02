@@ -1,0 +1,38 @@
+.counts h2 {
+  font-size: 1.875rem;
+}
+
+.counts dl {
+  display: grid;
+  gap: 0.75rem;
+}
+
+/* The word and the number on one line, and the bar below them. */
+.counts dl > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+}
+
+.counts dt {
+  font-weight: 650;
+}
+
+.counts dd:nth-of-type(1) {
+  font: 800 1.5rem/1 var(--font-display);
+}
+
+.counts dd:nth-of-type(2) {
+  grid-column: 1 / -1;
+}
+
+.counts p {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+/* None is an empty track here, and not a gap. */
+.counts dd [data-empty="true"] {
+  visibility: visible;
+}

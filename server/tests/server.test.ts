@@ -121,7 +121,7 @@ test("the ID gives nothing without the key in use: not the key, the notes, the c
   assert.equal((await seenWith(other)).status, 404);
   assert.equal((await seenWith({ organization, keys: bo.keys })).status, 404); // in use, but not here
   assert.equal((await send(other)).status, 404);
-  assert.deepEqual(Object.keys(await (await seenWith(anna)).json()).sort(), ["deleted", "notes"]);
+  assert.deepEqual(Object.keys(await (await seenWith(anna)).json()).sort(), ["counts", "notes"]);
 });
 
 const addNotes = (organization: string, length: number) =>
@@ -131,13 +131,14 @@ const addNotes = (organization: string, length: number) =>
     JSON.stringify(Array.from({ length }, () => randomUUID())),
   );
 
-type Seen = { notes: string[]; deleted: number; next?: string };
+type Seen = { notes: string[]; next?: string };
+const deletedBy = async (whose: Started) => (await listOf(whose)).deleted;
 test("the phone can read public notes in small pages without seeing report IDs", async () => {
   await addNotes(anna.organization, 101);
   const first = await (await seenWith(anna)).json<Seen>();
   assert.equal(first.notes.length, 100);
   assert.ok(first.notes.every((note) => note.startsWith("note-")));
-  assert.deepEqual(Object.keys(first).sort(), ["deleted", "next", "notes"]);
+  assert.deepEqual(Object.keys(first).sort(), ["counts", "next", "notes"]);
   const second = await (await seenWith(anna, first.next)).json<Seen>();
   assert.equal(new Set([...first.notes, ...second.notes]).size, 101);
   assert.equal(second.next, undefined);
@@ -399,7 +400,7 @@ test("the manager reads small pages, even if a report on a previous page disappe
     /reports changed/,
   );
   assert.deepEqual(list.reports, expected);
-  assert.equal(list.deleted, (await (await seenWith(anna)).json<Seen>()).deleted);
+  assert.equal(list.deleted, await deletedBy(anna));
   await sql("DELETE FROM reports WHERE sealed = 'x'");
 });
 
@@ -577,7 +578,7 @@ test("two managers can't undo each other's changes", async () => {
   const { version } = (await listOf(anna)).reports.find((report) => report.id === id)!;
   assert.equal(await change(anna, id, version, true), 204);
   assert.equal(await removeReport(anna, id, version), 409);
-  assert.equal((await (await seenWith(anna)).json<Seen>()).deleted, 0);
+  assert.equal(await deletedBy(anna), 0);
 });
 
 // Phones show the public notes as what has been fixed.
@@ -650,14 +651,12 @@ test("a deleted report is gone, and counted once", async () => {
   const { id } = await send(bo);
   assert.equal(await removeReport(bo, id, null), 204);
   assert.equal(await removeReport(bo, id, null), 409);
-  const seen = await (await seenWith(bo)).json<Seen>();
-  assert.equal(seen.deleted, 1);
+  assert.equal(await deletedBy(bo), 1);
 });
 
 // Someone with the sticker can fill the list with junk, and nobody can delete thousands of reports one by one.
 test("many reports go at once, but never one that has changed, is hidden or belongs to someone else", async () => {
-  const deleted = async (whose: Started) => (await (await seenWith(whose)).json<Seen>()).deleted;
-  const before = [await deleted(anna), await deleted(bo)];
+  const before = [await deletedBy(anna), await deletedBy(bo)];
   const versionOf = async (id: string) =>
     (await sql<Pick<Saved, "version">>("SELECT version FROM reports WHERE id = ?", id))[0]?.version;
   await addNotes(anna.organization, 98);
@@ -676,7 +675,7 @@ test("many reports go at once, but never one that has changed, is hidden or belo
   assert.equal(await removeReports(anna, [...chosen, { id: real, version: null }]), 400); // too many
   assert.equal(await removeReports(anna, []), 400);
   assert.equal(await removeReports(anna, chosen), 409); // the junk goes all the same
-  assert.equal(await deleted(anna), before[0] + 98);
+  assert.equal(await deletedBy(anna), before[0] + 98);
   assert.equal((await sql("SELECT 1 FROM reports WHERE sealed = 'x'")).length, 0);
 
   const others = [theirs, hidden].map((id) => ({ id, version: null }));
@@ -687,7 +686,7 @@ test("many reports go at once, but never one that has changed, is hidden or belo
     { id: changed, version: await versionOf(changed) },
   ];
   assert.equal(await removeReports(anna, rest), 204);
-  assert.deepEqual([await deleted(anna), await deleted(bo)], [before[0] + 100, before[1]]);
+  assert.deepEqual([await deletedBy(anna), await deletedBy(bo)], [before[0] + 100, before[1]]);
   await sql("DELETE FROM reports WHERE id IN (?, ?)", theirs, hidden);
 });
 
@@ -1100,6 +1099,10 @@ test("a stolen database holds nothing to read", async () => {
       sealed_keyring: locked,
       old_keys: /^\[("B[\w-]{86}",?)*\]$/,
       deleted: /^\d+$/,
+      seen_open: /^\d+$/,
+      seen_fixed: /^\d+$/,
+      seen_deleted: /^\d+$/,
+      gone: /^\d+$/,
       has_news: /^[01]$/,
       reports_version: /^[a-f0-9]{32}$/,
       unfinished_until: /^\d{13}$/,

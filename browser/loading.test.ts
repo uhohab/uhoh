@@ -65,13 +65,15 @@ test("the report stays where it is when the server has answered", async ({ page 
   const answer = Promise.withResolvers<void>();
   await page.route("**/api/notes", async (route) => {
     await answer.promise;
-    await route.fulfill({ json: { notes: [], next: null, deleted: 3 } });
+    await route.fulfill({
+      json: { notes: [], next: null, counts: { open: 2, fixed: 1, deleted: 3 } },
+    });
   });
   await watch(page);
   await page.goto(`/en/report#${sticker}`);
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await answer.resolve();
-  await expect(page.getByText(t("Report.fixed.deleted", { count: 3 }))).toBeVisible();
+  await expect(page.getByRole("heading", { name: t("Report.counts.title") })).toBeVisible();
   await expectStill(page);
 });
 
@@ -81,7 +83,9 @@ test("nobody has to wait for long when a report gets no answer", async ({ page }
     const { timeout } = AbortSignal;
     AbortSignal.timeout = (time) => timeout.call(AbortSignal, time / 30); // a second
   });
-  await page.route("**/api/notes", (route) => route.fulfill({ json: { notes: [], deleted: 0 } }));
+  await page.route("**/api/notes", (route) =>
+    route.fulfill({ json: { notes: [], counts: { open: 0, fixed: 0, deleted: 0 } } }),
+  );
   await page.route("**/api/report", () => {});
   const on = screensOf(page);
   await page.goto(`/en/report#${sticker}`);

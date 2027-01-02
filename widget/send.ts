@@ -3,6 +3,7 @@ import { inBatches } from "../lib/batches.ts";
 import { contextOf, keysFrom, open, seal, toBytes } from "../lib/seal.ts";
 import type { Sticker } from "../lib/sticker.ts";
 import { Line, type Report } from "../manager/reports/data.ts";
+import type { Counts } from "./Counts.tsx";
 import type { Content } from "./useReport.ts";
 
 // `contents` is the list that the last screen shows: see useReport.ts. The organization isn't locked in with the
@@ -18,10 +19,10 @@ const wordsOf = (contents: Content[]): Report => {
 export const latestNotes = (notes: Line[]) =>
   notes.sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
 
-// What everyone who has the sticker may see: what has been fixed, and how many reports the managers have deleted. The
+// What everyone who has the sticker may see: what has been fixed, and how many reports are open, fixed and deleted. The
 // server only answers whoever has the key in use. Throws with the status 404 if the sticker isn't in use, or not any
 // more.
-type Page = { notes: string[]; next?: string | null; deleted: number };
+type Page = { notes: string[]; next?: string | null; counts: Counts };
 export async function loadOrganization({ organization, publicKey, noteSecret }: Sticker) {
   const keys = await keysFrom(toBytes(noteSecret));
   // A malformed note must never take the form away.
@@ -39,7 +40,7 @@ export async function loadOrganization({ organization, publicKey, noteSecret }: 
     });
     const batch = await inBatches(page.notes, read);
     notes = latestNotes([...notes, ...(batch.filter(Boolean) as Line[])]);
-    if (!page.next) return { notes, deleted: page.deleted };
+    if (!page.next) return { notes, counts: page.counts };
     after = page.next;
   }
 }

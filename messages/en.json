@@ -166,7 +166,7 @@
     },
     "nonsense": {
       "question": "What if someone sends nonsense?",
-      "answer": "Delete it. If there is a lot, you can choose several and delete them at once. Each report that a manager deletes is counted, and everyone who scans the QR\u00a0code sees the count."
+      "answer": "Delete it. If there is a lot, you can choose several and delete them at once. Each report that a manager deletes is counted, and everyone who scans the QR\u00a0code sees how many there are, from the next Monday."
     },
     "cost": {
       "question": "What does it cost?",
@@ -487,6 +487,13 @@
       "now": "The managers get it at once, without your name. But it may take a while before anyone reads it. If it gets worse, tell someone at once.",
       "morning": "The managers can’t see who you are. They get the report the next morning. If it can’t wait, tell someone now.",
       "button": "Report another"
+    },
+    "counts": {
+      "title": "So far.",
+      "open": "Open",
+      "fixed": "Fixed",
+      "deleted": "Deleted",
+      "text": "All reports, counted every Monday."
     },
     "fixed": {
       "title": "Fixed.",

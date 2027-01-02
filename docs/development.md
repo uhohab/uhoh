@@ -47,7 +47,8 @@ To add a language, say Finnish:
 - `Scanned.tsx`: reads the QR code, and picks the demo or the real thing. Once a real report is sent, it leaves an empty tab when people look at something else
 - `Report.tsx`: the screens, in order. What is on them has files of its own, such as `Danger.tsx` and `Place.tsx`. `Before.tsx` comes first, and nobody gets past it without ticking that they have read it. `Stop.tsx` says where to turn with what isn't for Uhoh, and `lib/risks.ts` which answers lead there
 - `DemoReport.tsx`: the same widget, which only pretends to send. All it adds is a hint under it, and `npm test` says if the two could look different
-- `Fixed.tsx`: what has been fixed, under the widget at `/report`. It shows only the lines that the managers wrote for everyone, and how many reports the managers have deleted
+- `Fixed.tsx`: what has been fixed, under the widget at `/report`. It shows only the lines that the managers wrote for everyone
+- `Counts.tsx`: how many reports are open, fixed and deleted, above that
 - `useReport.ts`: what happens at each tap, and the list of what is sent. The last screen shows that same list, so nothing can be sent that people haven't seen, apart from a new day if it has been open since yesterday
 - `send.ts`: locks the report and sends it. To see what it says without an answer, turn off the network before you press Send
 
@@ -86,7 +87,7 @@ It receives locked reports, and gives them to the managers who can open them.
 - `check.ts`: what each thing that comes in must look like
 - `sql.ts`: how every question to the database is asked, so that nothing that comes in can change it
 - `secrets.ts`: hashes, and the little that the server locks with its own secret. `contacts.ts`: the managers' addresses, which is most of it. `relock.ts` moves it all when the secret is replaced
-- `nightly.ts`: gives the managers the new reports, and emails them about that, or asks them to accept new terms. It also removes what is old. Once a day: what shows the minute after a report could tell who sent it
+- `nightly.ts`: gives the managers the new reports, and emails them about that, or asks them to accept new terms. It also removes what is old, and on Mondays it counts how many reports are open, fixed and deleted, for everyone with the sticker. Once a day: what shows the minute after a report could tell who sent it
 - `urgent.ts`: emails them at once about a report that can't wait, when whoever sent it has chosen that
 - `message.ts`: sends us what people write in the form on the start page. The addresses are secrets, `INBOX_HENRIC` and `INBOX_VANJA`
 - `terms.ts`: which terms an organization has accepted, and when. `day.ts`: which day it is in UTC, for what the server saves

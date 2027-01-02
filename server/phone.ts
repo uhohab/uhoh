@@ -35,7 +35,8 @@ const NOTES_PER_PAGE = 100;
 
 const unknown = () => new HTTPException(404, { message: "Unknown code" });
 
-// The public notes, which only the sticker opens, and how many reports the managers have deleted. Never the reports.
+// The public notes, which only the sticker opens, and how many reports were open, fixed and deleted last Monday: see
+// nightly.ts. Never the reports.
 //
 // Only for whoever has the key in use, which is on the sticker, and never the key itself. Otherwise the ID alone would
 // be enough to send reports, and it is no secret: it shows on every manager's screen.
@@ -57,10 +58,10 @@ phone.post(
     const context = lockContextOf.page(organization);
     const last = after ? await unlock<string>(c.env, after, context).catch(() => null) : "";
     if (last === null) throw new HTTPException(400, { message: "Not valid" });
-    // The outer row still gives the count when the last note was removed between pages.
+    // The outer row still gives the counts when the last note was removed between pages.
     const found = await sql(
       c.env,
-      `SELECT deleted, (
+      `SELECT seen_open AS open, seen_fixed AS fixed, seen_deleted AS deleted, (
          SELECT json_group_array(json_array(id, sealed_note)) FROM (
            SELECT id, sealed_note FROM reports INDEXED BY notes_of
            WHERE organization = organizations.id AND sealed_note IS NOT NULL AND id > ?
@@ -71,13 +72,14 @@ phone.post(
       NOTES_PER_PAGE + 1,
       organization,
       publicKey,
-    ).first<{ deleted: number; notes: string }>();
+    ).first<{ open: number; fixed: number; deleted: number; notes: string }>();
     if (!found) throw unknown();
+    const { open, fixed, deleted } = found;
     const rows: [id: string, note: string][] = JSON.parse(found.notes);
     const page = rows.slice(0, NOTES_PER_PAGE);
     const isLast = rows.length === page.length;
     const next = isLast ? undefined : await lock(c.env, page.at(-1)![0], context);
-    return c.json({ deleted: found.deleted, notes: page.map(([, note]) => note), next });
+    return c.json({ counts: { open, fixed, deleted }, notes: page.map(([, note]) => note), next });
   },
 );
 

@@ -267,3 +267,46 @@ test("with too many in a day they still show, and the night tells about them", a
   assert.equal(alerted, 0);
   await sql("DELETE FROM reports");
 });
+
+// Everyone who works there may have seen who scanned the sticker. If the counts followed each day, they would show that
+// somebody reported something then.
+test("everyone who scans sees how many are open, fixed and deleted, but only from the next Monday", async () => {
+  await sql("DELETE FROM reports");
+  await sql("UPDATE organizations SET deleted = 0, gone = 0");
+  const counts = async (whose: Started) =>
+    (await (await seenWith(whose)).json<{ counts: Record<string, number> }>()).counts;
+  await nightTo("2026-12-21"); // a Monday
+  const nothing = { open: 0, fixed: 0, deleted: 0 };
+  assert.deepEqual(await counts(anna), nothing);
+
+  const send = async (date: string, isUrgent = false) =>
+    (await sendNew(anna, { date, isUrgent })).id;
+  await send("2026-12-21");
+  const [fixed, reopened, old, junk] = [
+    await send("2026-12-21", true),
+    await send("2026-12-21", true),
+    await send("2026-12-21", true),
+    await send("2026-12-21", true),
+  ];
+  const versionOf = async (id: string) =>
+    (await listOf(anna)).reports.find((report) => report.id === id)!.version;
+  for (const id of [fixed, reopened, old]) assert.equal(await change(anna, id, null, true), 204);
+  assert.equal(await change(anna, reopened, await versionOf(reopened)), 204);
+  assert.equal(await removeReport(anna, junk, null), 204);
+  await sql(
+    "UPDATE reports SET locked_expiry = ? WHERE id = ?",
+    await lock({ SECRET }, "2020-01-01", lockContextOf.expiry(old)),
+    old,
+  );
+  for (const day of ["22", "23", "27"]) {
+    await nightTo(`2026-12-${day}`);
+    assert.deepEqual(await counts(anna), nothing);
+  }
+  assert.equal((await listOf(anna)).reports.length, 3); // the old one is gone, and still counts as fixed
+  await send("2026-12-28"); // waits for Tuesday
+
+  await nightTo("2026-12-28");
+  assert.deepEqual(await counts(anna), { open: 2, fixed: 2, deleted: 1 });
+  assert.deepEqual(await counts(bo), nothing);
+  await sql("DELETE FROM reports");
+});

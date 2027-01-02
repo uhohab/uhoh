@@ -166,7 +166,7 @@
     },
     "nonsense": {
       "question": "Vad gör vi om någon skickar trams?",
-      "answer": "Då raderar ni det. Är det mycket kan ni välja flera och radera dem på en gång. Varje rapport som en ansvarig raderar räknas, och alla som skannar QR-\u2060koden ser antalet."
+      "answer": "Då raderar ni det. Är det mycket kan ni välja flera och radera dem på en gång. Varje rapport som en ansvarig raderar räknas, och alla som skannar QR-\u2060koden ser antalet från nästa måndag."
     },
     "cost": {
       "question": "Vad kostar det?",
@@ -487,6 +487,13 @@
       "now": "De ansvariga får den direkt, utan ditt namn. Men det kan dröja innan någon läser den. Blir det värre, säg till någon direkt.",
       "morning": "De ansvariga kan inte se vem du är. De får rapporten nästa morgon. Kan det inte vänta, säg till någon direkt.",
       "button": "Rapportera en till"
+    },
+    "counts": {
+      "title": "Hittills.",
+      "open": "Öppna",
+      "fixed": "Åtgärdade",
+      "deleted": "Raderade",
+      "text": "Alla rapporter, räknade varje måndag."
     },
     "fixed": {
       "title": "Åtgärdat.",

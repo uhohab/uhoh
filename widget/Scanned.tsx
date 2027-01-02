@@ -10,6 +10,7 @@ import { stickerSite } from "@/lib/company";
 import { DEMO_ID, readSticker, type Sticker } from "@/lib/sticker";
 import { useHash } from "@/lib/useHash";
 import { useDemo } from "@/manager/demo/useDemo";
+import Counts from "./Counts";
 import DemoReport from "./DemoReport";
 import Fixed from "./Fixed";
 import Report from "./Report";
@@ -17,7 +18,7 @@ import layout from "./Report.module.css";
 import styles from "./Scanned.module.css";
 import { latestNotes, loadOrganization, sendReport } from "./send";
 
-// What opens when someone scans the QR code: the widget, and what has been fixed. Without one it's a demo, and so it is
+// What opens when someone scans the QR code: the widget, how many reports there are, and what has been fixed. Without one it's a demo, and so it is
 // with the sticker from the demo of the manager's page. But where the stickers lead, the end of the link has got lost.
 // With a demo there, someone could think that they have reported a real problem.
 export default function Scanned() {
@@ -52,7 +53,12 @@ function Real({ sticker }: { sticker: Sticker }) {
       >
         <Links />
       </Report>
-      {organization && <Fixed notes={organization.notes} deleted={organization.deleted} />}
+      {organization && (
+        <>
+          <Counts counts={organization.counts} />
+          <Fixed notes={organization.notes} />
+        </>
+      )}
     </>
   );
 }
@@ -82,8 +88,10 @@ function Message({ of, className = "", ...props }: Props) {
   );
 }
 
+// Here the counts follow at once, so whoever tries the demo sees what they do.
 function Demo() {
   const { reports, deleted } = useDemo();
+  const fixed = reports.filter((report) => report.fixed).length;
   const notes = reports.filter(({ fixed, shared }) => fixed && shared).map(({ shared }) => shared!);
 
   return (
@@ -91,7 +99,8 @@ function Demo() {
       <DemoReport heading="h1">
         <Links />
       </DemoReport>
-      <Fixed notes={latestNotes(notes)} deleted={deleted} />
+      <Counts counts={{ open: reports.length - fixed, fixed, deleted }} />
+      <Fixed notes={latestNotes(notes)} />
     </>
   );
 }

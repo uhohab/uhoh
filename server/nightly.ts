@@ -32,6 +32,7 @@ export async function nightly(env: Env, scheduledTime: number) {
     sendNotices,
     tellManagers,
     removeFixed,
+    countReports,
     moveToNewest,
     measure,
   ];
@@ -58,14 +59,14 @@ const showReports = (env: Env, problem: Problem, morning: string) =>
   });
 
 // The reports that have something in `column`, which only the server's secret opens. So each one has to be looked at.
-type Row = { id: string; version: string | null; locked: string };
+type Row = { id: string; organization: string; version: string | null; locked: string };
 async function eachPage(env: Env, column: string, look: (reports: Row[]) => Promise<void>) {
   let last = ""; // the last one that has been looked at: they come in the order of their ids
   let found: D1Result<Row>;
   do {
     found = await sql(
       env,
-      `SELECT id, version, ${column} AS locked FROM reports
+      `SELECT id, organization, version, ${column} AS locked FROM reports
        WHERE ${column} IS NOT NULL AND id > ? ORDER BY id LIMIT ?`,
       last,
       AT_A_TIME,
@@ -107,7 +108,7 @@ const removeFixed = (env: Env, problem: Problem) =>
 // A manager may have reopened or changed a report since we read this page. Only delete the version we checked.
 export async function removeExpired(
   env: Env,
-  reports: Row[],
+  reports: Omit<Row, "organization">[],
   problem: (error: Error) => void = logCrash,
 ) {
   const expired: [string, string | null][] = [];
@@ -116,11 +117,45 @@ export async function removeExpired(
     if (day && day < today()) expired.push([id, version]);
   }
   if (!expired.length) return;
+  const found = `FROM reports WHERE (id, version) IN
+    (SELECT value ->> 0, value ->> 1 FROM json_each(?1))`;
+  const values = JSON.stringify(expired);
+  await env.DB.batch([
+    sql(
+      env,
+      `UPDATE organizations SET gone = gone + one.count
+       FROM (SELECT organization, count(*) AS count ${found} GROUP BY organization) AS one
+       WHERE id = one.organization`,
+      values,
+    ),
+    sql(env, `DELETE ${found}`, values),
+  ]);
+}
+
+// What everyone with the sticker sees: how many reports are open, fixed and deleted. Only on Mondays, and all at once.
+// If it followed each day, it would show everyone at work that somebody had reported something the day before, and they
+// may have seen who scanned the sticker. Those that wait for the morning don't count. The fixed ones that are gone after
+// a year still do, or it would look as if less and less got fixed.
+async function countReports(env: Env, _: Problem, morning: string) {
+  if (new Date(morning).getUTCDay() !== 1) return;
+  const fixed: Record<string, number> = {};
+  await eachPage(env, "locked_expiry", async (reports) => {
+    for (const { id, organization, locked } of reports) {
+      // One that nothing opens counts as open. removeFixed has already logged it.
+      const day = await unlock<string | null>(env, locked, lockContextOf.expiry(id)).catch(
+        () => null,
+      );
+      if (day) fixed[organization] = (fixed[organization] ?? 0) + 1;
+    }
+  });
+  const isFixed = "coalesce((SELECT value FROM json_each(?1) WHERE key = organizations.id), 0)";
   await sql(
     env,
-    `DELETE FROM reports WHERE (id, version) IN
-     (SELECT value ->> 0, value ->> 1 FROM json_each(?))`,
-    JSON.stringify(expired),
+    `UPDATE organizations SET seen_deleted = deleted, seen_fixed = gone + ${isFixed}, seen_open = max(0, (
+       SELECT count(*) FROM reports INDEXED BY shown_of
+       WHERE organization = organizations.id AND locked_day IS NULL
+     ) - ${isFixed})`,
+    JSON.stringify(fixed),
   ).run();
 }
 

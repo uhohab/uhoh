@@ -254,7 +254,7 @@ export const listOf = ({ cookie, organization, keys }: Manager) =>
     (report: Saved) => report,
   );
 
-// What a phone gets that has scanned the sticker: the public notes and the count. `keys` are the ones on that sticker.
+// What a phone gets that has scanned the sticker: the public notes and the counts. `keys` are the ones on that sticker.
 export const seenWith = ({ organization, keys: { publicKey } }: Sticker, after?: string) =>
   call("notes", { method: "POST", data: { organization, publicKey, after } });
 
