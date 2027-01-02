@@ -107,11 +107,18 @@ class Drawing:
             values.append(knots[index] * (1 - blend) + knots[index + 1] * blend)
         return values
 
-    def pen(self, path: Path, width: float | None = None, rough: float = 0.34) -> None:
-        """Draw a line: uneven in width, slightly shaky, thinner at the ends and ragged at the edges."""
+    def pen(
+        self, path: Path, width: float | None = None, rough: float = 0.34, *, steady: bool = False
+    ) -> None:
+        """Draw a line: uneven in width, slightly shaky, thinner at the ends and ragged at the edges.
+
+        A `steady` line is neither uneven nor shaky. It is for small things that come in pairs, such as eyes,
+        where even a small difference shows.
+        """
         width = width or self.width
         samples = curve(path)
         count = len(samples)
+        wobble = 0 if steady else 1
         pressure = self._wave(count, 15)
         shake_x, shake_y = self._wave(count, 24), self._wave(count, 24)
         left_edge, right_edge = self._wave(count, 2.3), self._wave(count, 2.3)
@@ -126,8 +133,8 @@ class Drawing:
             # The direction straight out from the line, which is where its two edges lie.
             out_x, out_y = -(ahead[1] - back[1]) / length, (ahead[0] - back[0]) / length
             taper = min(1, 0.62 + 0.38 * min(i, count - 1 - i) / 3)
-            half = width / 2 * (1 + 0.17 * pressure[i]) * taper
-            x, y = sample[0] + shake_x[i] * 0.7, sample[1] + shake_y[i] * 0.7
+            half = width / 2 * (1 + 0.17 * wobble * pressure[i]) * taper
+            x, y = sample[0] + shake_x[i] * 0.7 * wobble, sample[1] + shake_y[i] * 0.7 * wobble
             to_left = half + ragged(left_edge[i])
             to_right = half + ragged(right_edge[i])
             left.append((x + out_x * to_left, y + out_y * to_left))

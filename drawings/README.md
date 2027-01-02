@@ -14,4 +14,10 @@ This saves all of them in `public/`. Add names to redraw only some, such as `pyt
 - `drawings/logo.svg` and `drawings/logo-dark.svg`: the logo for the project's README, on a light and a dark page. The scripts don't draw it: it is the same as in `components/Logo.tsx`, and `npm test` says if it isn't
 - The other scripts are the pictures themselves. `drawings/widget.py` has the ones in the report widget
 
+People look the same in every picture:
+
+- Head, hard hat and boots come from `parts.py`, and everyone wears overalls with two straps and no pockets
+- A hand has three round fingers, and a thumb if it is open. They are drawn with the thin line, `FINE`
+- A sleeve ends in a cuff, and an arm is no longer than it needs to be
+
 Check changes to the scripts with [Ruff](https://docs.astral.sh/ruff/): `ruff check drawings` and `ruff format --check drawings`.

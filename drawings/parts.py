@@ -26,11 +26,11 @@ def head(d: Drawing, x: float, y: float, mood: Mood = "smile", facing: int = 1) 
     d.pen(at("203,90 203,104 201,118"))
     # Eyes
     if mood == "shut":
-        d.pen(at("228,106 235,100 242,106"), 5.2)
-        d.pen(at("251,105 257,100 263,106"), 5.2)
+        d.pen(at("227,107 229,102 234,99 239,102 241,107"), 4.8, 0.1, steady=True)
+        d.pen(at("248,107 250,102 255,99 260,102 262,107"), 4.8, 0.1, steady=True)
     else:
-        d.pen(at("236,99 236,108"), 5.6)
-        d.pen(at("256,99 257,108"), 5.6)
+        d.pen(at("236,99 236,108"), 5.6, 0.1, steady=True)
+        d.pen(at("256,99 256,108"), 5.6, 0.1, steady=True)
     # Mouth
     if mood == "talk":
         d.solid(at("246,120 255,119 258,128 252,135 244,130"))
