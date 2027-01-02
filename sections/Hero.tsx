@@ -2,6 +2,7 @@ import { useTranslations } from "next-intl";
 import Image from "next/image";
 import Button from "@/components/Button";
 import SignUpButton from "@/components/SignUpButton";
+import { linkTo } from "@/components/tags";
 import { slogan, source } from "@/lib/company";
 import drop from "@/public/drop.svg";
 import drawing from "@/public/hero.svg";
@@ -11,7 +12,13 @@ import styles from "./Hero.module.css";
 // The ring of the stamp is part of the page. A file of its own would show up a moment after the words in it.
 const [, ring] = stamp.match(/ d="([^"]+)"/)!;
 
-// The top of the page: the drawing, the headline, the claim, the main buttons, and a stamp that leads to the code.
+// Where the number under the headline comes from: 3,254 employees in Sweden said why they had kept quiet about a problem at
+// work, and 1,706 of them did so out of fear at least sometimes (pages 44 and 78). That is 23% of the 7,297 who took part,
+// and they stand for 4.08 million employees (page 27), which makes 950,000.
+const study =
+  "https://www.av.se/globalassets/filer/publikationer/kunskapssammanstallningar/tystnad-och-tystnadskulturer-bland-anstallda-i-svenskt-arbetsliv.pdf";
+
+// The top of the page: the drawing, the headline, the problem we solve, the main buttons, and a stamp that leads to the code.
 export default function Hero() {
   const t = useTranslations("Hero");
   const [start, end] = slogan;
@@ -36,7 +43,7 @@ export default function Hero() {
       <h1 lang="en">
         {start} <em>{end}</em>
       </h1>
-      <p className="lead">{t("text")}</p>
+      <p className="lead">{t.rich("text", { study: linkTo(study, { title: t("study") }) })}</p>
       <div className={`actions ${styles.buttons}`}>
         <SignUpButton variant="accent" />
         <Button label={t("try")} href="#try" variant="line" />

@@ -71,6 +71,19 @@ test("the page for what doesn't exist has a drawing, and leads back", async ({ p
   await expect(page).toHaveURL(/\/sv$/);
 });
 
+test("the start page says which problem we solve, and where the number is from", async ({
+  page,
+}) => {
+  for (const language of languages) {
+    const { Hero } = JSON.parse(readFileSync(`messages/${language}.json`, "utf8"));
+    await page.goto(`/${language}`);
+    const text = page.locator("#top > p");
+    await expect(text).toHaveText(Hero.text.replace(/<.*?>/g, ""));
+    const study = text.getByRole("link", { name: /^AV\s2025:11$/ });
+    await expect(study).toHaveAttribute("href", /^https:\/\/www\.av\.se\/.*\.pdf$/);
+  }
+});
+
 test("the drops on the start page fall until someone clicks on the drawing", async ({ page }) => {
   await page.goto("/en");
   const drawing = page.locator("#top > div:has(> img)");

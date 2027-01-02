@@ -19,8 +19,10 @@
     "source": "Källkod"
   },
   "Hero": {
-    "text": "Önskar du att du fick veta mer? Folk hos er vet redan vad som borde fixas. Men alla vågar inte säga till, och ibland fastnar det på vägen. Med Uhoh kan det nå dig, innan det lilla blir stort.",
-    "try": "Testa själv",
+    "text": "Rädsla har tystat omkring en miljon anställda enbart i Sverige (<study>AV\u00a02025:11</study>). Hur många av dem jobbar hos dig? Med Uhoh kan de säga till utan namn.",
+    "study": "Arbetsmiljöverket, rapport 2025:11, och vår uträkning",
+    "description": "Önskar du att du fick veta mer? Folk hos er vet redan vad som borde fixas. Men alla vågar inte säga till, och ibland fastnar det på vägen. Med Uhoh kan det nå dig, innan det lilla blir stort.",
+    "try": "Testa demo",
     "pause": "Pausa dropparna",
     "stamp": "Öppen <em>källkod</em>"
   },

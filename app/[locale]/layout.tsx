@@ -43,7 +43,7 @@ export async function generateMetadata() {
   return {
     metadataBase: new URL(site),
     title: { default: `${brand}: ${slogan.join(" ")}`, template: `${brand}: %s` },
-    description: t("text"),
+    description: t("description"),
     openGraph: { images: { url: "/share.png", width: 1200, height: 630 } },
   };
 }

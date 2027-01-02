@@ -19,8 +19,10 @@
     "source": "Source code"
   },
   "Hero": {
-    "text": "Wish you knew more? Your people already know what needs fixing. But not everyone dares to speak up, and sometimes it gets stuck on the way. With Uhoh it can reach you, before small things get big.",
-    "try": "Try a report",
+    "text": "Fear has silenced around a million employees in Sweden alone (<study>AV\u00a02025:11</study>). How many of them work for you? With Uhoh they can speak up without a name.",
+    "study": "The Swedish Work Environment Authority, report 2025:11, and our own math",
+    "description": "Wish you knew more? Your people already know what needs fixing. But not everyone dares to speak up, and sometimes it gets stuck on the way. With Uhoh it can reach you, before small things get big.",
+    "try": "Try the demo",
     "pause": "Pause the drops",
     "stamp": "Open <em>source</em>"
   },
