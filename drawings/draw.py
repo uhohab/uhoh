@@ -12,7 +12,7 @@ from pathlib import Path
 from badges import box, lock, mail, shield, worker
 from crayon import PAPER, Drawing
 from flag import american, swedish
-from hero import hero, stamp
+from hero import drop, hero, stamp
 from line import first, second
 from scenes import missing, report, scan, sit, talk, team
 from widget import (
@@ -30,6 +30,7 @@ PUBLIC = Path(__file__).resolve().parent.parent / "public"
 # change it if you draw outside it.
 PICTURES = {
     "hero": (hero, {"seed": 11, "width": 6.6}, (27.8, 22.3, 876.8, 350.4), (1200, 480)),
+    "drop": (drop, {"seed": 11}, (27.8, 22.3, 876.8, 350.4), (1200, 480)),  # the same box as the hero
     "stamp": (stamp, {"seed": 29, "width": 3.3}, (0, 0, 120, 120), None),
     "mail": (mail, {"seed": 31}, (0, 0, 120, 120), None),
     "flag-se": (swedish, {"seed": 5}, (4, 4, 112, 112), (120, 120)),

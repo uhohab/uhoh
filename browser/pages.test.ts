@@ -70,6 +70,30 @@ test("the page for what doesn't exist has a drawing, and leads back", async ({ p
   await expect(page).toHaveURL(/\/sv$/);
 });
 
+test("the drops on the start page fall until someone pauses them", async ({ page }) => {
+  await page.goto("/en");
+  const pause = page.getByRole("checkbox", { name: t("Hero.pause"), exact: true });
+  const places = () =>
+    page
+      .locator("#top svg:has(path + path) path")
+      .evaluateAll((all) => all.map((drop) => getComputedStyle(drop).translate).join());
+  const areMoving = async () => {
+    const before = await places();
+    await page.waitForTimeout(1300); // more than half a turn, so one of them has fallen
+    return before !== (await places());
+  };
+
+  expect(await areMoving()).toBe(true);
+  await pause.check();
+  expect(await areMoving()).toBe(false);
+  await pause.uncheck();
+  expect(await areMoving()).toBe(true);
+
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  expect(await areMoving()).toBe(false);
+  await expect(pause).toBeHidden(); // there is nothing to pause
+});
+
 test("the stamp beside the drawing leads to the code", async ({ page }) => {
   for (const language of languages) {
     const { Hero } = JSON.parse(readFileSync(`messages/${language}.json`, "utf8"));

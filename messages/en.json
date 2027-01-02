@@ -21,6 +21,7 @@
   "Hero": {
     "text": "Wish you knew more? Your people already know what needs fixing. But not everyone dares to speak up, and sometimes it gets stuck on the way. With Uhoh it can reach you, before small things get big.",
     "try": "Try a report",
+    "pause": "Pause the drops",
     "stamp": "Open <em>source</em>"
   },
   "Badges": {

@@ -3,12 +3,15 @@ import Image from "next/image";
 import Button from "@/components/Button";
 import SignUpButton from "@/components/SignUpButton";
 import { slogan, source } from "@/lib/company";
+import dropFile from "@/public/drop.svg" with { type: "text" };
 import drawing from "@/public/hero.svg";
-import stamp from "@/public/stamp.svg" with { type: "text" };
+import stampFile from "@/public/stamp.svg" with { type: "text" };
 import styles from "./Hero.module.css";
 
-// The ring of the stamp is part of the page. A file of its own would show up a moment after the words in it.
-const [, ring] = stamp.match(/ d="([^"]+)"/)!;
+// These two are part of the page. As a file of its own, the ring of the stamp would show up a moment after the words in
+// it, and the drops couldn't be stopped.
+const [, ring] = stampFile.match(/ d="([^"]+)"/)!;
+const [, box, drop] = dropFile.match(/ viewBox="([^"]+)".* d="([^"]+)"/)!;
 
 // The top of the page: the drawing, the headline, the claim, the main buttons, and a stamp that leads to the code.
 export default function Hero() {
@@ -17,8 +20,21 @@ export default function Hero() {
 
   return (
     <section className={`wrap ${styles.hero}`} id="top">
-      {/* Decorative, so it has no alt text. Preloaded, because it is the first thing people see. */}
-      <Image className={styles.drawing} src={drawing} alt="" preload />
+      <div className={styles.drawing}>
+        {/* Decorative, so it has no alt text. Preloaded, because it is the first thing people see. */}
+        <Image src={drawing} alt="" preload />
+        {/* What moves for more than five seconds must be possible to stop (WCAG 2.2.2). This works without JavaScript. */}
+        <input
+          className={styles.pause}
+          type="checkbox"
+          autoComplete="off"
+          aria-label={t("pause")}
+        />
+        <svg className={styles.drops} viewBox={box} aria-hidden="true">
+          <path d={drop} />
+          <path d={drop} />
+        </svg>
+      </div>
       <h1 lang="en">
         {start} <em>{end}</em>
       </h1>

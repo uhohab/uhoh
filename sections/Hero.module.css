@@ -31,10 +31,101 @@
   grid-area: 1 / 1;
   left: calc(-0.015 * var(--title));
   width: var(--width);
-  height: auto;
   margin-bottom: calc(0.6 * var(--title));
   background: var(--paper);
   forced-color-adjust: none; /* see globals.css */
+}
+
+.drawing img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Two drops, over the drawing and in its own measurements: a pixel in here is one of the drawing's. Each one grows under
+   the tap and falls into the bucket, and the other one is half a turn behind. Below the edge of the bucket they are
+   cut off. Where motion is off they stand still on their way down, and there is nothing to pause. */
+.drops {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 0 21.3% 0);
+  fill: var(--ink);
+  pointer-events: none;
+}
+
+.drops path {
+  translate: 0 19px;
+  transform-box: fill-box;
+  transform-origin: top;
+  animation: drip 2.4s infinite;
+}
+
+.drops path + path {
+  translate: 0 55px;
+  animation-delay: -1.2s;
+}
+
+@keyframes drip {
+  0% {
+    translate: 0 0;
+    scale: 0;
+  }
+
+  50% {
+    translate: 0 0;
+    scale: 1;
+    animation-timing-function: ease-in;
+  }
+
+  75%,
+  100% {
+    translate: 0 96px;
+  }
+}
+
+/* On the ground to the right of the cooler: two lines, or a triangle while the drops are paused. */
+.pause {
+  position: absolute;
+  right: 0;
+  bottom: 6.5%;
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin: 0;
+  border-radius: 50%;
+  color: var(--muted);
+  appearance: none;
+  cursor: pointer;
+}
+
+.pause::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.625rem;
+  border-inline: 2px solid;
+}
+
+.pause:checked::before {
+  border: 0;
+  background: currentcolor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+.pause:checked + .drops path {
+  animation-play-state: paused;
+}
+
+@media (hover: hover) {
+  .pause:hover {
+    color: var(--ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pause {
+    display: none;
+  }
 }
 
 /* In the same cell as the drawing, and moved from the middle of its top edge. */

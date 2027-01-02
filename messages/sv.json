@@ -21,6 +21,7 @@
   "Hero": {
     "text": "Önskar du att du fick veta mer? Folk hos er vet redan vad som borde fixas. Men alla vågar inte säga till, och ibland fastnar det på vägen. Med Uhoh kan det nå dig, innan det lilla blir stort.",
     "try": "Testa själv",
+    "pause": "Pausa dropparna",
     "stamp": "Öppen <em>källkod</em>"
   },
   "Badges": {

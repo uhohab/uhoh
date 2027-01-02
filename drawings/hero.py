@@ -1,4 +1,4 @@
-"""The hero drawing, public/hero.svg: two workers talk beside a leaking water cooler. And the stamp beside it.
+"""The hero, public/hero.svg: two workers talk beside a leaking water cooler. Also its drop, and the stamp.
 
 Someone has put a bucket under the leak, but nobody has reported it. That is what Uhoh is for: what people
 tell a coworker and nobody else. Keep it harmless, as what could hurt someone badly isn't for Uhoh.
@@ -96,10 +96,8 @@ def cooler(d: Drawing) -> None:
     d.pen("702,148 704,250 700,350")
     d.pen("798,149 796,250 800,350")
     d.pen("704,232 748,235 796,232", FINE)
-    # Tap and drops
+    # Tap. The drops that fall from it are not here: see drop() below.
     d.pen("700,182 666,183 664,202", 9)
-    d.solid("664,222 670,234 664,241 658,234")
-    d.solid("664,258 670,270 664,277 658,270")
     # Bucket
     d.pen("632,296 660,300 690,295")
     d.pen("632,296 637,324 642,350")
@@ -118,6 +116,11 @@ def hero(d: Drawing) -> None:
     d.pen("80,360 210,362 360,359", 6, 1.4)
     d.pen("130,366 210,368 300,365", 4, 1.4)
     d.pen("640,360 730,362 810,359", 5, 1.3)
+
+
+def drop(d: Drawing) -> None:
+    """A drop that hangs from the tap, public/drop.svg. The page puts it over the drawing and lets it fall."""
+    d.solid("664,203 670,215 664,222 658,215")
 
 
 def stamp(d: Drawing) -> None:
