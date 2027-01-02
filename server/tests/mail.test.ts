@@ -37,7 +37,12 @@ const env = {
   },
 } as unknown as Env;
 const errors = mock.method(console, "error", () => {});
-const logged = () => errors.mock.calls.map((call) => JSON.parse(call.arguments[0]));
+// Node writes its own warnings there too, such as that the clock we play is an experiment.
+const logged = () =>
+  errors.mock.calls
+    .map((call): string => call.arguments[0])
+    .filter((line) => !line.startsWith("(node:"))
+    .map((line) => JSON.parse(line));
 
 beforeEach((t) => {
   (t as TestContext).mock.timers.enable({ apis: ["setTimeout"] }); // so that nobody has to wait here
